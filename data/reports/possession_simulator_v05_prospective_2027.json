@@ -1,6 +1,6 @@
 {
   "active_champion": "CBB_SCORE_RIDGE_V0_4_D1_PRIOR30_A1_5",
-  "as_of_utc": "2026-11-30T04:16:45Z",
+  "as_of_utc": "2026-11-30T16:58:08Z",
   "frozen": {
     "captured": 744,
     "status": "PRETIP_POSSESSION_SIMULATION_RESEARCH",
@@ -14,40 +14,40 @@
       "adaptive_maturity": {
         "cannot_interpret_small_sample": false,
         "challenger": {
-          "brier": 0.16,
-          "margin_bias": -1.487,
-          "margin_mae": 10.249,
-          "n": 439,
-          "su_accuracy": 0.7608,
-          "total_mae": 13.734
+          "brier": 0.1593,
+          "margin_bias": -1.454,
+          "margin_mae": 10.229,
+          "n": 441,
+          "su_accuracy": 0.7619,
+          "total_mae": 13.753
         },
         "featured_blend20": {
-          "brier": 0.1598,
-          "margin_bias": -1.61,
-          "margin_mae": 10.266,
-          "n": 439,
-          "su_accuracy": 0.7608,
-          "total_mae": 13.708
+          "brier": 0.1591,
+          "margin_bias": -1.579,
+          "margin_mae": 10.246,
+          "n": 441,
+          "su_accuracy": 0.7619,
+          "total_mae": 13.727
         },
-        "paired_games": 439,
+        "paired_games": 441,
         "same_quote_blend20": {
           "ats_with_min3pt_model_edge": {
             "losses": 105,
-            "n": 200,
+            "n": 201,
             "pushes": 0,
-            "win_pct_ex_push": 0.475,
-            "wins": 95
+            "win_pct_ex_push": 0.4776,
+            "wins": 96
           },
-          "market_margin_mae": 9.659,
-          "market_total_mae": 13.204,
-          "matched_market_games": 439,
-          "model_margin_mae": 10.266,
-          "model_total_mae": 13.708,
+          "market_margin_mae": 9.668,
+          "market_total_mae": 13.203,
+          "matched_market_games": 441,
+          "model_margin_mae": 10.246,
+          "model_total_mae": 13.727,
           "ou_with_min4pt_model_edge": {
-            "losses": 84,
-            "n": 174,
+            "losses": 86,
+            "n": 176,
             "pushes": 0,
-            "win_pct_ex_push": 0.5172,
+            "win_pct_ex_push": 0.5114,
             "wins": 90
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -56,21 +56,21 @@
         "same_quote_challenger": {
           "ats_with_min3pt_model_edge": {
             "losses": 103,
-            "n": 197,
+            "n": 198,
             "pushes": 0,
-            "win_pct_ex_push": 0.4772,
-            "wins": 94
+            "win_pct_ex_push": 0.4798,
+            "wins": 95
           },
-          "market_margin_mae": 9.659,
-          "market_total_mae": 13.204,
-          "matched_market_games": 439,
-          "model_margin_mae": 10.249,
-          "model_total_mae": 13.734,
+          "market_margin_mae": 9.668,
+          "market_total_mae": 13.203,
+          "matched_market_games": 441,
+          "model_margin_mae": 10.229,
+          "model_total_mae": 13.753,
           "ou_with_min4pt_model_edge": {
-            "losses": 82,
-            "n": 173,
+            "losses": 84,
+            "n": 175,
             "pushes": 0,
-            "win_pct_ex_push": 0.526,
+            "win_pct_ex_push": 0.52,
             "wins": 91
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -80,40 +80,40 @@
       "blend40": {
         "cannot_interpret_small_sample": false,
         "challenger": {
-          "brier": 0.1626,
-          "margin_bias": -1.891,
-          "margin_mae": 10.439,
-          "n": 482,
-          "su_accuracy": 0.7593,
-          "total_mae": 13.68
+          "brier": 0.1619,
+          "margin_bias": -1.871,
+          "margin_mae": 10.419,
+          "n": 484,
+          "su_accuracy": 0.7603,
+          "total_mae": 13.695
         },
         "featured_blend20": {
-          "brier": 0.1623,
-          "margin_bias": -1.192,
-          "margin_mae": 10.251,
-          "n": 482,
-          "su_accuracy": 0.7573,
-          "total_mae": 13.745
+          "brier": 0.1617,
+          "margin_bias": -1.166,
+          "margin_mae": 10.233,
+          "n": 484,
+          "su_accuracy": 0.7583,
+          "total_mae": 13.762
         },
-        "paired_games": 482,
+        "paired_games": 484,
         "same_quote_blend20": {
           "ats_with_min3pt_model_edge": {
             "losses": 110,
-            "n": 212,
+            "n": 213,
             "pushes": 0,
-            "win_pct_ex_push": 0.4811,
-            "wins": 102
+            "win_pct_ex_push": 0.4836,
+            "wins": 103
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 10.29,
-          "model_total_mae": 13.706,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 10.271,
+          "model_total_mae": 13.725,
           "ou_with_min4pt_model_edge": {
-            "losses": 88,
-            "n": 182,
+            "losses": 90,
+            "n": 184,
             "pushes": 0,
-            "win_pct_ex_push": 0.5165,
+            "win_pct_ex_push": 0.5109,
             "wins": 94
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -122,21 +122,21 @@
         "same_quote_challenger": {
           "ats_with_min3pt_model_edge": {
             "losses": 117,
-            "n": 230,
+            "n": 232,
             "pushes": 0,
-            "win_pct_ex_push": 0.4913,
-            "wins": 113
+            "win_pct_ex_push": 0.4957,
+            "wins": 115
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 10.499,
-          "model_total_mae": 13.644,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 10.478,
+          "model_total_mae": 13.66,
           "ou_with_min4pt_model_edge": {
-            "losses": 88,
-            "n": 180,
+            "losses": 89,
+            "n": 181,
             "pushes": 0,
-            "win_pct_ex_push": 0.5111,
+            "win_pct_ex_push": 0.5083,
             "wins": 92
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -146,40 +146,40 @@
       "pure": {
         "cannot_interpret_small_sample": false,
         "challenger": {
-          "brier": 0.1719,
-          "margin_bias": -3.534,
-          "margin_mae": 11.249,
-          "n": 482,
-          "su_accuracy": 0.7407,
-          "total_mae": 13.99
+          "brier": 0.1713,
+          "margin_bias": -3.533,
+          "margin_mae": 11.225,
+          "n": 484,
+          "su_accuracy": 0.7417,
+          "total_mae": 14.0
         },
         "featured_blend20": {
-          "brier": 0.1623,
-          "margin_bias": -1.192,
-          "margin_mae": 10.251,
-          "n": 482,
-          "su_accuracy": 0.7573,
-          "total_mae": 13.745
+          "brier": 0.1617,
+          "margin_bias": -1.166,
+          "margin_mae": 10.233,
+          "n": 484,
+          "su_accuracy": 0.7583,
+          "total_mae": 13.762
         },
-        "paired_games": 482,
+        "paired_games": 484,
         "same_quote_blend20": {
           "ats_with_min3pt_model_edge": {
             "losses": 110,
-            "n": 212,
+            "n": 213,
             "pushes": 0,
-            "win_pct_ex_push": 0.4811,
-            "wins": 102
+            "win_pct_ex_push": 0.4836,
+            "wins": 103
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 10.29,
-          "model_total_mae": 13.706,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 10.271,
+          "model_total_mae": 13.725,
           "ou_with_min4pt_model_edge": {
-            "losses": 88,
-            "n": 182,
+            "losses": 90,
+            "n": 184,
             "pushes": 0,
-            "win_pct_ex_push": 0.5165,
+            "win_pct_ex_push": 0.5109,
             "wins": 94
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -188,16 +188,16 @@
         "same_quote_challenger": {
           "ats_with_min3pt_model_edge": {
             "losses": 129,
-            "n": 276,
+            "n": 278,
             "pushes": 0,
-            "win_pct_ex_push": 0.5326,
-            "wins": 147
+            "win_pct_ex_push": 0.536,
+            "wins": 149
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 11.368,
-          "model_total_mae": 13.988,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 11.342,
+          "model_total_mae": 13.998,
           "ou_with_min4pt_model_edge": {
             "losses": 108,
             "n": 243,
@@ -212,40 +212,40 @@
       "split_total20": {
         "cannot_interpret_small_sample": false,
         "challenger": {
-          "brier": 0.1618,
-          "margin_bias": -0.559,
-          "margin_mae": 10.17,
-          "n": 480,
-          "su_accuracy": 0.7542,
-          "total_mae": 13.741
+          "brier": 0.1611,
+          "margin_bias": -0.527,
+          "margin_mae": 10.158,
+          "n": 482,
+          "su_accuracy": 0.7552,
+          "total_mae": 13.759
         },
         "featured_blend20": {
-          "brier": 0.1611,
-          "margin_bias": -1.26,
-          "margin_mae": 10.232,
-          "n": 480,
-          "su_accuracy": 0.7604,
-          "total_mae": 13.741
+          "brier": 0.1604,
+          "margin_bias": -1.233,
+          "margin_mae": 10.213,
+          "n": 482,
+          "su_accuracy": 0.7614,
+          "total_mae": 13.759
         },
-        "paired_games": 480,
+        "paired_games": 482,
         "same_quote_blend20": {
           "ats_with_min3pt_model_edge": {
             "losses": 110,
-            "n": 212,
+            "n": 213,
             "pushes": 0,
-            "win_pct_ex_push": 0.4811,
-            "wins": 102
+            "win_pct_ex_push": 0.4836,
+            "wins": 103
           },
-          "market_margin_mae": 9.653,
-          "market_total_mae": 13.176,
-          "matched_market_games": 457,
-          "model_margin_mae": 10.27,
-          "model_total_mae": 13.703,
+          "market_margin_mae": 9.661,
+          "market_total_mae": 13.175,
+          "matched_market_games": 459,
+          "model_margin_mae": 10.25,
+          "model_total_mae": 13.721,
           "ou_with_min4pt_model_edge": {
-            "losses": 88,
-            "n": 182,
+            "losses": 90,
+            "n": 184,
             "pushes": 0,
-            "win_pct_ex_push": 0.5165,
+            "win_pct_ex_push": 0.5109,
             "wins": 94
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -254,21 +254,21 @@
         "same_quote_challenger": {
           "ats_with_min3pt_model_edge": {
             "losses": 110,
-            "n": 202,
+            "n": 203,
             "pushes": 0,
-            "win_pct_ex_push": 0.4554,
-            "wins": 92
+            "win_pct_ex_push": 0.4581,
+            "wins": 93
           },
-          "market_margin_mae": 9.653,
-          "market_total_mae": 13.176,
-          "matched_market_games": 457,
-          "model_margin_mae": 10.193,
-          "model_total_mae": 13.703,
+          "market_margin_mae": 9.661,
+          "market_total_mae": 13.175,
+          "matched_market_games": 459,
+          "model_margin_mae": 10.18,
+          "model_total_mae": 13.721,
           "ou_with_min4pt_model_edge": {
-            "losses": 88,
-            "n": 182,
+            "losses": 90,
+            "n": 184,
             "pushes": 0,
-            "win_pct_ex_push": 0.5165,
+            "win_pct_ex_push": 0.5109,
             "wins": 94
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -278,40 +278,40 @@
       "trained_blend": {
         "cannot_interpret_small_sample": false,
         "challenger": {
-          "brier": 0.1635,
-          "margin_bias": 0.237,
-          "margin_mae": 10.205,
-          "n": 482,
-          "su_accuracy": 0.749,
-          "total_mae": 13.813
+          "brier": 0.1628,
+          "margin_bias": 0.269,
+          "margin_mae": 10.196,
+          "n": 484,
+          "su_accuracy": 0.75,
+          "total_mae": 13.83
         },
         "featured_blend20": {
-          "brier": 0.1623,
-          "margin_bias": -1.192,
-          "margin_mae": 10.251,
-          "n": 482,
-          "su_accuracy": 0.7573,
-          "total_mae": 13.745
+          "brier": 0.1617,
+          "margin_bias": -1.166,
+          "margin_mae": 10.233,
+          "n": 484,
+          "su_accuracy": 0.7583,
+          "total_mae": 13.762
         },
-        "paired_games": 482,
+        "paired_games": 484,
         "same_quote_blend20": {
           "ats_with_min3pt_model_edge": {
             "losses": 110,
-            "n": 212,
+            "n": 213,
             "pushes": 0,
-            "win_pct_ex_push": 0.4811,
-            "wins": 102
+            "win_pct_ex_push": 0.4836,
+            "wins": 103
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 10.29,
-          "model_total_mae": 13.706,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 10.271,
+          "model_total_mae": 13.725,
           "ou_with_min4pt_model_edge": {
-            "losses": 88,
-            "n": 182,
+            "losses": 90,
+            "n": 184,
             "pushes": 0,
-            "win_pct_ex_push": 0.5165,
+            "win_pct_ex_push": 0.5109,
             "wins": 94
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -320,21 +320,21 @@
         "same_quote_challenger": {
           "ats_with_min3pt_model_edge": {
             "losses": 95,
-            "n": 181,
+            "n": 182,
             "pushes": 0,
-            "win_pct_ex_push": 0.4751,
-            "wins": 86
+            "win_pct_ex_push": 0.478,
+            "wins": 87
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 10.215,
-          "model_total_mae": 13.762,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 10.206,
+          "model_total_mae": 13.779,
           "ou_with_min4pt_model_edge": {
-            "losses": 99,
-            "n": 208,
+            "losses": 100,
+            "n": 209,
             "pushes": 0,
-            "win_pct_ex_push": 0.524,
+            "win_pct_ex_push": 0.5215,
             "wins": 109
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -345,7 +345,7 @@
     "promotion_gate": "INSUFFICIENT_INDEPENDENT_PRETIP_ATS_OU",
     "results": {
       "adaptive_maturity": {
-        "frozen_pairs": 439,
+        "frozen_pairs": 441,
         "market_relative_context": {
           "by_game_date_utc": {
             "2026-11-17": {
@@ -1491,6 +1491,94 @@
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               }
+            },
+            "2026-11-30": {
+              "challenger": {
+                "ats_with_min3pt_model_edge": {
+                  "losses": 0,
+                  "n": 1,
+                  "pushes": 0,
+                  "win_pct_ex_push": 1.0,
+                  "wins": 1
+                },
+                "market_margin_mae": 11.5,
+                "market_total_mae": 13.0,
+                "matched_market_games": 2,
+                "model_margin_mae": 5.76,
+                "model_total_mae": 17.975,
+                "ou_with_min4pt_model_edge": {
+                  "losses": 2,
+                  "n": 2,
+                  "pushes": 0,
+                  "win_pct_ex_push": 0.0,
+                  "wins": 0
+                },
+                "quotes_are_not_verified_closing_lines": true,
+                "sportsbook_roi_not_available": true
+              },
+              "margin_mae_delta_vs_market": -5.74,
+              "margin_mae_delta_vs_v04": -1.78,
+              "matched_source_quotes": 2,
+              "su_by_ats_result": {
+                "all_with_su_evidence": {
+                  "games": 2,
+                  "su_accuracy": 1.0,
+                  "su_correct": 2,
+                  "su_incorrect": 0
+                },
+                "ats_losses": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_passes_below_edge": {
+                  "games": 1,
+                  "su_accuracy": 1.0,
+                  "su_correct": 1,
+                  "su_incorrect": 0
+                },
+                "ats_pushes": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_wins": {
+                  "games": 1,
+                  "su_accuracy": 1.0,
+                  "su_correct": 1,
+                  "su_incorrect": 0
+                },
+                "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
+                "quoted_games": 2,
+                "su_unavailable": 0
+              },
+              "total_mae_delta_vs_market": 4.975,
+              "total_mae_delta_vs_v04": -1.455,
+              "v04": {
+                "ats_with_min3pt_model_edge": {
+                  "losses": 0,
+                  "n": 1,
+                  "pushes": 0,
+                  "win_pct_ex_push": 1.0,
+                  "wins": 1
+                },
+                "market_margin_mae": 11.5,
+                "market_total_mae": 13.0,
+                "matched_market_games": 2,
+                "model_margin_mae": 7.54,
+                "model_total_mae": 19.43,
+                "ou_with_min4pt_model_edge": {
+                  "losses": 2,
+                  "n": 2,
+                  "pushes": 0,
+                  "win_pct_ex_push": 0.0,
+                  "wins": 0
+                },
+                "quotes_are_not_verified_closing_lines": true,
+                "sportsbook_roi_not_available": true
+              }
             }
           },
           "by_market_spread": {
@@ -1586,34 +1674,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 43,
-                  "n": 99,
+                  "n": 100,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5657,
-                  "wins": 56
+                  "win_pct_ex_push": 0.57,
+                  "wins": 57
                 },
-                "market_margin_mae": 10.551,
-                "market_total_mae": 12.226,
-                "matched_market_games": 117,
-                "model_margin_mae": 11.219,
-                "model_total_mae": 13.353,
+                "market_margin_mae": 10.567,
+                "market_total_mae": 12.239,
+                "matched_market_games": 119,
+                "model_margin_mae": 11.127,
+                "model_total_mae": 13.43,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 25,
-                  "n": 43,
+                  "losses": 27,
+                  "n": 45,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4186,
+                  "win_pct_ex_push": 0.4,
                   "wins": 18
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.668,
-              "margin_mae_delta_vs_v04": 0.538,
-              "matched_source_quotes": 117,
+              "margin_mae_delta_vs_market": 0.56,
+              "margin_mae_delta_vs_v04": 0.499,
+              "matched_source_quotes": 119,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 117,
-                  "su_accuracy": 0.9915,
-                  "su_correct": 116,
+                  "games": 119,
+                  "su_accuracy": 0.9916,
+                  "su_correct": 118,
                   "su_incorrect": 1
                 },
                 "ats_losses": {
@@ -1623,9 +1711,9 @@
                   "su_incorrect": 0
                 },
                 "ats_passes_below_edge": {
-                  "games": 18,
+                  "games": 19,
                   "su_accuracy": 1.0,
-                  "su_correct": 18,
+                  "su_correct": 19,
                   "su_incorrect": 0
                 },
                 "ats_pushes": {
@@ -1635,35 +1723,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 56,
-                  "su_accuracy": 0.9821,
-                  "su_correct": 55,
+                  "games": 57,
+                  "su_accuracy": 0.9825,
+                  "su_correct": 56,
                   "su_incorrect": 1
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 117,
+                "quoted_games": 119,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 1.127,
-              "total_mae_delta_vs_v04": -0.149,
+              "total_mae_delta_vs_market": 1.191,
+              "total_mae_delta_vs_v04": -0.171,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 31,
-                  "n": 76,
+                  "n": 77,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5921,
-                  "wins": 45
+                  "win_pct_ex_push": 0.5974,
+                  "wins": 46
                 },
-                "market_margin_mae": 10.551,
-                "market_total_mae": 12.226,
-                "matched_market_games": 117,
-                "model_margin_mae": 10.681,
-                "model_total_mae": 13.502,
+                "market_margin_mae": 10.567,
+                "market_total_mae": 12.239,
+                "matched_market_games": 119,
+                "model_margin_mae": 10.628,
+                "model_total_mae": 13.601,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 30,
-                  "n": 54,
+                  "losses": 32,
+                  "n": 56,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4444,
+                  "win_pct_ex_push": 0.4286,
                   "wins": 24
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -1764,34 +1852,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 75,
-                  "n": 143,
+                  "n": 144,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4755,
-                  "wins": 68
+                  "win_pct_ex_push": 0.4792,
+                  "wins": 69
                 },
-                "market_margin_mae": 9.867,
+                "market_margin_mae": 9.878,
                 "market_total_mae": 12.895,
-                "matched_market_games": 294,
-                "model_margin_mae": 10.568,
-                "model_total_mae": 13.392,
+                "matched_market_games": 296,
+                "model_margin_mae": 10.535,
+                "model_total_mae": 13.423,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 53,
-                  "n": 119,
+                  "losses": 55,
+                  "n": 121,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5546,
+                  "win_pct_ex_push": 0.5455,
                   "wins": 66
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.701,
-              "margin_mae_delta_vs_v04": -0.044,
-              "matched_source_quotes": 294,
+              "margin_mae_delta_vs_market": 0.657,
+              "margin_mae_delta_vs_v04": -0.056,
+              "matched_source_quotes": 296,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 294,
-                  "su_accuracy": 0.7551,
-                  "su_correct": 222,
+                  "games": 296,
+                  "su_accuracy": 0.7568,
+                  "su_correct": 224,
                   "su_incorrect": 72
                 },
                 "ats_losses": {
@@ -1801,9 +1889,9 @@
                   "su_incorrect": 21
                 },
                 "ats_passes_below_edge": {
-                  "games": 151,
-                  "su_accuracy": 0.7152,
-                  "su_correct": 108,
+                  "games": 152,
+                  "su_accuracy": 0.7171,
+                  "su_correct": 109,
                   "su_incorrect": 43
                 },
                 "ats_pushes": {
@@ -1813,35 +1901,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 68,
-                  "su_accuracy": 0.8824,
-                  "su_correct": 60,
+                  "games": 69,
+                  "su_accuracy": 0.8841,
+                  "su_correct": 61,
                   "su_incorrect": 8
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 294,
+                "quoted_games": 296,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.497,
-              "total_mae_delta_vs_v04": -0.438,
+              "total_mae_delta_vs_market": 0.528,
+              "total_mae_delta_vs_v04": -0.445,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 75,
-                  "n": 139,
+                  "n": 140,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4604,
-                  "wins": 64
+                  "win_pct_ex_push": 0.4643,
+                  "wins": 65
                 },
-                "market_margin_mae": 9.867,
+                "market_margin_mae": 9.878,
                 "market_total_mae": 12.895,
-                "matched_market_games": 294,
-                "model_margin_mae": 10.612,
-                "model_total_mae": 13.83,
+                "matched_market_games": 296,
+                "model_margin_mae": 10.591,
+                "model_total_mae": 13.868,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 65,
-                  "n": 132,
+                  "losses": 67,
+                  "n": 134,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5076,
+                  "win_pct_ex_push": 0.5,
                   "wins": 67
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -2030,34 +2118,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 38,
-                  "n": 74,
+                  "n": 75,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4865,
-                  "wins": 36
+                  "win_pct_ex_push": 0.4933,
+                  "wins": 37
                 },
-                "market_margin_mae": 9.579,
-                "market_total_mae": 13.107,
-                "matched_market_games": 191,
-                "model_margin_mae": 9.915,
-                "model_total_mae": 13.415,
+                "market_margin_mae": 9.598,
+                "market_total_mae": 13.106,
+                "matched_market_games": 193,
+                "model_margin_mae": 9.872,
+                "model_total_mae": 13.462,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 32,
-                  "n": 71,
+                  "losses": 34,
+                  "n": 73,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5493,
+                  "win_pct_ex_push": 0.5342,
                   "wins": 39
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.336,
-              "margin_mae_delta_vs_v04": -0.204,
-              "matched_source_quotes": 191,
+              "margin_mae_delta_vs_market": 0.274,
+              "margin_mae_delta_vs_v04": -0.221,
+              "matched_source_quotes": 193,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 191,
-                  "su_accuracy": 0.7592,
-                  "su_correct": 145,
+                  "games": 193,
+                  "su_accuracy": 0.7617,
+                  "su_correct": 147,
                   "su_incorrect": 46
                 },
                 "ats_losses": {
@@ -2067,9 +2155,9 @@
                   "su_incorrect": 12
                 },
                 "ats_passes_below_edge": {
-                  "games": 117,
-                  "su_accuracy": 0.735,
-                  "su_correct": 86,
+                  "games": 118,
+                  "su_accuracy": 0.7373,
+                  "su_correct": 87,
                   "su_incorrect": 31
                 },
                 "ats_pushes": {
@@ -2079,35 +2167,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 36,
-                  "su_accuracy": 0.9167,
-                  "su_correct": 33,
+                  "games": 37,
+                  "su_accuracy": 0.9189,
+                  "su_correct": 34,
                   "su_incorrect": 3
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 191,
+                "quoted_games": 193,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.308,
-              "total_mae_delta_vs_v04": -0.471,
+              "total_mae_delta_vs_market": 0.356,
+              "total_mae_delta_vs_v04": -0.481,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 46,
-                  "n": 84,
+                  "n": 85,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4524,
-                  "wins": 38
+                  "win_pct_ex_push": 0.4588,
+                  "wins": 39
                 },
-                "market_margin_mae": 9.579,
-                "market_total_mae": 13.107,
-                "matched_market_games": 191,
-                "model_margin_mae": 10.119,
-                "model_total_mae": 13.886,
+                "market_margin_mae": 9.598,
+                "market_total_mae": 13.106,
+                "matched_market_games": 193,
+                "model_margin_mae": 10.093,
+                "model_total_mae": 13.943,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 47,
-                  "n": 94,
+                  "losses": 49,
+                  "n": 96,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5,
+                  "win_pct_ex_push": 0.4896,
                   "wins": 47
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -2115,42 +2203,42 @@
               }
             }
           },
-          "completed_frozen_pairs": 439,
+          "completed_frozen_pairs": 441,
           "market_quote_coverage_pct": 100.0,
-          "matched_market_games": 439,
+          "matched_market_games": 441,
           "notes": "Observed and source-hashed pretip bookmaker quotes only, not verified closings, no odds/ROI, do not infer significance from small edge-qualified ATS/O-U selections. Same source quote is used for v0.4 and each challenger.",
           "summary": {
             "challenger": {
               "ats_with_min3pt_model_edge": {
                 "losses": 103,
-                "n": 197,
+                "n": 198,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4772,
-                "wins": 94
+                "win_pct_ex_push": 0.4798,
+                "wins": 95
               },
-              "market_margin_mae": 9.659,
-              "market_total_mae": 13.204,
-              "matched_market_games": 439,
-              "model_margin_mae": 10.249,
-              "model_total_mae": 13.734,
+              "market_margin_mae": 9.668,
+              "market_total_mae": 13.203,
+              "matched_market_games": 441,
+              "model_margin_mae": 10.229,
+              "model_total_mae": 13.753,
               "ou_with_min4pt_model_edge": {
-                "losses": 82,
-                "n": 173,
+                "losses": 84,
+                "n": 175,
                 "pushes": 0,
-                "win_pct_ex_push": 0.526,
+                "win_pct_ex_push": 0.52,
                 "wins": 91
               },
               "quotes_are_not_verified_closing_lines": true,
               "sportsbook_roi_not_available": true
             },
-            "margin_mae_delta_vs_market": 0.59,
-            "margin_mae_delta_vs_v04": -0.072,
-            "matched_source_quotes": 439,
+            "margin_mae_delta_vs_market": 0.561,
+            "margin_mae_delta_vs_v04": -0.079,
+            "matched_source_quotes": 441,
             "su_by_ats_result": {
               "all_with_su_evidence": {
-                "games": 439,
-                "su_accuracy": 0.7608,
-                "su_correct": 334,
+                "games": 441,
+                "su_accuracy": 0.7619,
+                "su_correct": 336,
                 "su_incorrect": 105
               },
               "ats_losses": {
@@ -2160,9 +2248,9 @@
                 "su_incorrect": 26
               },
               "ats_passes_below_edge": {
-                "games": 242,
-                "su_accuracy": 0.7107,
-                "su_correct": 172,
+                "games": 243,
+                "su_accuracy": 0.7119,
+                "su_correct": 173,
                 "su_incorrect": 70
               },
               "ats_pushes": {
@@ -2172,35 +2260,35 @@
                 "su_incorrect": 0
               },
               "ats_wins": {
-                "games": 94,
-                "su_accuracy": 0.9043,
-                "su_correct": 85,
+                "games": 95,
+                "su_accuracy": 0.9053,
+                "su_correct": 86,
                 "su_incorrect": 9
               },
               "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-              "quoted_games": 439,
+              "quoted_games": 441,
               "su_unavailable": 0
             },
-            "total_mae_delta_vs_market": 0.53,
-            "total_mae_delta_vs_v04": -0.406,
+            "total_mae_delta_vs_market": 0.55,
+            "total_mae_delta_vs_v04": -0.411,
             "v04": {
               "ats_with_min3pt_model_edge": {
                 "losses": 105,
-                "n": 197,
+                "n": 198,
                 "pushes": 0,
-                "win_pct_ex_push": 0.467,
-                "wins": 92
+                "win_pct_ex_push": 0.4697,
+                "wins": 93
               },
-              "market_margin_mae": 9.659,
-              "market_total_mae": 13.204,
-              "matched_market_games": 439,
-              "model_margin_mae": 10.321,
-              "model_total_mae": 14.14,
+              "market_margin_mae": 9.668,
+              "market_total_mae": 13.203,
+              "matched_market_games": 441,
+              "model_margin_mae": 10.308,
+              "model_total_mae": 14.164,
               "ou_with_min4pt_model_edge": {
-                "losses": 107,
-                "n": 210,
+                "losses": 109,
+                "n": 212,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4905,
+                "win_pct_ex_push": 0.4858,
                 "wins": 103
               },
               "quotes_are_not_verified_closing_lines": true,
@@ -2211,21 +2299,21 @@
         "same_quote_simulator": {
           "ats_with_min3pt_model_edge": {
             "losses": 103,
-            "n": 197,
+            "n": 198,
             "pushes": 0,
-            "win_pct_ex_push": 0.4772,
-            "wins": 94
+            "win_pct_ex_push": 0.4798,
+            "wins": 95
           },
-          "market_margin_mae": 9.659,
-          "market_total_mae": 13.204,
-          "matched_market_games": 439,
-          "model_margin_mae": 10.249,
-          "model_total_mae": 13.734,
+          "market_margin_mae": 9.668,
+          "market_total_mae": 13.203,
+          "matched_market_games": 441,
+          "model_margin_mae": 10.229,
+          "model_total_mae": 13.753,
           "ou_with_min4pt_model_edge": {
-            "losses": 82,
-            "n": 173,
+            "losses": 84,
+            "n": 175,
             "pushes": 0,
-            "win_pct_ex_push": 0.526,
+            "win_pct_ex_push": 0.52,
             "wins": 91
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -2234,45 +2322,45 @@
         "same_quote_v04": {
           "ats_with_min3pt_model_edge": {
             "losses": 105,
-            "n": 197,
+            "n": 198,
             "pushes": 0,
-            "win_pct_ex_push": 0.467,
-            "wins": 92
+            "win_pct_ex_push": 0.4697,
+            "wins": 93
           },
-          "market_margin_mae": 9.659,
-          "market_total_mae": 13.204,
-          "matched_market_games": 439,
-          "model_margin_mae": 10.321,
-          "model_total_mae": 14.14,
+          "market_margin_mae": 9.668,
+          "market_total_mae": 13.203,
+          "matched_market_games": 441,
+          "model_margin_mae": 10.308,
+          "model_total_mae": 14.164,
           "ou_with_min4pt_model_edge": {
-            "losses": 107,
-            "n": 210,
+            "losses": 109,
+            "n": 212,
             "pushes": 0,
-            "win_pct_ex_push": 0.4905,
+            "win_pct_ex_push": 0.4858,
             "wins": 103
           },
           "quotes_are_not_verified_closing_lines": true,
           "sportsbook_roi_not_available": true
         },
         "simulator": {
-          "brier": 0.16,
-          "margin_bias": -1.487,
-          "margin_mae": 10.249,
-          "n": 439,
-          "su_accuracy": 0.7608,
-          "total_mae": 13.734
+          "brier": 0.1593,
+          "margin_bias": -1.454,
+          "margin_mae": 10.229,
+          "n": 441,
+          "su_accuracy": 0.7619,
+          "total_mae": 13.753
         },
         "v04": {
-          "brier": 0.1655,
-          "margin_bias": -0.853,
-          "margin_mae": 10.321,
-          "n": 439,
-          "su_accuracy": 0.738,
-          "total_mae": 14.14
+          "brier": 0.1647,
+          "margin_bias": -0.815,
+          "margin_mae": 10.308,
+          "n": 441,
+          "su_accuracy": 0.7392,
+          "total_mae": 14.164
         }
       },
       "blend20": {
-        "frozen_pairs": 482,
+        "frozen_pairs": 484,
         "market_relative_context": {
           "by_game_date_utc": {
             "2026-11-13": {
@@ -3682,6 +3770,94 @@
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               }
+            },
+            "2026-11-30": {
+              "challenger": {
+                "ats_with_min3pt_model_edge": {
+                  "losses": 0,
+                  "n": 1,
+                  "pushes": 0,
+                  "win_pct_ex_push": 1.0,
+                  "wins": 1
+                },
+                "market_margin_mae": 11.5,
+                "market_total_mae": 13.0,
+                "matched_market_games": 2,
+                "model_margin_mae": 5.745,
+                "model_total_mae": 17.895,
+                "ou_with_min4pt_model_edge": {
+                  "losses": 2,
+                  "n": 2,
+                  "pushes": 0,
+                  "win_pct_ex_push": 0.0,
+                  "wins": 0
+                },
+                "quotes_are_not_verified_closing_lines": true,
+                "sportsbook_roi_not_available": true
+              },
+              "margin_mae_delta_vs_market": -5.755,
+              "margin_mae_delta_vs_v04": -1.795,
+              "matched_source_quotes": 2,
+              "su_by_ats_result": {
+                "all_with_su_evidence": {
+                  "games": 2,
+                  "su_accuracy": 1.0,
+                  "su_correct": 2,
+                  "su_incorrect": 0
+                },
+                "ats_losses": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_passes_below_edge": {
+                  "games": 1,
+                  "su_accuracy": 1.0,
+                  "su_correct": 1,
+                  "su_incorrect": 0
+                },
+                "ats_pushes": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_wins": {
+                  "games": 1,
+                  "su_accuracy": 1.0,
+                  "su_correct": 1,
+                  "su_incorrect": 0
+                },
+                "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
+                "quoted_games": 2,
+                "su_unavailable": 0
+              },
+              "total_mae_delta_vs_market": 4.895,
+              "total_mae_delta_vs_v04": -1.535,
+              "v04": {
+                "ats_with_min3pt_model_edge": {
+                  "losses": 0,
+                  "n": 1,
+                  "pushes": 0,
+                  "win_pct_ex_push": 1.0,
+                  "wins": 1
+                },
+                "market_margin_mae": 11.5,
+                "market_total_mae": 13.0,
+                "matched_market_games": 2,
+                "model_margin_mae": 7.54,
+                "model_total_mae": 19.43,
+                "ou_with_min4pt_model_edge": {
+                  "losses": 2,
+                  "n": 2,
+                  "pushes": 0,
+                  "win_pct_ex_push": 0.0,
+                  "wins": 0
+                },
+                "quotes_are_not_verified_closing_lines": true,
+                "sportsbook_roi_not_available": true
+              }
             }
           },
           "by_market_spread": {
@@ -3777,34 +3953,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 46,
-                  "n": 109,
+                  "n": 110,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.578,
-                  "wins": 63
+                  "win_pct_ex_push": 0.5818,
+                  "wins": 64
                 },
-                "market_margin_mae": 10.42,
-                "market_total_mae": 12.164,
-                "matched_market_games": 125,
-                "model_margin_mae": 11.084,
-                "model_total_mae": 13.218,
+                "market_margin_mae": 10.437,
+                "market_total_mae": 12.177,
+                "matched_market_games": 127,
+                "model_margin_mae": 11.0,
+                "model_total_mae": 13.292,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 26,
-                  "n": 46,
+                  "losses": 28,
+                  "n": 48,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4348,
+                  "win_pct_ex_push": 0.4167,
                   "wins": 20
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.664,
-              "margin_mae_delta_vs_v04": 0.697,
-              "matched_source_quotes": 125,
+              "margin_mae_delta_vs_market": 0.563,
+              "margin_mae_delta_vs_v04": 0.658,
+              "matched_source_quotes": 127,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 125,
-                  "su_accuracy": 0.992,
-                  "su_correct": 124,
+                  "games": 127,
+                  "su_accuracy": 0.9921,
+                  "su_correct": 126,
                   "su_incorrect": 1
                 },
                 "ats_losses": {
@@ -3814,9 +3990,9 @@
                   "su_incorrect": 0
                 },
                 "ats_passes_below_edge": {
-                  "games": 16,
+                  "games": 17,
                   "su_accuracy": 1.0,
-                  "su_correct": 16,
+                  "su_correct": 17,
                   "su_incorrect": 0
                 },
                 "ats_pushes": {
@@ -3826,35 +4002,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 63,
-                  "su_accuracy": 0.9841,
-                  "su_correct": 62,
+                  "games": 64,
+                  "su_accuracy": 0.9844,
+                  "su_correct": 63,
                   "su_incorrect": 1
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 125,
+                "quoted_games": 127,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 1.054,
-              "total_mae_delta_vs_v04": -0.189,
+              "total_mae_delta_vs_market": 1.115,
+              "total_mae_delta_vs_v04": -0.21,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 32,
-                  "n": 83,
+                  "n": 84,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.6145,
-                  "wins": 51
+                  "win_pct_ex_push": 0.619,
+                  "wins": 52
                 },
-                "market_margin_mae": 10.42,
-                "market_total_mae": 12.164,
-                "matched_market_games": 125,
-                "model_margin_mae": 10.387,
-                "model_total_mae": 13.407,
+                "market_margin_mae": 10.437,
+                "market_total_mae": 12.177,
+                "matched_market_games": 127,
+                "model_margin_mae": 10.342,
+                "model_total_mae": 13.502,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 33,
-                  "n": 60,
+                  "losses": 35,
+                  "n": 62,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.45,
+                  "win_pct_ex_push": 0.4355,
                   "wins": 27
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -3955,34 +4131,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 82,
-                  "n": 158,
+                  "n": 159,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.481,
-                  "wins": 76
+                  "win_pct_ex_push": 0.4843,
+                  "wins": 77
                 },
-                "market_margin_mae": 9.869,
-                "market_total_mae": 12.898,
-                "matched_market_games": 314,
-                "model_margin_mae": 10.598,
-                "model_total_mae": 13.375,
+                "market_margin_mae": 9.88,
+                "market_total_mae": 12.899,
+                "matched_market_games": 316,
+                "model_margin_mae": 10.567,
+                "model_total_mae": 13.404,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 57,
-                  "n": 124,
+                  "losses": 59,
+                  "n": 126,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5403,
+                  "win_pct_ex_push": 0.5317,
                   "wins": 67
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.729,
-              "margin_mae_delta_vs_v04": -0.037,
-              "matched_source_quotes": 314,
+              "margin_mae_delta_vs_market": 0.687,
+              "margin_mae_delta_vs_v04": -0.048,
+              "matched_source_quotes": 316,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 314,
-                  "su_accuracy": 0.7548,
-                  "su_correct": 237,
+                  "games": 316,
+                  "su_accuracy": 0.7563,
+                  "su_correct": 239,
                   "su_incorrect": 77
                 },
                 "ats_losses": {
@@ -3992,9 +4168,9 @@
                   "su_incorrect": 22
                 },
                 "ats_passes_below_edge": {
-                  "games": 156,
-                  "su_accuracy": 0.6923,
-                  "su_correct": 108,
+                  "games": 157,
+                  "su_accuracy": 0.6943,
+                  "su_correct": 109,
                   "su_incorrect": 48
                 },
                 "ats_pushes": {
@@ -4004,35 +4180,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 76,
-                  "su_accuracy": 0.9079,
-                  "su_correct": 69,
+                  "games": 77,
+                  "su_accuracy": 0.9091,
+                  "su_correct": 70,
                   "su_incorrect": 7
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 314,
+                "quoted_games": 316,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.477,
-              "total_mae_delta_vs_v04": -0.48,
+              "total_mae_delta_vs_market": 0.505,
+              "total_mae_delta_vs_v04": -0.487,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 85,
-                  "n": 156,
+                  "n": 157,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4551,
-                  "wins": 71
+                  "win_pct_ex_push": 0.4586,
+                  "wins": 72
                 },
-                "market_margin_mae": 9.869,
-                "market_total_mae": 12.898,
-                "matched_market_games": 314,
-                "model_margin_mae": 10.635,
-                "model_total_mae": 13.855,
+                "market_margin_mae": 9.88,
+                "market_total_mae": 12.899,
+                "matched_market_games": 316,
+                "model_margin_mae": 10.615,
+                "model_total_mae": 13.891,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 70,
-                  "n": 145,
+                  "losses": 72,
+                  "n": 147,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5172,
+                  "win_pct_ex_push": 0.5102,
                   "wins": 75
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -4221,34 +4397,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 38,
-                  "n": 74,
-                  "pushes": 0,
-                  "win_pct_ex_push": 0.4865,
-                  "wins": 36
-                },
-                "market_margin_mae": 9.579,
-                "market_total_mae": 13.107,
-                "matched_market_games": 191,
-                "model_margin_mae": 9.904,
-                "model_total_mae": 13.398,
-                "ou_with_min4pt_model_edge": {
-                  "losses": 34,
                   "n": 75,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5467,
+                  "win_pct_ex_push": 0.4933,
+                  "wins": 37
+                },
+                "market_margin_mae": 9.598,
+                "market_total_mae": 13.106,
+                "matched_market_games": 193,
+                "model_margin_mae": 9.861,
+                "model_total_mae": 13.444,
+                "ou_with_min4pt_model_edge": {
+                  "losses": 36,
+                  "n": 77,
+                  "pushes": 0,
+                  "win_pct_ex_push": 0.5325,
                   "wins": 41
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.325,
-              "margin_mae_delta_vs_v04": -0.215,
-              "matched_source_quotes": 191,
+              "margin_mae_delta_vs_market": 0.263,
+              "margin_mae_delta_vs_v04": -0.232,
+              "matched_source_quotes": 193,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 191,
-                  "su_accuracy": 0.7539,
-                  "su_correct": 144,
+                  "games": 193,
+                  "su_accuracy": 0.7565,
+                  "su_correct": 146,
                   "su_incorrect": 47
                 },
                 "ats_losses": {
@@ -4258,9 +4434,9 @@
                   "su_incorrect": 12
                 },
                 "ats_passes_below_edge": {
-                  "games": 117,
-                  "su_accuracy": 0.7265,
-                  "su_correct": 85,
+                  "games": 118,
+                  "su_accuracy": 0.7288,
+                  "su_correct": 86,
                   "su_incorrect": 32
                 },
                 "ats_pushes": {
@@ -4270,35 +4446,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 36,
-                  "su_accuracy": 0.9167,
-                  "su_correct": 33,
+                  "games": 37,
+                  "su_accuracy": 0.9189,
+                  "su_correct": 34,
                   "su_incorrect": 3
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 191,
+                "quoted_games": 193,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.291,
-              "total_mae_delta_vs_v04": -0.488,
+              "total_mae_delta_vs_market": 0.338,
+              "total_mae_delta_vs_v04": -0.499,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 46,
-                  "n": 84,
+                  "n": 85,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4524,
-                  "wins": 38
+                  "win_pct_ex_push": 0.4588,
+                  "wins": 39
                 },
-                "market_margin_mae": 9.579,
-                "market_total_mae": 13.107,
-                "matched_market_games": 191,
-                "model_margin_mae": 10.119,
-                "model_total_mae": 13.886,
+                "market_margin_mae": 9.598,
+                "market_total_mae": 13.106,
+                "matched_market_games": 193,
+                "model_margin_mae": 10.093,
+                "model_total_mae": 13.943,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 47,
-                  "n": 94,
+                  "losses": 49,
+                  "n": 96,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5,
+                  "win_pct_ex_push": 0.4896,
                   "wins": 47
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -4306,42 +4482,42 @@
               }
             }
           },
-          "completed_frozen_pairs": 482,
-          "market_quote_coverage_pct": 95.23,
-          "matched_market_games": 459,
+          "completed_frozen_pairs": 484,
+          "market_quote_coverage_pct": 95.25,
+          "matched_market_games": 461,
           "notes": "Observed and source-hashed pretip bookmaker quotes only, not verified closings, no odds/ROI, do not infer significance from small edge-qualified ATS/O-U selections. Same source quote is used for v0.4 and each challenger.",
           "summary": {
             "challenger": {
               "ats_with_min3pt_model_edge": {
                 "losses": 110,
-                "n": 212,
+                "n": 213,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4811,
-                "wins": 102
+                "win_pct_ex_push": 0.4836,
+                "wins": 103
               },
-              "market_margin_mae": 9.67,
-              "market_total_mae": 13.193,
-              "matched_market_games": 459,
-              "model_margin_mae": 10.29,
-              "model_total_mae": 13.706,
+              "market_margin_mae": 9.678,
+              "market_total_mae": 13.192,
+              "matched_market_games": 461,
+              "model_margin_mae": 10.271,
+              "model_total_mae": 13.725,
               "ou_with_min4pt_model_edge": {
-                "losses": 88,
-                "n": 182,
+                "losses": 90,
+                "n": 184,
                 "pushes": 0,
-                "win_pct_ex_push": 0.5165,
+                "win_pct_ex_push": 0.5109,
                 "wins": 94
               },
               "quotes_are_not_verified_closing_lines": true,
               "sportsbook_roi_not_available": true
             },
-            "margin_mae_delta_vs_market": 0.62,
-            "margin_mae_delta_vs_v04": -0.059,
-            "matched_source_quotes": 459,
+            "margin_mae_delta_vs_market": 0.593,
+            "margin_mae_delta_vs_v04": -0.066,
+            "matched_source_quotes": 461,
             "su_by_ats_result": {
               "all_with_su_evidence": {
-                "games": 459,
-                "su_accuracy": 0.7582,
-                "su_correct": 348,
+                "games": 461,
+                "su_accuracy": 0.7592,
+                "su_correct": 350,
                 "su_incorrect": 111
               },
               "ats_losses": {
@@ -4351,9 +4527,9 @@
                 "su_incorrect": 27
               },
               "ats_passes_below_edge": {
-                "games": 247,
-                "su_accuracy": 0.6923,
-                "su_correct": 171,
+                "games": 248,
+                "su_accuracy": 0.6935,
+                "su_correct": 172,
                 "su_incorrect": 76
               },
               "ats_pushes": {
@@ -4363,35 +4539,35 @@
                 "su_incorrect": 0
               },
               "ats_wins": {
-                "games": 102,
-                "su_accuracy": 0.9216,
-                "su_correct": 94,
+                "games": 103,
+                "su_accuracy": 0.9223,
+                "su_correct": 95,
                 "su_incorrect": 8
               },
               "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-              "quoted_games": 459,
+              "quoted_games": 461,
               "su_unavailable": 0
             },
-            "total_mae_delta_vs_market": 0.513,
-            "total_mae_delta_vs_v04": -0.438,
+            "total_mae_delta_vs_market": 0.533,
+            "total_mae_delta_vs_v04": -0.441,
             "v04": {
               "ats_with_min3pt_model_edge": {
                 "losses": 115,
-                "n": 214,
+                "n": 215,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4626,
-                "wins": 99
+                "win_pct_ex_push": 0.4651,
+                "wins": 100
               },
-              "market_margin_mae": 9.67,
-              "market_total_mae": 13.193,
-              "matched_market_games": 459,
-              "model_margin_mae": 10.349,
-              "model_total_mae": 14.144,
+              "market_margin_mae": 9.678,
+              "market_total_mae": 13.192,
+              "matched_market_games": 461,
+              "model_margin_mae": 10.337,
+              "model_total_mae": 14.166,
               "ou_with_min4pt_model_edge": {
-                "losses": 112,
-                "n": 223,
+                "losses": 114,
+                "n": 225,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4978,
+                "win_pct_ex_push": 0.4933,
                 "wins": 111
               },
               "quotes_are_not_verified_closing_lines": true,
@@ -4402,21 +4578,21 @@
         "same_quote_simulator": {
           "ats_with_min3pt_model_edge": {
             "losses": 110,
-            "n": 212,
+            "n": 213,
             "pushes": 0,
-            "win_pct_ex_push": 0.4811,
-            "wins": 102
+            "win_pct_ex_push": 0.4836,
+            "wins": 103
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 10.29,
-          "model_total_mae": 13.706,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 10.271,
+          "model_total_mae": 13.725,
           "ou_with_min4pt_model_edge": {
-            "losses": 88,
-            "n": 182,
+            "losses": 90,
+            "n": 184,
             "pushes": 0,
-            "win_pct_ex_push": 0.5165,
+            "win_pct_ex_push": 0.5109,
             "wins": 94
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -4425,45 +4601,45 @@
         "same_quote_v04": {
           "ats_with_min3pt_model_edge": {
             "losses": 115,
-            "n": 214,
+            "n": 215,
             "pushes": 0,
-            "win_pct_ex_push": 0.4626,
-            "wins": 99
+            "win_pct_ex_push": 0.4651,
+            "wins": 100
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 10.349,
-          "model_total_mae": 14.144,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 10.337,
+          "model_total_mae": 14.166,
           "ou_with_min4pt_model_edge": {
-            "losses": 112,
-            "n": 223,
+            "losses": 114,
+            "n": 225,
             "pushes": 0,
-            "win_pct_ex_push": 0.4978,
+            "win_pct_ex_push": 0.4933,
             "wins": 111
           },
           "quotes_are_not_verified_closing_lines": true,
           "sportsbook_roi_not_available": true
         },
         "simulator": {
-          "brier": 0.1623,
-          "margin_bias": -1.192,
-          "margin_mae": 10.251,
-          "n": 482,
-          "su_accuracy": 0.7573,
-          "total_mae": 13.745
+          "brier": 0.1617,
+          "margin_bias": -1.166,
+          "margin_mae": 10.233,
+          "n": 484,
+          "su_accuracy": 0.7583,
+          "total_mae": 13.762
         },
         "v04": {
-          "brier": 0.1685,
-          "margin_bias": -0.37,
-          "margin_mae": 10.319,
-          "n": 482,
-          "su_accuracy": 0.7344,
-          "total_mae": 14.177
+          "brier": 0.1678,
+          "margin_bias": -0.338,
+          "margin_mae": 10.308,
+          "n": 484,
+          "su_accuracy": 0.7355,
+          "total_mae": 14.199
         }
       },
       "blend40": {
-        "frozen_pairs": 482,
+        "frozen_pairs": 484,
         "market_relative_context": {
           "by_game_date_utc": {
             "2026-11-13": {
@@ -5873,6 +6049,94 @@
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               }
+            },
+            "2026-11-30": {
+              "challenger": {
+                "ats_with_min3pt_model_edge": {
+                  "losses": 0,
+                  "n": 2,
+                  "pushes": 0,
+                  "win_pct_ex_push": 1.0,
+                  "wins": 2
+                },
+                "market_margin_mae": 11.5,
+                "market_total_mae": 13.0,
+                "matched_market_games": 2,
+                "model_margin_mae": 5.655,
+                "model_total_mae": 17.505,
+                "ou_with_min4pt_model_edge": {
+                  "losses": 1,
+                  "n": 1,
+                  "pushes": 0,
+                  "win_pct_ex_push": 0.0,
+                  "wins": 0
+                },
+                "quotes_are_not_verified_closing_lines": true,
+                "sportsbook_roi_not_available": true
+              },
+              "margin_mae_delta_vs_market": -5.845,
+              "margin_mae_delta_vs_v04": -1.885,
+              "matched_source_quotes": 2,
+              "su_by_ats_result": {
+                "all_with_su_evidence": {
+                  "games": 2,
+                  "su_accuracy": 1.0,
+                  "su_correct": 2,
+                  "su_incorrect": 0
+                },
+                "ats_losses": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_passes_below_edge": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_pushes": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_wins": {
+                  "games": 2,
+                  "su_accuracy": 1.0,
+                  "su_correct": 2,
+                  "su_incorrect": 0
+                },
+                "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
+                "quoted_games": 2,
+                "su_unavailable": 0
+              },
+              "total_mae_delta_vs_market": 4.505,
+              "total_mae_delta_vs_v04": -1.925,
+              "v04": {
+                "ats_with_min3pt_model_edge": {
+                  "losses": 0,
+                  "n": 1,
+                  "pushes": 0,
+                  "win_pct_ex_push": 1.0,
+                  "wins": 1
+                },
+                "market_margin_mae": 11.5,
+                "market_total_mae": 13.0,
+                "matched_market_games": 2,
+                "model_margin_mae": 7.54,
+                "model_total_mae": 19.43,
+                "ou_with_min4pt_model_edge": {
+                  "losses": 2,
+                  "n": 2,
+                  "pushes": 0,
+                  "win_pct_ex_push": 0.0,
+                  "wins": 0
+                },
+                "quotes_are_not_verified_closing_lines": true,
+                "sportsbook_roi_not_available": true
+              }
             }
           },
           "by_market_spread": {
@@ -5968,34 +6232,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 53,
-                  "n": 119,
+                  "n": 121,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5546,
-                  "wins": 66
+                  "win_pct_ex_push": 0.562,
+                  "wins": 68
                 },
-                "market_margin_mae": 10.42,
-                "market_total_mae": 12.164,
-                "matched_market_games": 125,
-                "model_margin_mae": 12.08,
-                "model_total_mae": 13.031,
+                "market_margin_mae": 10.437,
+                "market_total_mae": 12.177,
+                "matched_market_games": 127,
+                "model_margin_mae": 11.979,
+                "model_total_mae": 13.101,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 26,
-                  "n": 49,
+                  "losses": 27,
+                  "n": 50,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4694,
+                  "win_pct_ex_push": 0.46,
                   "wins": 23
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 1.66,
-              "margin_mae_delta_vs_v04": 1.693,
-              "matched_source_quotes": 125,
+              "margin_mae_delta_vs_market": 1.542,
+              "margin_mae_delta_vs_v04": 1.637,
+              "matched_source_quotes": 127,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 125,
-                  "su_accuracy": 0.992,
-                  "su_correct": 124,
+                  "games": 127,
+                  "su_accuracy": 0.9921,
+                  "su_correct": 126,
                   "su_incorrect": 1
                 },
                 "ats_losses": {
@@ -6017,35 +6281,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 66,
-                  "su_accuracy": 0.9848,
-                  "su_correct": 65,
+                  "games": 68,
+                  "su_accuracy": 0.9853,
+                  "su_correct": 67,
                   "su_incorrect": 1
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 125,
+                "quoted_games": 127,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.867,
-              "total_mae_delta_vs_v04": -0.376,
+              "total_mae_delta_vs_market": 0.924,
+              "total_mae_delta_vs_v04": -0.401,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 32,
-                  "n": 83,
+                  "n": 84,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.6145,
-                  "wins": 51
+                  "win_pct_ex_push": 0.619,
+                  "wins": 52
                 },
-                "market_margin_mae": 10.42,
-                "market_total_mae": 12.164,
-                "matched_market_games": 125,
-                "model_margin_mae": 10.387,
-                "model_total_mae": 13.407,
+                "market_margin_mae": 10.437,
+                "market_total_mae": 12.177,
+                "matched_market_games": 127,
+                "model_margin_mae": 10.342,
+                "model_total_mae": 13.502,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 33,
-                  "n": 60,
+                  "losses": 35,
+                  "n": 62,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.45,
+                  "win_pct_ex_push": 0.4355,
                   "wins": 27
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -6146,34 +6410,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 85,
-                  "n": 169,
+                  "n": 171,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.497,
-                  "wins": 84
+                  "win_pct_ex_push": 0.5029,
+                  "wins": 86
                 },
-                "market_margin_mae": 9.869,
-                "market_total_mae": 12.898,
-                "matched_market_games": 314,
-                "model_margin_mae": 10.743,
-                "model_total_mae": 13.309,
+                "market_margin_mae": 9.88,
+                "market_total_mae": 12.899,
+                "matched_market_games": 316,
+                "model_margin_mae": 10.711,
+                "model_total_mae": 13.336,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 58,
-                  "n": 127,
+                  "losses": 59,
+                  "n": 128,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5433,
+                  "win_pct_ex_push": 0.5391,
                   "wins": 69
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.874,
-              "margin_mae_delta_vs_v04": 0.108,
-              "matched_source_quotes": 314,
+              "margin_mae_delta_vs_market": 0.831,
+              "margin_mae_delta_vs_v04": 0.096,
+              "matched_source_quotes": 316,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 314,
-                  "su_accuracy": 0.758,
-                  "su_correct": 238,
+                  "games": 316,
+                  "su_accuracy": 0.7595,
+                  "su_correct": 240,
                   "su_incorrect": 76
                 },
                 "ats_losses": {
@@ -6195,35 +6459,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 84,
-                  "su_accuracy": 0.8929,
-                  "su_correct": 75,
+                  "games": 86,
+                  "su_accuracy": 0.8953,
+                  "su_correct": 77,
                   "su_incorrect": 9
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 314,
+                "quoted_games": 316,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.411,
-              "total_mae_delta_vs_v04": -0.546,
+              "total_mae_delta_vs_market": 0.437,
+              "total_mae_delta_vs_v04": -0.555,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 85,
-                  "n": 156,
+                  "n": 157,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4551,
-                  "wins": 71
+                  "win_pct_ex_push": 0.4586,
+                  "wins": 72
                 },
-                "market_margin_mae": 9.869,
-                "market_total_mae": 12.898,
-                "matched_market_games": 314,
-                "model_margin_mae": 10.635,
-                "model_total_mae": 13.855,
+                "market_margin_mae": 9.88,
+                "market_total_mae": 12.899,
+                "matched_market_games": 316,
+                "model_margin_mae": 10.615,
+                "model_total_mae": 13.891,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 70,
-                  "n": 145,
+                  "losses": 72,
+                  "n": 147,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5172,
+                  "win_pct_ex_push": 0.5102,
                   "wins": 75
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -6412,34 +6676,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 38,
-                  "n": 81,
+                  "n": 83,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5309,
-                  "wins": 43
+                  "win_pct_ex_push": 0.5422,
+                  "wins": 45
                 },
-                "market_margin_mae": 9.579,
-                "market_total_mae": 13.107,
-                "matched_market_games": 191,
-                "model_margin_mae": 9.959,
-                "model_total_mae": 13.408,
+                "market_margin_mae": 9.598,
+                "market_total_mae": 13.106,
+                "matched_market_games": 193,
+                "model_margin_mae": 9.915,
+                "model_total_mae": 13.451,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 34,
-                  "n": 69,
+                  "losses": 35,
+                  "n": 70,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5072,
+                  "win_pct_ex_push": 0.5,
                   "wins": 35
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.38,
-              "margin_mae_delta_vs_v04": -0.16,
-              "matched_source_quotes": 191,
+              "margin_mae_delta_vs_market": 0.317,
+              "margin_mae_delta_vs_v04": -0.178,
+              "matched_source_quotes": 193,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 191,
-                  "su_accuracy": 0.7696,
-                  "su_correct": 147,
+                  "games": 193,
+                  "su_accuracy": 0.772,
+                  "su_correct": 149,
                   "su_incorrect": 44
                 },
                 "ats_losses": {
@@ -6461,35 +6725,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 43,
-                  "su_accuracy": 0.8837,
-                  "su_correct": 38,
+                  "games": 45,
+                  "su_accuracy": 0.8889,
+                  "su_correct": 40,
                   "su_incorrect": 5
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 191,
+                "quoted_games": 193,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.301,
-              "total_mae_delta_vs_v04": -0.478,
+              "total_mae_delta_vs_market": 0.345,
+              "total_mae_delta_vs_v04": -0.492,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 46,
-                  "n": 84,
+                  "n": 85,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4524,
-                  "wins": 38
+                  "win_pct_ex_push": 0.4588,
+                  "wins": 39
                 },
-                "market_margin_mae": 9.579,
-                "market_total_mae": 13.107,
-                "matched_market_games": 191,
-                "model_margin_mae": 10.119,
-                "model_total_mae": 13.886,
+                "market_margin_mae": 9.598,
+                "market_total_mae": 13.106,
+                "matched_market_games": 193,
+                "model_margin_mae": 10.093,
+                "model_total_mae": 13.943,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 47,
-                  "n": 94,
+                  "losses": 49,
+                  "n": 96,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5,
+                  "win_pct_ex_push": 0.4896,
                   "wins": 47
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -6497,42 +6761,42 @@
               }
             }
           },
-          "completed_frozen_pairs": 482,
-          "market_quote_coverage_pct": 95.23,
-          "matched_market_games": 459,
+          "completed_frozen_pairs": 484,
+          "market_quote_coverage_pct": 95.25,
+          "matched_market_games": 461,
           "notes": "Observed and source-hashed pretip bookmaker quotes only, not verified closings, no odds/ROI, do not infer significance from small edge-qualified ATS/O-U selections. Same source quote is used for v0.4 and each challenger.",
           "summary": {
             "challenger": {
               "ats_with_min3pt_model_edge": {
                 "losses": 117,
-                "n": 230,
+                "n": 232,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4913,
-                "wins": 113
+                "win_pct_ex_push": 0.4957,
+                "wins": 115
               },
-              "market_margin_mae": 9.67,
-              "market_total_mae": 13.193,
-              "matched_market_games": 459,
-              "model_margin_mae": 10.499,
-              "model_total_mae": 13.644,
+              "market_margin_mae": 9.678,
+              "market_total_mae": 13.192,
+              "matched_market_games": 461,
+              "model_margin_mae": 10.478,
+              "model_total_mae": 13.66,
               "ou_with_min4pt_model_edge": {
-                "losses": 88,
-                "n": 180,
+                "losses": 89,
+                "n": 181,
                 "pushes": 0,
-                "win_pct_ex_push": 0.5111,
+                "win_pct_ex_push": 0.5083,
                 "wins": 92
               },
               "quotes_are_not_verified_closing_lines": true,
               "sportsbook_roi_not_available": true
             },
-            "margin_mae_delta_vs_market": 0.829,
-            "margin_mae_delta_vs_v04": 0.15,
-            "matched_source_quotes": 459,
+            "margin_mae_delta_vs_market": 0.8,
+            "margin_mae_delta_vs_v04": 0.141,
+            "matched_source_quotes": 461,
             "su_by_ats_result": {
               "all_with_su_evidence": {
-                "games": 459,
-                "su_accuracy": 0.7603,
-                "su_correct": 349,
+                "games": 461,
+                "su_accuracy": 0.7614,
+                "su_correct": 351,
                 "su_incorrect": 110
               },
               "ats_losses": {
@@ -6554,35 +6818,35 @@
                 "su_incorrect": 0
               },
               "ats_wins": {
-                "games": 113,
-                "su_accuracy": 0.9027,
-                "su_correct": 102,
+                "games": 115,
+                "su_accuracy": 0.9043,
+                "su_correct": 104,
                 "su_incorrect": 11
               },
               "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-              "quoted_games": 459,
+              "quoted_games": 461,
               "su_unavailable": 0
             },
-            "total_mae_delta_vs_market": 0.451,
-            "total_mae_delta_vs_v04": -0.5,
+            "total_mae_delta_vs_market": 0.468,
+            "total_mae_delta_vs_v04": -0.506,
             "v04": {
               "ats_with_min3pt_model_edge": {
                 "losses": 115,
-                "n": 214,
+                "n": 215,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4626,
-                "wins": 99
+                "win_pct_ex_push": 0.4651,
+                "wins": 100
               },
-              "market_margin_mae": 9.67,
-              "market_total_mae": 13.193,
-              "matched_market_games": 459,
-              "model_margin_mae": 10.349,
-              "model_total_mae": 14.144,
+              "market_margin_mae": 9.678,
+              "market_total_mae": 13.192,
+              "matched_market_games": 461,
+              "model_margin_mae": 10.337,
+              "model_total_mae": 14.166,
               "ou_with_min4pt_model_edge": {
-                "losses": 112,
-                "n": 223,
+                "losses": 114,
+                "n": 225,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4978,
+                "win_pct_ex_push": 0.4933,
                 "wins": 111
               },
               "quotes_are_not_verified_closing_lines": true,
@@ -6593,21 +6857,21 @@
         "same_quote_simulator": {
           "ats_with_min3pt_model_edge": {
             "losses": 117,
-            "n": 230,
+            "n": 232,
             "pushes": 0,
-            "win_pct_ex_push": 0.4913,
-            "wins": 113
+            "win_pct_ex_push": 0.4957,
+            "wins": 115
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 10.499,
-          "model_total_mae": 13.644,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 10.478,
+          "model_total_mae": 13.66,
           "ou_with_min4pt_model_edge": {
-            "losses": 88,
-            "n": 180,
+            "losses": 89,
+            "n": 181,
             "pushes": 0,
-            "win_pct_ex_push": 0.5111,
+            "win_pct_ex_push": 0.5083,
             "wins": 92
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -6616,45 +6880,45 @@
         "same_quote_v04": {
           "ats_with_min3pt_model_edge": {
             "losses": 115,
-            "n": 214,
+            "n": 215,
             "pushes": 0,
-            "win_pct_ex_push": 0.4626,
-            "wins": 99
+            "win_pct_ex_push": 0.4651,
+            "wins": 100
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 10.349,
-          "model_total_mae": 14.144,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 10.337,
+          "model_total_mae": 14.166,
           "ou_with_min4pt_model_edge": {
-            "losses": 112,
-            "n": 223,
+            "losses": 114,
+            "n": 225,
             "pushes": 0,
-            "win_pct_ex_push": 0.4978,
+            "win_pct_ex_push": 0.4933,
             "wins": 111
           },
           "quotes_are_not_verified_closing_lines": true,
           "sportsbook_roi_not_available": true
         },
         "simulator": {
-          "brier": 0.1626,
-          "margin_bias": -1.891,
-          "margin_mae": 10.439,
-          "n": 482,
-          "su_accuracy": 0.7593,
-          "total_mae": 13.68
+          "brier": 0.1619,
+          "margin_bias": -1.871,
+          "margin_mae": 10.419,
+          "n": 484,
+          "su_accuracy": 0.7603,
+          "total_mae": 13.695
         },
         "v04": {
-          "brier": 0.1685,
-          "margin_bias": -0.37,
-          "margin_mae": 10.319,
-          "n": 482,
-          "su_accuracy": 0.7344,
-          "total_mae": 14.177
+          "brier": 0.1678,
+          "margin_bias": -0.338,
+          "margin_mae": 10.308,
+          "n": 484,
+          "su_accuracy": 0.7355,
+          "total_mae": 14.199
         }
       },
       "pure": {
-        "frozen_pairs": 482,
+        "frozen_pairs": 484,
         "market_relative_context": {
           "by_game_date_utc": {
             "2026-11-13": {
@@ -8064,6 +8328,94 @@
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               }
+            },
+            "2026-11-30": {
+              "challenger": {
+                "ats_with_min3pt_model_edge": {
+                  "losses": 0,
+                  "n": 2,
+                  "pushes": 0,
+                  "win_pct_ex_push": 1.0,
+                  "wins": 2
+                },
+                "market_margin_mae": 11.5,
+                "market_total_mae": 13.0,
+                "matched_market_games": 2,
+                "model_margin_mae": 5.385,
+                "model_total_mae": 16.32,
+                "ou_with_min4pt_model_edge": {
+                  "losses": 0,
+                  "n": 0,
+                  "pushes": 0,
+                  "win_pct_ex_push": null,
+                  "wins": 0
+                },
+                "quotes_are_not_verified_closing_lines": true,
+                "sportsbook_roi_not_available": true
+              },
+              "margin_mae_delta_vs_market": -6.115,
+              "margin_mae_delta_vs_v04": -2.155,
+              "matched_source_quotes": 2,
+              "su_by_ats_result": {
+                "all_with_su_evidence": {
+                  "games": 2,
+                  "su_accuracy": 1.0,
+                  "su_correct": 2,
+                  "su_incorrect": 0
+                },
+                "ats_losses": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_passes_below_edge": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_pushes": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_wins": {
+                  "games": 2,
+                  "su_accuracy": 1.0,
+                  "su_correct": 2,
+                  "su_incorrect": 0
+                },
+                "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
+                "quoted_games": 2,
+                "su_unavailable": 0
+              },
+              "total_mae_delta_vs_market": 3.32,
+              "total_mae_delta_vs_v04": -3.11,
+              "v04": {
+                "ats_with_min3pt_model_edge": {
+                  "losses": 0,
+                  "n": 1,
+                  "pushes": 0,
+                  "win_pct_ex_push": 1.0,
+                  "wins": 1
+                },
+                "market_margin_mae": 11.5,
+                "market_total_mae": 13.0,
+                "matched_market_games": 2,
+                "model_margin_mae": 7.54,
+                "model_total_mae": 19.43,
+                "ou_with_min4pt_model_edge": {
+                  "losses": 2,
+                  "n": 2,
+                  "pushes": 0,
+                  "win_pct_ex_push": 0.0,
+                  "wins": 0
+                },
+                "quotes_are_not_verified_closing_lines": true,
+                "sportsbook_roi_not_available": true
+              }
             }
           },
           "by_market_spread": {
@@ -8159,16 +8511,16 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 57,
-                  "n": 125,
+                  "n": 127,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.544,
-                  "wins": 68
+                  "win_pct_ex_push": 0.5512,
+                  "wins": 70
                 },
-                "market_margin_mae": 10.42,
-                "market_total_mae": 12.164,
-                "matched_market_games": 125,
-                "model_margin_mae": 15.308,
-                "model_total_mae": 13.013,
+                "market_margin_mae": 10.437,
+                "market_total_mae": 12.177,
+                "matched_market_games": 127,
+                "model_margin_mae": 15.152,
+                "model_total_mae": 13.065,
                 "ou_with_min4pt_model_edge": {
                   "losses": 29,
                   "n": 61,
@@ -8179,14 +8531,14 @@
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 4.888,
-              "margin_mae_delta_vs_v04": 4.921,
-              "matched_source_quotes": 125,
+              "margin_mae_delta_vs_market": 4.715,
+              "margin_mae_delta_vs_v04": 4.81,
+              "matched_source_quotes": 127,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 125,
-                  "su_accuracy": 0.992,
-                  "su_correct": 124,
+                  "games": 127,
+                  "su_accuracy": 0.9921,
+                  "su_correct": 126,
                   "su_incorrect": 1
                 },
                 "ats_losses": {
@@ -8208,35 +8560,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 68,
-                  "su_accuracy": 0.9853,
-                  "su_correct": 67,
+                  "games": 70,
+                  "su_accuracy": 0.9857,
+                  "su_correct": 69,
                   "su_incorrect": 1
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 125,
+                "quoted_games": 127,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.849,
-              "total_mae_delta_vs_v04": -0.394,
+              "total_mae_delta_vs_market": 0.888,
+              "total_mae_delta_vs_v04": -0.437,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 32,
-                  "n": 83,
+                  "n": 84,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.6145,
-                  "wins": 51
+                  "win_pct_ex_push": 0.619,
+                  "wins": 52
                 },
-                "market_margin_mae": 10.42,
-                "market_total_mae": 12.164,
-                "matched_market_games": 125,
-                "model_margin_mae": 10.387,
-                "model_total_mae": 13.407,
+                "market_margin_mae": 10.437,
+                "market_total_mae": 12.177,
+                "matched_market_games": 127,
+                "model_margin_mae": 10.342,
+                "model_total_mae": 13.502,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 33,
-                  "n": 60,
+                  "losses": 35,
+                  "n": 62,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.45,
+                  "win_pct_ex_push": 0.4355,
                   "wins": 27
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -8337,16 +8689,16 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 89,
-                  "n": 194,
+                  "n": 196,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5412,
-                  "wins": 105
+                  "win_pct_ex_push": 0.5459,
+                  "wins": 107
                 },
-                "market_margin_mae": 9.869,
-                "market_total_mae": 12.898,
-                "matched_market_games": 314,
-                "model_margin_mae": 11.474,
-                "model_total_mae": 13.587,
+                "market_margin_mae": 9.88,
+                "market_total_mae": 12.899,
+                "matched_market_games": 316,
+                "model_margin_mae": 11.436,
+                "model_total_mae": 13.604,
                 "ou_with_min4pt_model_edge": {
                   "losses": 72,
                   "n": 171,
@@ -8357,14 +8709,14 @@
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 1.605,
-              "margin_mae_delta_vs_v04": 0.839,
-              "matched_source_quotes": 314,
+              "margin_mae_delta_vs_market": 1.556,
+              "margin_mae_delta_vs_v04": 0.821,
+              "matched_source_quotes": 316,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 314,
-                  "su_accuracy": 0.7452,
-                  "su_correct": 234,
+                  "games": 316,
+                  "su_accuracy": 0.7468,
+                  "su_correct": 236,
                   "su_incorrect": 80
                 },
                 "ats_losses": {
@@ -8386,35 +8738,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 105,
-                  "su_accuracy": 0.8381,
-                  "su_correct": 88,
+                  "games": 107,
+                  "su_accuracy": 0.8411,
+                  "su_correct": 90,
                   "su_incorrect": 17
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 314,
+                "quoted_games": 316,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.689,
-              "total_mae_delta_vs_v04": -0.268,
+              "total_mae_delta_vs_market": 0.705,
+              "total_mae_delta_vs_v04": -0.287,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 85,
-                  "n": 156,
+                  "n": 157,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4551,
-                  "wins": 71
+                  "win_pct_ex_push": 0.4586,
+                  "wins": 72
                 },
-                "market_margin_mae": 9.869,
-                "market_total_mae": 12.898,
-                "matched_market_games": 314,
-                "model_margin_mae": 10.635,
-                "model_total_mae": 13.855,
+                "market_margin_mae": 9.88,
+                "market_total_mae": 12.899,
+                "matched_market_games": 316,
+                "model_margin_mae": 10.615,
+                "model_total_mae": 13.891,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 70,
-                  "n": 145,
+                  "losses": 72,
+                  "n": 147,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5172,
+                  "win_pct_ex_push": 0.5102,
                   "wins": 75
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -8603,16 +8955,16 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 49,
-                  "n": 112,
+                  "n": 114,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5625,
-                  "wins": 63
+                  "win_pct_ex_push": 0.5702,
+                  "wins": 65
                 },
-                "market_margin_mae": 9.579,
-                "market_total_mae": 13.107,
-                "matched_market_games": 191,
-                "model_margin_mae": 10.456,
-                "model_total_mae": 13.994,
+                "market_margin_mae": 9.598,
+                "market_total_mae": 13.106,
+                "matched_market_games": 193,
+                "model_margin_mae": 10.404,
+                "model_total_mae": 14.018,
                 "ou_with_min4pt_model_edge": {
                   "losses": 46,
                   "n": 97,
@@ -8623,14 +8975,14 @@
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.877,
-              "margin_mae_delta_vs_v04": 0.337,
-              "matched_source_quotes": 191,
+              "margin_mae_delta_vs_market": 0.806,
+              "margin_mae_delta_vs_v04": 0.311,
+              "matched_source_quotes": 193,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 191,
-                  "su_accuracy": 0.7487,
-                  "su_correct": 143,
+                  "games": 193,
+                  "su_accuracy": 0.7513,
+                  "su_correct": 145,
                   "su_incorrect": 48
                 },
                 "ats_losses": {
@@ -8652,35 +9004,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 63,
-                  "su_accuracy": 0.7937,
-                  "su_correct": 50,
+                  "games": 65,
+                  "su_accuracy": 0.8,
+                  "su_correct": 52,
                   "su_incorrect": 13
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 191,
+                "quoted_games": 193,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.887,
-              "total_mae_delta_vs_v04": 0.108,
+              "total_mae_delta_vs_market": 0.912,
+              "total_mae_delta_vs_v04": 0.075,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 46,
-                  "n": 84,
+                  "n": 85,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4524,
-                  "wins": 38
+                  "win_pct_ex_push": 0.4588,
+                  "wins": 39
                 },
-                "market_margin_mae": 9.579,
-                "market_total_mae": 13.107,
-                "matched_market_games": 191,
-                "model_margin_mae": 10.119,
-                "model_total_mae": 13.886,
+                "market_margin_mae": 9.598,
+                "market_total_mae": 13.106,
+                "matched_market_games": 193,
+                "model_margin_mae": 10.093,
+                "model_total_mae": 13.943,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 47,
-                  "n": 94,
+                  "losses": 49,
+                  "n": 96,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5,
+                  "win_pct_ex_push": 0.4896,
                   "wins": 47
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -8688,24 +9040,24 @@
               }
             }
           },
-          "completed_frozen_pairs": 482,
-          "market_quote_coverage_pct": 95.23,
-          "matched_market_games": 459,
+          "completed_frozen_pairs": 484,
+          "market_quote_coverage_pct": 95.25,
+          "matched_market_games": 461,
           "notes": "Observed and source-hashed pretip bookmaker quotes only, not verified closings, no odds/ROI, do not infer significance from small edge-qualified ATS/O-U selections. Same source quote is used for v0.4 and each challenger.",
           "summary": {
             "challenger": {
               "ats_with_min3pt_model_edge": {
                 "losses": 129,
-                "n": 276,
+                "n": 278,
                 "pushes": 0,
-                "win_pct_ex_push": 0.5326,
-                "wins": 147
+                "win_pct_ex_push": 0.536,
+                "wins": 149
               },
-              "market_margin_mae": 9.67,
-              "market_total_mae": 13.193,
-              "matched_market_games": 459,
-              "model_margin_mae": 11.368,
-              "model_total_mae": 13.988,
+              "market_margin_mae": 9.678,
+              "market_total_mae": 13.192,
+              "matched_market_games": 461,
+              "model_margin_mae": 11.342,
+              "model_total_mae": 13.998,
               "ou_with_min4pt_model_edge": {
                 "losses": 108,
                 "n": 243,
@@ -8716,14 +9068,14 @@
               "quotes_are_not_verified_closing_lines": true,
               "sportsbook_roi_not_available": true
             },
-            "margin_mae_delta_vs_market": 1.698,
-            "margin_mae_delta_vs_v04": 1.019,
-            "matched_source_quotes": 459,
+            "margin_mae_delta_vs_market": 1.664,
+            "margin_mae_delta_vs_v04": 1.005,
+            "matched_source_quotes": 461,
             "su_by_ats_result": {
               "all_with_su_evidence": {
-                "games": 459,
-                "su_accuracy": 0.7451,
-                "su_correct": 342,
+                "games": 461,
+                "su_accuracy": 0.7462,
+                "su_correct": 344,
                 "su_incorrect": 117
               },
               "ats_losses": {
@@ -8745,35 +9097,35 @@
                 "su_incorrect": 0
               },
               "ats_wins": {
-                "games": 147,
-                "su_accuracy": 0.8367,
-                "su_correct": 123,
+                "games": 149,
+                "su_accuracy": 0.8389,
+                "su_correct": 125,
                 "su_incorrect": 24
               },
               "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-              "quoted_games": 459,
+              "quoted_games": 461,
               "su_unavailable": 0
             },
-            "total_mae_delta_vs_market": 0.795,
-            "total_mae_delta_vs_v04": -0.156,
+            "total_mae_delta_vs_market": 0.806,
+            "total_mae_delta_vs_v04": -0.168,
             "v04": {
               "ats_with_min3pt_model_edge": {
                 "losses": 115,
-                "n": 214,
+                "n": 215,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4626,
-                "wins": 99
+                "win_pct_ex_push": 0.4651,
+                "wins": 100
               },
-              "market_margin_mae": 9.67,
-              "market_total_mae": 13.193,
-              "matched_market_games": 459,
-              "model_margin_mae": 10.349,
-              "model_total_mae": 14.144,
+              "market_margin_mae": 9.678,
+              "market_total_mae": 13.192,
+              "matched_market_games": 461,
+              "model_margin_mae": 10.337,
+              "model_total_mae": 14.166,
               "ou_with_min4pt_model_edge": {
-                "losses": 112,
-                "n": 223,
+                "losses": 114,
+                "n": 225,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4978,
+                "win_pct_ex_push": 0.4933,
                 "wins": 111
               },
               "quotes_are_not_verified_closing_lines": true,
@@ -8784,16 +9136,16 @@
         "same_quote_simulator": {
           "ats_with_min3pt_model_edge": {
             "losses": 129,
-            "n": 276,
+            "n": 278,
             "pushes": 0,
-            "win_pct_ex_push": 0.5326,
-            "wins": 147
+            "win_pct_ex_push": 0.536,
+            "wins": 149
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 11.368,
-          "model_total_mae": 13.988,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 11.342,
+          "model_total_mae": 13.998,
           "ou_with_min4pt_model_edge": {
             "losses": 108,
             "n": 243,
@@ -8807,45 +9159,45 @@
         "same_quote_v04": {
           "ats_with_min3pt_model_edge": {
             "losses": 115,
-            "n": 214,
+            "n": 215,
             "pushes": 0,
-            "win_pct_ex_push": 0.4626,
-            "wins": 99
+            "win_pct_ex_push": 0.4651,
+            "wins": 100
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 10.349,
-          "model_total_mae": 14.144,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 10.337,
+          "model_total_mae": 14.166,
           "ou_with_min4pt_model_edge": {
-            "losses": 112,
-            "n": 223,
+            "losses": 114,
+            "n": 225,
             "pushes": 0,
-            "win_pct_ex_push": 0.4978,
+            "win_pct_ex_push": 0.4933,
             "wins": 111
           },
           "quotes_are_not_verified_closing_lines": true,
           "sportsbook_roi_not_available": true
         },
         "simulator": {
-          "brier": 0.1719,
-          "margin_bias": -3.534,
-          "margin_mae": 11.249,
-          "n": 482,
-          "su_accuracy": 0.7407,
-          "total_mae": 13.99
+          "brier": 0.1713,
+          "margin_bias": -3.533,
+          "margin_mae": 11.225,
+          "n": 484,
+          "su_accuracy": 0.7417,
+          "total_mae": 14.0
         },
         "v04": {
-          "brier": 0.1685,
-          "margin_bias": -0.37,
-          "margin_mae": 10.319,
-          "n": 482,
-          "su_accuracy": 0.7344,
-          "total_mae": 14.177
+          "brier": 0.1678,
+          "margin_bias": -0.338,
+          "margin_mae": 10.308,
+          "n": 484,
+          "su_accuracy": 0.7355,
+          "total_mae": 14.199
         }
       },
       "split_total20": {
-        "frozen_pairs": 480,
+        "frozen_pairs": 482,
         "market_relative_context": {
           "by_game_date_utc": {
             "2026-11-14": {
@@ -10167,6 +10519,94 @@
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               }
+            },
+            "2026-11-30": {
+              "challenger": {
+                "ats_with_min3pt_model_edge": {
+                  "losses": 0,
+                  "n": 1,
+                  "pushes": 0,
+                  "win_pct_ex_push": 1.0,
+                  "wins": 1
+                },
+                "market_margin_mae": 11.5,
+                "market_total_mae": 13.0,
+                "matched_market_games": 2,
+                "model_margin_mae": 7.305,
+                "model_total_mae": 17.895,
+                "ou_with_min4pt_model_edge": {
+                  "losses": 2,
+                  "n": 2,
+                  "pushes": 0,
+                  "win_pct_ex_push": 0.0,
+                  "wins": 0
+                },
+                "quotes_are_not_verified_closing_lines": true,
+                "sportsbook_roi_not_available": true
+              },
+              "margin_mae_delta_vs_market": -4.195,
+              "margin_mae_delta_vs_v04": -0.235,
+              "matched_source_quotes": 2,
+              "su_by_ats_result": {
+                "all_with_su_evidence": {
+                  "games": 2,
+                  "su_accuracy": 1.0,
+                  "su_correct": 2,
+                  "su_incorrect": 0
+                },
+                "ats_losses": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_passes_below_edge": {
+                  "games": 1,
+                  "su_accuracy": 1.0,
+                  "su_correct": 1,
+                  "su_incorrect": 0
+                },
+                "ats_pushes": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_wins": {
+                  "games": 1,
+                  "su_accuracy": 1.0,
+                  "su_correct": 1,
+                  "su_incorrect": 0
+                },
+                "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
+                "quoted_games": 2,
+                "su_unavailable": 0
+              },
+              "total_mae_delta_vs_market": 4.895,
+              "total_mae_delta_vs_v04": -1.535,
+              "v04": {
+                "ats_with_min3pt_model_edge": {
+                  "losses": 0,
+                  "n": 1,
+                  "pushes": 0,
+                  "win_pct_ex_push": 1.0,
+                  "wins": 1
+                },
+                "market_margin_mae": 11.5,
+                "market_total_mae": 13.0,
+                "matched_market_games": 2,
+                "model_margin_mae": 7.54,
+                "model_total_mae": 19.43,
+                "ou_with_min4pt_model_edge": {
+                  "losses": 2,
+                  "n": 2,
+                  "pushes": 0,
+                  "win_pct_ex_push": 0.0,
+                  "wins": 0
+                },
+                "quotes_are_not_verified_closing_lines": true,
+                "sportsbook_roi_not_available": true
+              }
             }
           },
           "by_market_spread": {
@@ -10262,34 +10702,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 35,
-                  "n": 88,
+                  "n": 89,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.6023,
-                  "wins": 53
+                  "win_pct_ex_push": 0.6067,
+                  "wins": 54
                 },
-                "market_margin_mae": 10.42,
-                "market_total_mae": 12.164,
-                "matched_market_games": 125,
-                "model_margin_mae": 10.49,
-                "model_total_mae": 13.218,
+                "market_margin_mae": 10.437,
+                "market_total_mae": 12.177,
+                "matched_market_games": 127,
+                "model_margin_mae": 10.44,
+                "model_total_mae": 13.292,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 26,
-                  "n": 46,
+                  "losses": 28,
+                  "n": 48,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4348,
+                  "win_pct_ex_push": 0.4167,
                   "wins": 20
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.07,
-              "margin_mae_delta_vs_v04": 0.103,
-              "matched_source_quotes": 125,
+              "margin_mae_delta_vs_market": 0.003,
+              "margin_mae_delta_vs_v04": 0.098,
+              "matched_source_quotes": 127,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 125,
-                  "su_accuracy": 0.992,
-                  "su_correct": 124,
+                  "games": 127,
+                  "su_accuracy": 0.9921,
+                  "su_correct": 126,
                   "su_incorrect": 1
                 },
                 "ats_losses": {
@@ -10299,9 +10739,9 @@
                   "su_incorrect": 0
                 },
                 "ats_passes_below_edge": {
-                  "games": 37,
-                  "su_accuracy": 0.973,
-                  "su_correct": 36,
+                  "games": 38,
+                  "su_accuracy": 0.9737,
+                  "su_correct": 37,
                   "su_incorrect": 1
                 },
                 "ats_pushes": {
@@ -10311,35 +10751,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 53,
+                  "games": 54,
                   "su_accuracy": 1.0,
-                  "su_correct": 53,
+                  "su_correct": 54,
                   "su_incorrect": 0
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 125,
+                "quoted_games": 127,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 1.054,
-              "total_mae_delta_vs_v04": -0.189,
+              "total_mae_delta_vs_market": 1.115,
+              "total_mae_delta_vs_v04": -0.21,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 32,
-                  "n": 83,
+                  "n": 84,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.6145,
-                  "wins": 51
+                  "win_pct_ex_push": 0.619,
+                  "wins": 52
                 },
-                "market_margin_mae": 10.42,
-                "market_total_mae": 12.164,
-                "matched_market_games": 125,
-                "model_margin_mae": 10.387,
-                "model_total_mae": 13.407,
+                "market_margin_mae": 10.437,
+                "market_total_mae": 12.177,
+                "matched_market_games": 127,
+                "model_margin_mae": 10.342,
+                "model_total_mae": 13.502,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 33,
-                  "n": 60,
+                  "losses": 35,
+                  "n": 62,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.45,
+                  "win_pct_ex_push": 0.4355,
                   "wins": 27
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -10440,34 +10880,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 83,
-                  "n": 151,
+                  "n": 152,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4503,
-                  "wins": 68
+                  "win_pct_ex_push": 0.4539,
+                  "wins": 69
                 },
-                "market_margin_mae": 9.846,
-                "market_total_mae": 12.872,
-                "matched_market_games": 312,
-                "model_margin_mae": 10.526,
-                "model_total_mae": 13.368,
+                "market_margin_mae": 9.857,
+                "market_total_mae": 12.873,
+                "matched_market_games": 314,
+                "model_margin_mae": 10.505,
+                "model_total_mae": 13.396,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 57,
-                  "n": 124,
+                  "losses": 59,
+                  "n": 126,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5403,
+                  "win_pct_ex_push": 0.5317,
                   "wins": 67
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.68,
-              "margin_mae_delta_vs_v04": -0.073,
-              "matched_source_quotes": 312,
+              "margin_mae_delta_vs_market": 0.648,
+              "margin_mae_delta_vs_v04": -0.074,
+              "matched_source_quotes": 314,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 312,
-                  "su_accuracy": 0.7564,
-                  "su_correct": 236,
+                  "games": 314,
+                  "su_accuracy": 0.758,
+                  "su_correct": 238,
                   "su_incorrect": 76
                 },
                 "ats_losses": {
@@ -10477,9 +10917,9 @@
                   "su_incorrect": 28
                 },
                 "ats_passes_below_edge": {
-                  "games": 161,
-                  "su_accuracy": 0.7453,
-                  "su_correct": 120,
+                  "games": 162,
+                  "su_accuracy": 0.7469,
+                  "su_correct": 121,
                   "su_incorrect": 41
                 },
                 "ats_pushes": {
@@ -10489,35 +10929,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 68,
-                  "su_accuracy": 0.8971,
-                  "su_correct": 61,
+                  "games": 69,
+                  "su_accuracy": 0.8986,
+                  "su_correct": 62,
                   "su_incorrect": 7
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 312,
+                "quoted_games": 314,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.496,
-              "total_mae_delta_vs_v04": -0.475,
+              "total_mae_delta_vs_market": 0.523,
+              "total_mae_delta_vs_v04": -0.483,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 84,
-                  "n": 155,
+                  "n": 156,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4581,
-                  "wins": 71
+                  "win_pct_ex_push": 0.4615,
+                  "wins": 72
                 },
-                "market_margin_mae": 9.846,
-                "market_total_mae": 12.872,
-                "matched_market_games": 312,
-                "model_margin_mae": 10.599,
-                "model_total_mae": 13.843,
+                "market_margin_mae": 9.857,
+                "market_total_mae": 12.873,
+                "matched_market_games": 314,
+                "model_margin_mae": 10.579,
+                "model_total_mae": 13.879,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 70,
-                  "n": 144,
+                  "losses": 72,
+                  "n": 146,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5139,
+                  "win_pct_ex_push": 0.5068,
                   "wins": 74
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -10706,34 +11146,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 41,
-                  "n": 72,
+                  "n": 73,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4306,
-                  "wins": 31
+                  "win_pct_ex_push": 0.4384,
+                  "wins": 32
                 },
-                "market_margin_mae": 9.579,
-                "market_total_mae": 13.107,
-                "matched_market_games": 191,
-                "model_margin_mae": 9.961,
-                "model_total_mae": 13.398,
+                "market_margin_mae": 9.598,
+                "market_total_mae": 13.106,
+                "matched_market_games": 193,
+                "model_margin_mae": 9.933,
+                "model_total_mae": 13.444,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 34,
-                  "n": 75,
+                  "losses": 36,
+                  "n": 77,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5467,
+                  "win_pct_ex_push": 0.5325,
                   "wins": 41
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.382,
-              "margin_mae_delta_vs_v04": -0.158,
-              "matched_source_quotes": 191,
+              "margin_mae_delta_vs_market": 0.335,
+              "margin_mae_delta_vs_v04": -0.16,
+              "matched_source_quotes": 193,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 191,
-                  "su_accuracy": 0.7487,
-                  "su_correct": 143,
+                  "games": 193,
+                  "su_accuracy": 0.7513,
+                  "su_correct": 145,
                   "su_incorrect": 48
                 },
                 "ats_losses": {
@@ -10743,9 +11183,9 @@
                   "su_incorrect": 15
                 },
                 "ats_passes_below_edge": {
-                  "games": 119,
-                  "su_accuracy": 0.7563,
-                  "su_correct": 90,
+                  "games": 120,
+                  "su_accuracy": 0.7583,
+                  "su_correct": 91,
                   "su_incorrect": 29
                 },
                 "ats_pushes": {
@@ -10755,35 +11195,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 31,
-                  "su_accuracy": 0.871,
-                  "su_correct": 27,
+                  "games": 32,
+                  "su_accuracy": 0.875,
+                  "su_correct": 28,
                   "su_incorrect": 4
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 191,
+                "quoted_games": 193,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.291,
-              "total_mae_delta_vs_v04": -0.488,
+              "total_mae_delta_vs_market": 0.338,
+              "total_mae_delta_vs_v04": -0.499,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 46,
-                  "n": 84,
+                  "n": 85,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4524,
-                  "wins": 38
+                  "win_pct_ex_push": 0.4588,
+                  "wins": 39
                 },
-                "market_margin_mae": 9.579,
-                "market_total_mae": 13.107,
-                "matched_market_games": 191,
-                "model_margin_mae": 10.119,
-                "model_total_mae": 13.886,
+                "market_margin_mae": 9.598,
+                "market_total_mae": 13.106,
+                "matched_market_games": 193,
+                "model_margin_mae": 10.093,
+                "model_total_mae": 13.943,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 47,
-                  "n": 94,
+                  "losses": 49,
+                  "n": 96,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5,
+                  "win_pct_ex_push": 0.4896,
                   "wins": 47
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -10791,42 +11231,42 @@
               }
             }
           },
-          "completed_frozen_pairs": 480,
-          "market_quote_coverage_pct": 95.21,
-          "matched_market_games": 457,
+          "completed_frozen_pairs": 482,
+          "market_quote_coverage_pct": 95.23,
+          "matched_market_games": 459,
           "notes": "Observed and source-hashed pretip bookmaker quotes only, not verified closings, no odds/ROI, do not infer significance from small edge-qualified ATS/O-U selections. Same source quote is used for v0.4 and each challenger.",
           "summary": {
             "challenger": {
               "ats_with_min3pt_model_edge": {
                 "losses": 110,
-                "n": 202,
+                "n": 203,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4554,
-                "wins": 92
+                "win_pct_ex_push": 0.4581,
+                "wins": 93
               },
-              "market_margin_mae": 9.653,
-              "market_total_mae": 13.176,
-              "matched_market_games": 457,
-              "model_margin_mae": 10.193,
-              "model_total_mae": 13.703,
+              "market_margin_mae": 9.661,
+              "market_total_mae": 13.175,
+              "matched_market_games": 459,
+              "model_margin_mae": 10.18,
+              "model_total_mae": 13.721,
               "ou_with_min4pt_model_edge": {
-                "losses": 88,
-                "n": 182,
+                "losses": 90,
+                "n": 184,
                 "pushes": 0,
-                "win_pct_ex_push": 0.5165,
+                "win_pct_ex_push": 0.5109,
                 "wins": 94
               },
               "quotes_are_not_verified_closing_lines": true,
               "sportsbook_roi_not_available": true
             },
-            "margin_mae_delta_vs_market": 0.54,
-            "margin_mae_delta_vs_v04": -0.13,
-            "matched_source_quotes": 457,
+            "margin_mae_delta_vs_market": 0.519,
+            "margin_mae_delta_vs_v04": -0.131,
+            "matched_source_quotes": 459,
             "su_by_ats_result": {
               "all_with_su_evidence": {
-                "games": 457,
-                "su_accuracy": 0.7549,
-                "su_correct": 345,
+                "games": 459,
+                "su_accuracy": 0.756,
+                "su_correct": 347,
                 "su_incorrect": 112
               },
               "ats_losses": {
@@ -10836,9 +11276,9 @@
                 "su_incorrect": 34
               },
               "ats_passes_below_edge": {
-                "games": 255,
-                "su_accuracy": 0.7255,
-                "su_correct": 185,
+                "games": 256,
+                "su_accuracy": 0.7266,
+                "su_correct": 186,
                 "su_incorrect": 70
               },
               "ats_pushes": {
@@ -10848,35 +11288,35 @@
                 "su_incorrect": 0
               },
               "ats_wins": {
-                "games": 92,
-                "su_accuracy": 0.913,
-                "su_correct": 84,
+                "games": 93,
+                "su_accuracy": 0.914,
+                "su_correct": 85,
                 "su_incorrect": 8
               },
               "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-              "quoted_games": 457,
+              "quoted_games": 459,
               "su_unavailable": 0
             },
-            "total_mae_delta_vs_market": 0.527,
-            "total_mae_delta_vs_v04": -0.434,
+            "total_mae_delta_vs_market": 0.546,
+            "total_mae_delta_vs_v04": -0.439,
             "v04": {
               "ats_with_min3pt_model_edge": {
                 "losses": 114,
-                "n": 213,
+                "n": 214,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4648,
-                "wins": 99
+                "win_pct_ex_push": 0.4673,
+                "wins": 100
               },
-              "market_margin_mae": 9.653,
-              "market_total_mae": 13.176,
-              "matched_market_games": 457,
-              "model_margin_mae": 10.323,
-              "model_total_mae": 14.137,
+              "market_margin_mae": 9.661,
+              "market_total_mae": 13.175,
+              "matched_market_games": 459,
+              "model_margin_mae": 10.311,
+              "model_total_mae": 14.16,
               "ou_with_min4pt_model_edge": {
-                "losses": 112,
-                "n": 222,
+                "losses": 114,
+                "n": 224,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4955,
+                "win_pct_ex_push": 0.4911,
                 "wins": 110
               },
               "quotes_are_not_verified_closing_lines": true,
@@ -10887,21 +11327,21 @@
         "same_quote_simulator": {
           "ats_with_min3pt_model_edge": {
             "losses": 110,
-            "n": 202,
+            "n": 203,
             "pushes": 0,
-            "win_pct_ex_push": 0.4554,
-            "wins": 92
+            "win_pct_ex_push": 0.4581,
+            "wins": 93
           },
-          "market_margin_mae": 9.653,
-          "market_total_mae": 13.176,
-          "matched_market_games": 457,
-          "model_margin_mae": 10.193,
-          "model_total_mae": 13.703,
+          "market_margin_mae": 9.661,
+          "market_total_mae": 13.175,
+          "matched_market_games": 459,
+          "model_margin_mae": 10.18,
+          "model_total_mae": 13.721,
           "ou_with_min4pt_model_edge": {
-            "losses": 88,
-            "n": 182,
+            "losses": 90,
+            "n": 184,
             "pushes": 0,
-            "win_pct_ex_push": 0.5165,
+            "win_pct_ex_push": 0.5109,
             "wins": 94
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -10910,45 +11350,45 @@
         "same_quote_v04": {
           "ats_with_min3pt_model_edge": {
             "losses": 114,
-            "n": 213,
+            "n": 214,
             "pushes": 0,
-            "win_pct_ex_push": 0.4648,
-            "wins": 99
+            "win_pct_ex_push": 0.4673,
+            "wins": 100
           },
-          "market_margin_mae": 9.653,
-          "market_total_mae": 13.176,
-          "matched_market_games": 457,
-          "model_margin_mae": 10.323,
-          "model_total_mae": 14.137,
+          "market_margin_mae": 9.661,
+          "market_total_mae": 13.175,
+          "matched_market_games": 459,
+          "model_margin_mae": 10.311,
+          "model_total_mae": 14.16,
           "ou_with_min4pt_model_edge": {
-            "losses": 112,
-            "n": 222,
+            "losses": 114,
+            "n": 224,
             "pushes": 0,
-            "win_pct_ex_push": 0.4955,
+            "win_pct_ex_push": 0.4911,
             "wins": 110
           },
           "quotes_are_not_verified_closing_lines": true,
           "sportsbook_roi_not_available": true
         },
         "simulator": {
-          "brier": 0.1618,
-          "margin_bias": -0.559,
-          "margin_mae": 10.17,
-          "n": 480,
-          "su_accuracy": 0.7542,
-          "total_mae": 13.741
+          "brier": 0.1611,
+          "margin_bias": -0.527,
+          "margin_mae": 10.158,
+          "n": 482,
+          "su_accuracy": 0.7552,
+          "total_mae": 13.759
         },
         "v04": {
-          "brier": 0.167,
-          "margin_bias": -0.44,
-          "margin_mae": 10.294,
-          "n": 480,
-          "su_accuracy": 0.7375,
-          "total_mae": 14.171
+          "brier": 0.1664,
+          "margin_bias": -0.407,
+          "margin_mae": 10.283,
+          "n": 482,
+          "su_accuracy": 0.7386,
+          "total_mae": 14.193
         }
       },
       "trained_blend": {
-        "frozen_pairs": 482,
+        "frozen_pairs": 484,
         "market_relative_context": {
           "by_game_date_utc": {
             "2026-11-13": {
@@ -12358,6 +12798,94 @@
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               }
+            },
+            "2026-11-30": {
+              "challenger": {
+                "ats_with_min3pt_model_edge": {
+                  "losses": 0,
+                  "n": 1,
+                  "pushes": 0,
+                  "win_pct_ex_push": 1.0,
+                  "wins": 1
+                },
+                "market_margin_mae": 11.5,
+                "market_total_mae": 13.0,
+                "matched_market_games": 2,
+                "model_margin_mae": 8.035,
+                "model_total_mae": 17.77,
+                "ou_with_min4pt_model_edge": {
+                  "losses": 1,
+                  "n": 1,
+                  "pushes": 0,
+                  "win_pct_ex_push": 0.0,
+                  "wins": 0
+                },
+                "quotes_are_not_verified_closing_lines": true,
+                "sportsbook_roi_not_available": true
+              },
+              "margin_mae_delta_vs_market": -3.465,
+              "margin_mae_delta_vs_v04": 0.495,
+              "matched_source_quotes": 2,
+              "su_by_ats_result": {
+                "all_with_su_evidence": {
+                  "games": 2,
+                  "su_accuracy": 1.0,
+                  "su_correct": 2,
+                  "su_incorrect": 0
+                },
+                "ats_losses": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_passes_below_edge": {
+                  "games": 1,
+                  "su_accuracy": 1.0,
+                  "su_correct": 1,
+                  "su_incorrect": 0
+                },
+                "ats_pushes": {
+                  "games": 0,
+                  "su_accuracy": null,
+                  "su_correct": 0,
+                  "su_incorrect": 0
+                },
+                "ats_wins": {
+                  "games": 1,
+                  "su_accuracy": 1.0,
+                  "su_correct": 1,
+                  "su_incorrect": 0
+                },
+                "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
+                "quoted_games": 2,
+                "su_unavailable": 0
+              },
+              "total_mae_delta_vs_market": 4.77,
+              "total_mae_delta_vs_v04": -1.66,
+              "v04": {
+                "ats_with_min3pt_model_edge": {
+                  "losses": 0,
+                  "n": 1,
+                  "pushes": 0,
+                  "win_pct_ex_push": 1.0,
+                  "wins": 1
+                },
+                "market_margin_mae": 11.5,
+                "market_total_mae": 13.0,
+                "matched_market_games": 2,
+                "model_margin_mae": 7.54,
+                "model_total_mae": 19.43,
+                "ou_with_min4pt_model_edge": {
+                  "losses": 2,
+                  "n": 2,
+                  "pushes": 0,
+                  "win_pct_ex_push": 0.0,
+                  "wins": 0
+                },
+                "quotes_are_not_verified_closing_lines": true,
+                "sportsbook_roi_not_available": true
+              }
             }
           },
           "by_market_spread": {
@@ -12453,34 +12981,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 33,
-                  "n": 79,
+                  "n": 80,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5823,
-                  "wins": 46
+                  "win_pct_ex_push": 0.5875,
+                  "wins": 47
                 },
-                "market_margin_mae": 10.42,
-                "market_total_mae": 12.164,
-                "matched_market_games": 125,
-                "model_margin_mae": 10.383,
-                "model_total_mae": 13.291,
+                "market_margin_mae": 10.437,
+                "market_total_mae": 12.177,
+                "matched_market_games": 127,
+                "model_margin_mae": 10.346,
+                "model_total_mae": 13.362,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 27,
-                  "n": 49,
+                  "losses": 28,
+                  "n": 50,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.449,
+                  "win_pct_ex_push": 0.44,
                   "wins": 22
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": -0.037,
-              "margin_mae_delta_vs_v04": -0.004,
-              "matched_source_quotes": 125,
+              "margin_mae_delta_vs_market": -0.091,
+              "margin_mae_delta_vs_v04": 0.004,
+              "matched_source_quotes": 127,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 125,
-                  "su_accuracy": 0.992,
-                  "su_correct": 124,
+                  "games": 127,
+                  "su_accuracy": 0.9921,
+                  "su_correct": 126,
                   "su_incorrect": 1
                 },
                 "ats_losses": {
@@ -12490,9 +13018,9 @@
                   "su_incorrect": 0
                 },
                 "ats_passes_below_edge": {
-                  "games": 46,
-                  "su_accuracy": 0.9783,
-                  "su_correct": 45,
+                  "games": 47,
+                  "su_accuracy": 0.9787,
+                  "su_correct": 46,
                   "su_incorrect": 1
                 },
                 "ats_pushes": {
@@ -12502,35 +13030,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 46,
+                  "games": 47,
                   "su_accuracy": 1.0,
-                  "su_correct": 46,
+                  "su_correct": 47,
                   "su_incorrect": 0
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 125,
+                "quoted_games": 127,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 1.127,
-              "total_mae_delta_vs_v04": -0.116,
+              "total_mae_delta_vs_market": 1.185,
+              "total_mae_delta_vs_v04": -0.14,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 32,
-                  "n": 83,
+                  "n": 84,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.6145,
-                  "wins": 51
+                  "win_pct_ex_push": 0.619,
+                  "wins": 52
                 },
-                "market_margin_mae": 10.42,
-                "market_total_mae": 12.164,
-                "matched_market_games": 125,
-                "model_margin_mae": 10.387,
-                "model_total_mae": 13.407,
+                "market_margin_mae": 10.437,
+                "market_total_mae": 12.177,
+                "matched_market_games": 127,
+                "model_margin_mae": 10.342,
+                "model_total_mae": 13.502,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 33,
-                  "n": 60,
+                  "losses": 35,
+                  "n": 62,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.45,
+                  "win_pct_ex_push": 0.4355,
                   "wins": 27
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -12631,34 +13159,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 72,
-                  "n": 128,
+                  "n": 129,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4375,
-                  "wins": 56
+                  "win_pct_ex_push": 0.4419,
+                  "wins": 57
                 },
-                "market_margin_mae": 9.869,
-                "market_total_mae": 12.898,
-                "matched_market_games": 314,
-                "model_margin_mae": 10.554,
-                "model_total_mae": 13.456,
+                "market_margin_mae": 9.88,
+                "market_total_mae": 12.899,
+                "matched_market_games": 316,
+                "model_margin_mae": 10.538,
+                "model_total_mae": 13.483,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 65,
-                  "n": 146,
+                  "losses": 66,
+                  "n": 147,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5548,
+                  "win_pct_ex_push": 0.551,
                   "wins": 81
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.685,
-              "margin_mae_delta_vs_v04": -0.081,
-              "matched_source_quotes": 314,
+              "margin_mae_delta_vs_market": 0.658,
+              "margin_mae_delta_vs_v04": -0.077,
+              "matched_source_quotes": 316,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 314,
-                  "su_accuracy": 0.7452,
-                  "su_correct": 234,
+                  "games": 316,
+                  "su_accuracy": 0.7468,
+                  "su_correct": 236,
                   "su_incorrect": 80
                 },
                 "ats_losses": {
@@ -12668,9 +13196,9 @@
                   "su_incorrect": 25
                 },
                 "ats_passes_below_edge": {
-                  "games": 186,
-                  "su_accuracy": 0.7204,
-                  "su_correct": 134,
+                  "games": 187,
+                  "su_accuracy": 0.7219,
+                  "su_correct": 135,
                   "su_incorrect": 52
                 },
                 "ats_pushes": {
@@ -12680,35 +13208,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 56,
-                  "su_accuracy": 0.9464,
-                  "su_correct": 53,
+                  "games": 57,
+                  "su_accuracy": 0.9474,
+                  "su_correct": 54,
                   "su_incorrect": 3
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 314,
+                "quoted_games": 316,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.558,
-              "total_mae_delta_vs_v04": -0.399,
+              "total_mae_delta_vs_market": 0.584,
+              "total_mae_delta_vs_v04": -0.408,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 85,
-                  "n": 156,
+                  "n": 157,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4551,
-                  "wins": 71
+                  "win_pct_ex_push": 0.4586,
+                  "wins": 72
                 },
-                "market_margin_mae": 9.869,
-                "market_total_mae": 12.898,
-                "matched_market_games": 314,
-                "model_margin_mae": 10.635,
-                "model_total_mae": 13.855,
+                "market_margin_mae": 9.88,
+                "market_total_mae": 12.899,
+                "matched_market_games": 316,
+                "model_margin_mae": 10.615,
+                "model_total_mae": 13.891,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 70,
-                  "n": 145,
+                  "losses": 72,
+                  "n": 147,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5172,
+                  "win_pct_ex_push": 0.5102,
                   "wins": 75
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -12897,34 +13425,34 @@
               "challenger": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 32,
-                  "n": 67,
+                  "n": 68,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5224,
-                  "wins": 35
+                  "win_pct_ex_push": 0.5294,
+                  "wins": 36
                 },
-                "market_margin_mae": 9.579,
-                "market_total_mae": 13.107,
-                "matched_market_games": 191,
-                "model_margin_mae": 10.015,
-                "model_total_mae": 13.405,
+                "market_margin_mae": 9.598,
+                "market_total_mae": 13.106,
+                "matched_market_games": 193,
+                "model_margin_mae": 9.995,
+                "model_total_mae": 13.45,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 41,
-                  "n": 84,
+                  "losses": 42,
+                  "n": 85,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5119,
+                  "win_pct_ex_push": 0.5059,
                   "wins": 43
                 },
                 "quotes_are_not_verified_closing_lines": true,
                 "sportsbook_roi_not_available": true
               },
-              "margin_mae_delta_vs_market": 0.436,
-              "margin_mae_delta_vs_v04": -0.104,
-              "matched_source_quotes": 191,
+              "margin_mae_delta_vs_market": 0.397,
+              "margin_mae_delta_vs_v04": -0.098,
+              "matched_source_quotes": 193,
               "su_by_ats_result": {
                 "all_with_su_evidence": {
-                  "games": 191,
-                  "su_accuracy": 0.7592,
-                  "su_correct": 145,
+                  "games": 193,
+                  "su_accuracy": 0.7617,
+                  "su_correct": 147,
                   "su_incorrect": 46
                 },
                 "ats_losses": {
@@ -12934,9 +13462,9 @@
                   "su_incorrect": 13
                 },
                 "ats_passes_below_edge": {
-                  "games": 124,
-                  "su_accuracy": 0.75,
-                  "su_correct": 93,
+                  "games": 125,
+                  "su_accuracy": 0.752,
+                  "su_correct": 94,
                   "su_incorrect": 31
                 },
                 "ats_pushes": {
@@ -12946,35 +13474,35 @@
                   "su_incorrect": 0
                 },
                 "ats_wins": {
-                  "games": 35,
-                  "su_accuracy": 0.9429,
-                  "su_correct": 33,
+                  "games": 36,
+                  "su_accuracy": 0.9444,
+                  "su_correct": 34,
                   "su_incorrect": 2
                 },
                 "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-                "quoted_games": 191,
+                "quoted_games": 193,
                 "su_unavailable": 0
               },
-              "total_mae_delta_vs_market": 0.298,
-              "total_mae_delta_vs_v04": -0.481,
+              "total_mae_delta_vs_market": 0.344,
+              "total_mae_delta_vs_v04": -0.493,
               "v04": {
                 "ats_with_min3pt_model_edge": {
                   "losses": 46,
-                  "n": 84,
+                  "n": 85,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.4524,
-                  "wins": 38
+                  "win_pct_ex_push": 0.4588,
+                  "wins": 39
                 },
-                "market_margin_mae": 9.579,
-                "market_total_mae": 13.107,
-                "matched_market_games": 191,
-                "model_margin_mae": 10.119,
-                "model_total_mae": 13.886,
+                "market_margin_mae": 9.598,
+                "market_total_mae": 13.106,
+                "matched_market_games": 193,
+                "model_margin_mae": 10.093,
+                "model_total_mae": 13.943,
                 "ou_with_min4pt_model_edge": {
-                  "losses": 47,
-                  "n": 94,
+                  "losses": 49,
+                  "n": 96,
                   "pushes": 0,
-                  "win_pct_ex_push": 0.5,
+                  "win_pct_ex_push": 0.4896,
                   "wins": 47
                 },
                 "quotes_are_not_verified_closing_lines": true,
@@ -12982,42 +13510,42 @@
               }
             }
           },
-          "completed_frozen_pairs": 482,
-          "market_quote_coverage_pct": 95.23,
-          "matched_market_games": 459,
+          "completed_frozen_pairs": 484,
+          "market_quote_coverage_pct": 95.25,
+          "matched_market_games": 461,
           "notes": "Observed and source-hashed pretip bookmaker quotes only, not verified closings, no odds/ROI, do not infer significance from small edge-qualified ATS/O-U selections. Same source quote is used for v0.4 and each challenger.",
           "summary": {
             "challenger": {
               "ats_with_min3pt_model_edge": {
                 "losses": 95,
-                "n": 181,
+                "n": 182,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4751,
-                "wins": 86
+                "win_pct_ex_push": 0.478,
+                "wins": 87
               },
-              "market_margin_mae": 9.67,
-              "market_total_mae": 13.193,
-              "matched_market_games": 459,
-              "model_margin_mae": 10.215,
-              "model_total_mae": 13.762,
+              "market_margin_mae": 9.678,
+              "market_total_mae": 13.192,
+              "matched_market_games": 461,
+              "model_margin_mae": 10.206,
+              "model_total_mae": 13.779,
               "ou_with_min4pt_model_edge": {
-                "losses": 99,
-                "n": 208,
+                "losses": 100,
+                "n": 209,
                 "pushes": 0,
-                "win_pct_ex_push": 0.524,
+                "win_pct_ex_push": 0.5215,
                 "wins": 109
               },
               "quotes_are_not_verified_closing_lines": true,
               "sportsbook_roi_not_available": true
             },
-            "margin_mae_delta_vs_market": 0.545,
-            "margin_mae_delta_vs_v04": -0.134,
-            "matched_source_quotes": 459,
+            "margin_mae_delta_vs_market": 0.528,
+            "margin_mae_delta_vs_v04": -0.131,
+            "matched_source_quotes": 461,
             "su_by_ats_result": {
               "all_with_su_evidence": {
-                "games": 459,
-                "su_accuracy": 0.7516,
-                "su_correct": 345,
+                "games": 461,
+                "su_accuracy": 0.7527,
+                "su_correct": 347,
                 "su_incorrect": 114
               },
               "ats_losses": {
@@ -13027,9 +13555,9 @@
                 "su_incorrect": 30
               },
               "ats_passes_below_edge": {
-                "games": 278,
-                "su_accuracy": 0.7194,
-                "su_correct": 200,
+                "games": 279,
+                "su_accuracy": 0.7204,
+                "su_correct": 201,
                 "su_incorrect": 78
               },
               "ats_pushes": {
@@ -13039,35 +13567,35 @@
                 "su_incorrect": 0
               },
               "ats_wins": {
-                "games": 86,
-                "su_accuracy": 0.9302,
-                "su_correct": 80,
+                "games": 87,
+                "su_accuracy": 0.931,
+                "su_correct": 81,
                 "su_incorrect": 6
               },
               "meaning": "SU is whether the frozen margin sign predicted the real winner, even if the model's separate ATS side failed. Qualifying ATS follows the fixed 3-point model-vs-book edge gate; other quoted games are PASS, not bets.",
-              "quoted_games": 459,
+              "quoted_games": 461,
               "su_unavailable": 0
             },
-            "total_mae_delta_vs_market": 0.569,
-            "total_mae_delta_vs_v04": -0.382,
+            "total_mae_delta_vs_market": 0.587,
+            "total_mae_delta_vs_v04": -0.387,
             "v04": {
               "ats_with_min3pt_model_edge": {
                 "losses": 115,
-                "n": 214,
+                "n": 215,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4626,
-                "wins": 99
+                "win_pct_ex_push": 0.4651,
+                "wins": 100
               },
-              "market_margin_mae": 9.67,
-              "market_total_mae": 13.193,
-              "matched_market_games": 459,
-              "model_margin_mae": 10.349,
-              "model_total_mae": 14.144,
+              "market_margin_mae": 9.678,
+              "market_total_mae": 13.192,
+              "matched_market_games": 461,
+              "model_margin_mae": 10.337,
+              "model_total_mae": 14.166,
               "ou_with_min4pt_model_edge": {
-                "losses": 112,
-                "n": 223,
+                "losses": 114,
+                "n": 225,
                 "pushes": 0,
-                "win_pct_ex_push": 0.4978,
+                "win_pct_ex_push": 0.4933,
                 "wins": 111
               },
               "quotes_are_not_verified_closing_lines": true,
@@ -13078,21 +13606,21 @@
         "same_quote_simulator": {
           "ats_with_min3pt_model_edge": {
             "losses": 95,
-            "n": 181,
+            "n": 182,
             "pushes": 0,
-            "win_pct_ex_push": 0.4751,
-            "wins": 86
+            "win_pct_ex_push": 0.478,
+            "wins": 87
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 10.215,
-          "model_total_mae": 13.762,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 10.206,
+          "model_total_mae": 13.779,
           "ou_with_min4pt_model_edge": {
-            "losses": 99,
-            "n": 208,
+            "losses": 100,
+            "n": 209,
             "pushes": 0,
-            "win_pct_ex_push": 0.524,
+            "win_pct_ex_push": 0.5215,
             "wins": 109
           },
           "quotes_are_not_verified_closing_lines": true,
@@ -13101,41 +13629,41 @@
         "same_quote_v04": {
           "ats_with_min3pt_model_edge": {
             "losses": 115,
-            "n": 214,
+            "n": 215,
             "pushes": 0,
-            "win_pct_ex_push": 0.4626,
-            "wins": 99
+            "win_pct_ex_push": 0.4651,
+            "wins": 100
           },
-          "market_margin_mae": 9.67,
-          "market_total_mae": 13.193,
-          "matched_market_games": 459,
-          "model_margin_mae": 10.349,
-          "model_total_mae": 14.144,
+          "market_margin_mae": 9.678,
+          "market_total_mae": 13.192,
+          "matched_market_games": 461,
+          "model_margin_mae": 10.337,
+          "model_total_mae": 14.166,
           "ou_with_min4pt_model_edge": {
-            "losses": 112,
-            "n": 223,
+            "losses": 114,
+            "n": 225,
             "pushes": 0,
-            "win_pct_ex_push": 0.4978,
+            "win_pct_ex_push": 0.4933,
             "wins": 111
           },
           "quotes_are_not_verified_closing_lines": true,
           "sportsbook_roi_not_available": true
         },
         "simulator": {
-          "brier": 0.1635,
-          "margin_bias": 0.237,
-          "margin_mae": 10.205,
-          "n": 482,
-          "su_accuracy": 0.749,
-          "total_mae": 13.813
+          "brier": 0.1628,
+          "margin_bias": 0.269,
+          "margin_mae": 10.196,
+          "n": 484,
+          "su_accuracy": 0.75,
+          "total_mae": 13.83
         },
         "v04": {
-          "brier": 0.1685,
-          "margin_bias": -0.37,
-          "margin_mae": 10.319,
-          "n": 482,
-          "su_accuracy": 0.7344,
-          "total_mae": 14.177
+          "brier": 0.1678,
+          "margin_bias": -0.338,
+          "margin_mae": 10.308,
+          "n": 484,
+          "su_accuracy": 0.7355,
+          "total_mae": 14.199
         }
       }
     },

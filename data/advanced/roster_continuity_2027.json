@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-11-30T04:16:31Z",
+  "as_of_utc": "2026-11-30T16:57:50Z",
   "collector": {
     "status": "NO_NETWORK_COLLECTION"
   },
@@ -9,7 +9,7 @@
   "historical_source_capture_retroactive": true,
   "live_model_unchanged": true,
   "next72h_matchup_readiness": {
-    "as_of_utc": "2026-11-30T04:16:31Z",
+    "as_of_utc": "2026-11-30T16:57:50Z",
     "blocker_counts_by_game": {
       "insufficient_prior_player_games": 1
     },
