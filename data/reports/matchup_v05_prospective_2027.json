@@ -1,10 +1,10 @@
 {
   "active_model": "CBB_SCORE_RIDGE_V0_4_D1_PRIOR30_A1_5",
-  "as_of_utc": "2026-11-30T16:58:06Z",
+  "as_of_utc": "2026-12-01T00:10:36Z",
   "freeze": {
-    "captured": 248,
-    "feature_covered_upcoming_games": 124,
-    "games": 124,
+    "captured": 254,
+    "feature_covered_upcoming_games": 127,
+    "games": 127,
     "status": "GENUINE_PRETIP_RESEARCH_FORECAST"
   },
   "grade": {
