@@ -6,9 +6,9 @@
   "audit_by_season": {
     "2025": {
       "eligible_d1_final_games": 5733,
-      "verified_boxscores": 1704,
-      "missing_boxscores": 4029,
-      "coverage_fraction": 0.2972,
+      "verified_boxscores": 1726,
+      "missing_boxscores": 4007,
+      "coverage_fraction": 0.3011,
       "other_or_unverified_final_games": 559,
       "disputed_source_score_games": 0,
       "d1_teams_with_5plus_games": 363,
@@ -16,9 +16,9 @@
     },
     "2026": {
       "eligible_d1_final_games": 5723,
-      "verified_boxscores": 3875,
-      "missing_boxscores": 1848,
-      "coverage_fraction": 0.6771,
+      "verified_boxscores": 3930,
+      "missing_boxscores": 1793,
+      "coverage_fraction": 0.6867,
       "other_or_unverified_final_games": 577,
       "disputed_source_score_games": 0,
       "d1_teams_with_5plus_games": 364,
@@ -36,23 +36,22 @@
     }
   },
   "quarantined_archive_rows": 0,
-  "as_of_utc": "2026-12-02T09:11:54Z",
+  "as_of_utc": "2026-12-02T09:13:52Z",
   "attempted": 80,
   "current_season_priority_active": false,
-  "current_season_missing_at_start": 4,
+  "current_season_missing_at_start": 1,
   "requests_by_season": {
-    "2027": 4,
-    "2026": 52,
+    "2027": 1,
+    "2026": 55,
     "2025": 24
   },
   "accepted_by_season": {
-    "2027": 3,
-    "2026": 52,
+    "2026": 55,
     "2025": 22
   },
   "accepted_this_run": 77,
   "rejected_this_run": 3,
-  "accepted_total": 6788,
+  "accepted_total": 6865,
   "player_games_captured_this_run": 77,
   "player_rows_rejected": [],
   "profile_teams": 365,
