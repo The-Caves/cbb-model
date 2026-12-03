@@ -1,28 +1,47 @@
 {
-  "as_of_utc": "2026-12-02T14:28:17Z",
+  "as_of_utc": "2026-12-03T13:35:26Z",
   "collector": {
-    "status": "NO_NETWORK_COLLECTION"
+    "accepted": 24,
+    "attempted": 24,
+    "rejected": [],
+    "source_historical_availability_verified": false,
+    "status": "CURRENT_ROSTER_RESEARCH_ONLY"
   },
   "historical_backfill": {
-    "status": "NO_HISTORICAL_BACKFILL"
+    "accepted": 22,
+    "attempted": 24,
+    "depth_target_player_game_fraction": 0.3,
+    "point_in_time_historical_availability_verified": false,
+    "rejections": [
+      {
+        "game_id": "401828154",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401828286",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      }
+    ],
+    "status": "RETROSPECTIVE_PLAYER_RESEARCH_ONLY",
+    "upcoming_focus_teams": 268,
+    "upcoming_games_with_two_observed_rosters": 151,
+    "upcoming_teams_with_recent_rosters": 268
   },
   "historical_source_capture_retroactive": true,
   "live_model_unchanged": true,
   "next72h_matchup_readiness": {
-    "as_of_utc": "2026-12-02T14:28:17Z",
-    "blocker_counts_by_game": {
-      "insufficient_prior_player_games": 1
-    },
-    "future_verified_d1_games": 104,
-    "games_ready_for_m41_challenger": 103,
-    "games_with_both_30pct_player_coverage": 103,
-    "games_with_both_5plus_prior_player_games": 103,
-    "games_with_both_recent_rosters": 104,
+    "as_of_utc": "2026-12-03T13:35:26Z",
+    "blocker_counts_by_game": {},
+    "future_verified_d1_games": 151,
+    "games_ready_for_m41_challenger": 151,
+    "games_with_both_30pct_player_coverage": 151,
+    "games_with_both_5plus_prior_player_games": 151,
+    "games_with_both_recent_rosters": 151,
     "note": "Readiness is data coverage, not forecast quality or verified availability of a starting lineup.",
     "within_next_hours": 72
   },
-  "player_games_total": 5187,
-  "roster_snapshots_total": 744,
+  "player_games_total": 5209,
+  "roster_snapshots_total": 768,
   "roster_teams_recent": 365,
   "source": "ESPN current team roster and game-summary player statistics",
   "status": "RESEARCH_ONLY",
@@ -30,9 +49,9 @@
     "103": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 31,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.6129,
-      "prior_sample_player_minutes": 3875.0,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.64516,
+      "prior_sample_player_minutes": 4075.0,
       "retained_minutes_share": 0.0,
       "retained_points_share": 0.0,
       "returning_player_count": 0,
@@ -41,7 +60,7 @@
       "roster_source_captured_utc": "2026-11-29T19:24:33Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "103",
-      "transfers_prior_sample_minutes": 4603.0,
+      "transfers_prior_sample_minutes": 4646.0,
       "transfers_with_prior_verified_minutes": 11
     },
     "104": {
@@ -58,7 +77,7 @@
       "roster_source_captured_utc": "2026-11-29T19:24:35Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "104",
-      "transfers_prior_sample_minutes": 18.0,
+      "transfers_prior_sample_minutes": 21.0,
       "transfers_with_prior_verified_minutes": 1
     },
     "107": {
@@ -211,7 +230,7 @@
       "roster_source_captured_utc": "2026-11-18T19:26:50Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "120",
-      "transfers_prior_sample_minutes": 2515.0,
+      "transfers_prior_sample_minutes": 2595.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "127": {
@@ -242,7 +261,7 @@
       "returning_player_count": 12,
       "roster_members_without_prior_observed_games": 3,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-11-19T19:32:02Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:52Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "13",
       "transfers_prior_sample_minutes": 0,
@@ -259,10 +278,10 @@
       "returning_player_count": 5,
       "roster_members_without_prior_observed_games": 8,
       "roster_player_count": 17,
-      "roster_source_captured_utc": "2026-11-19T19:32:03Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:54Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "130",
-      "transfers_prior_sample_minutes": 1408.0,
+      "transfers_prior_sample_minutes": 1433.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "135": {
@@ -279,7 +298,7 @@
       "roster_source_captured_utc": "2026-12-01T00:09:37Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "135",
-      "transfers_prior_sample_minutes": 822.0,
+      "transfers_prior_sample_minutes": 831.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "139": {
@@ -310,7 +329,7 @@
       "returning_player_count": 0,
       "roster_members_without_prior_observed_games": 10,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-11-18T19:26:53Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:46Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "140",
       "transfers_prior_sample_minutes": 1611.0,
@@ -330,17 +349,17 @@
       "roster_source_captured_utc": "2026-11-29T19:24:37Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "142",
-      "transfers_prior_sample_minutes": 3007.0,
+      "transfers_prior_sample_minutes": 3030.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "145": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 35,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.54286,
-      "prior_sample_player_minutes": 3825.0,
-      "retained_minutes_share": 0.28497,
-      "retained_points_share": 0.27802,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.57143,
+      "prior_sample_player_minutes": 4025.0,
+      "retained_minutes_share": 0.28373,
+      "retained_points_share": 0.28346,
       "returning_player_count": 3,
       "roster_members_without_prior_observed_games": 4,
       "roster_player_count": 15,
@@ -398,7 +417,7 @@
       "roster_source_captured_utc": "2026-11-29T19:24:40Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "150",
-      "transfers_prior_sample_minutes": 1469.0,
+      "transfers_prior_sample_minutes": 1495.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "151": {
@@ -412,7 +431,7 @@
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 7,
       "roster_player_count": 14,
-      "roster_source_captured_utc": "2026-11-18T19:26:54Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:47Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "151",
       "transfers_prior_sample_minutes": 2105.0,
@@ -449,7 +468,7 @@
       "roster_source_captured_utc": "2026-11-19T19:32:04Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "153",
-      "transfers_prior_sample_minutes": 2670.0,
+      "transfers_prior_sample_minutes": 2700.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "154": {
@@ -483,7 +502,7 @@
       "roster_source_captured_utc": "2026-11-22T18:34:40Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "155",
-      "transfers_prior_sample_minutes": 384.0,
+      "transfers_prior_sample_minutes": 392.0,
       "transfers_with_prior_verified_minutes": 2
     },
     "156": {
@@ -500,24 +519,24 @@
       "roster_source_captured_utc": "2026-11-29T19:24:21Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "156",
-      "transfers_prior_sample_minutes": 2976.0,
+      "transfers_prior_sample_minutes": 2995.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "158": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 35,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.54286,
-      "prior_sample_player_minutes": 3800.0,
-      "retained_minutes_share": 0.39342,
-      "retained_points_share": 0.43568,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.57143,
+      "prior_sample_player_minutes": 4000.0,
+      "retained_minutes_share": 0.396,
+      "retained_points_share": 0.43373,
       "returning_player_count": 5,
       "roster_members_without_prior_observed_games": 4,
       "roster_player_count": 15,
       "roster_source_captured_utc": "2026-11-25T20:31:36Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "158",
-      "transfers_prior_sample_minutes": 2399.0,
+      "transfers_prior_sample_minutes": 2417.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "159": {
@@ -551,7 +570,7 @@
       "roster_source_captured_utc": "2026-11-25T20:31:25Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "16",
-      "transfers_prior_sample_minutes": 2212.0,
+      "transfers_prior_sample_minutes": 2311.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "160": {
@@ -591,9 +610,9 @@
     "163": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 28,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.67857,
-      "prior_sample_player_minutes": 3850.0,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.71429,
+      "prior_sample_player_minutes": 4050.0,
       "retained_minutes_share": 1.0,
       "retained_points_share": 1.0,
       "returning_player_count": 16,
@@ -619,7 +638,7 @@
       "roster_source_captured_utc": "2026-12-01T00:09:34Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "164",
-      "transfers_prior_sample_minutes": 2029.0,
+      "transfers_prior_sample_minutes": 2061.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "166": {
@@ -642,11 +661,11 @@
     "167": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 36,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.52778,
-      "prior_sample_player_minutes": 3800.0,
-      "retained_minutes_share": 0.33395,
-      "retained_points_share": 0.35532,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.55556,
+      "prior_sample_player_minutes": 4000.0,
+      "retained_minutes_share": 0.33325,
+      "retained_points_share": 0.35524,
       "returning_player_count": 3,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 12,
@@ -721,7 +740,7 @@
       "roster_source_captured_utc": "2026-11-29T19:24:20Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "183",
-      "transfers_prior_sample_minutes": 3981.0,
+      "transfers_prior_sample_minutes": 4001.0,
       "transfers_with_prior_verified_minutes": 7
     },
     "189": {
@@ -755,7 +774,7 @@
       "roster_source_captured_utc": "2026-11-21T18:03:27Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "193",
-      "transfers_prior_sample_minutes": 1254.0,
+      "transfers_prior_sample_minutes": 1269.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "194": {
@@ -772,7 +791,7 @@
       "roster_source_captured_utc": "2026-11-19T19:32:18Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "194",
-      "transfers_prior_sample_minutes": 1607.0,
+      "transfers_prior_sample_minutes": 1668.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "195": {
@@ -829,11 +848,11 @@
     "2": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 38,
-      "prior_games_verified": 20,
-      "prior_player_game_coverage": 0.52632,
-      "prior_sample_player_minutes": 4050.0,
-      "retained_minutes_share": 0.34099,
-      "retained_points_share": 0.35556,
+      "prior_games_verified": 21,
+      "prior_player_game_coverage": 0.55263,
+      "prior_sample_player_minutes": 4250.0,
+      "retained_minutes_share": 0.33812,
+      "retained_points_share": 0.34926,
       "returning_player_count": 5,
       "roster_members_without_prior_observed_games": 7,
       "roster_player_count": 17,
@@ -897,18 +916,18 @@
     "201": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 36,
-      "prior_games_verified": 22,
-      "prior_player_game_coverage": 0.61111,
-      "prior_sample_player_minutes": 4451.0,
-      "retained_minutes_share": 0.37857,
-      "retained_points_share": 0.39022,
+      "prior_games_verified": 23,
+      "prior_player_game_coverage": 0.63889,
+      "prior_sample_player_minutes": 4651.0,
+      "retained_minutes_share": 0.38142,
+      "retained_points_share": 0.39493,
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 4,
       "roster_player_count": 14,
       "roster_source_captured_utc": "2026-11-22T18:34:22Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "201",
-      "transfers_prior_sample_minutes": 2739.0,
+      "transfers_prior_sample_minutes": 2750.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "2010": {
@@ -931,11 +950,11 @@
     "2011": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 31,
-      "prior_games_verified": 20,
-      "prior_player_game_coverage": 0.64516,
-      "prior_sample_player_minutes": 4000.0,
-      "retained_minutes_share": 0.03825,
-      "retained_points_share": 0.03197,
+      "prior_games_verified": 21,
+      "prior_player_game_coverage": 0.67742,
+      "prior_sample_player_minutes": 4200.0,
+      "retained_minutes_share": 0.04,
+      "retained_points_share": 0.03364,
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 9,
       "roster_player_count": 15,
@@ -976,7 +995,7 @@
       "roster_source_captured_utc": "2026-11-18T19:26:40Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "202",
-      "transfers_prior_sample_minutes": 3658.0,
+      "transfers_prior_sample_minutes": 3705.0,
       "transfers_with_prior_verified_minutes": 7
     },
     "2026": {
@@ -993,17 +1012,17 @@
       "roster_source_captured_utc": "2026-11-19T19:32:15Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2026",
-      "transfers_prior_sample_minutes": 685.0,
+      "transfers_prior_sample_minutes": 720.0,
       "transfers_with_prior_verified_minutes": 2
     },
     "2029": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 30,
-      "prior_games_verified": 16,
-      "prior_player_game_coverage": 0.53333,
-      "prior_sample_player_minutes": 3225.0,
-      "retained_minutes_share": 0.02202,
-      "retained_points_share": 0.02005,
+      "prior_games_verified": 17,
+      "prior_player_game_coverage": 0.56667,
+      "prior_sample_player_minutes": 3425.0,
+      "retained_minutes_share": 0.02277,
+      "retained_points_share": 0.02054,
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 11,
       "roster_player_count": 16,
@@ -1033,11 +1052,11 @@
     "2032": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 30,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.63333,
-      "prior_sample_player_minutes": 3850.0,
-      "retained_minutes_share": 0.06338,
-      "retained_points_share": 0.06254,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.66667,
+      "prior_sample_player_minutes": 4050.0,
+      "retained_minutes_share": 0.06519,
+      "retained_points_share": 0.06356,
       "returning_player_count": 1,
       "roster_members_without_prior_observed_games": 11,
       "roster_player_count": 15,
@@ -1061,17 +1080,17 @@
       "roster_source_captured_utc": "2026-11-20T19:09:19Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "204",
-      "transfers_prior_sample_minutes": 2626.0,
+      "transfers_prior_sample_minutes": 2666.0,
       "transfers_with_prior_verified_minutes": 9
     },
     "2046": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 29,
-      "prior_games_verified": 18,
-      "prior_player_game_coverage": 0.62069,
-      "prior_sample_player_minutes": 3600.0,
-      "retained_minutes_share": 0.30111,
-      "retained_points_share": 0.36767,
+      "prior_games_verified": 19,
+      "prior_player_game_coverage": 0.65517,
+      "prior_sample_player_minutes": 3800.0,
+      "retained_minutes_share": 0.29395,
+      "retained_points_share": 0.36637,
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 8,
       "roster_player_count": 12,
@@ -1084,18 +1103,18 @@
     "2050": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 29,
-      "prior_games_verified": 18,
-      "prior_player_game_coverage": 0.62069,
-      "prior_sample_player_minutes": 3600.0,
-      "retained_minutes_share": 0.18222,
-      "retained_points_share": 0.09758,
+      "prior_games_verified": 19,
+      "prior_player_game_coverage": 0.65517,
+      "prior_sample_player_minutes": 3800.0,
+      "retained_minutes_share": 0.18053,
+      "retained_points_share": 0.10223,
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 3,
       "roster_player_count": 14,
       "roster_source_captured_utc": "2026-11-25T20:31:14Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2050",
-      "transfers_prior_sample_minutes": 2805.0,
+      "transfers_prior_sample_minutes": 2826.0,
       "transfers_with_prior_verified_minutes": 9
     },
     "2057": {
@@ -1112,7 +1131,7 @@
       "roster_source_captured_utc": "2026-11-24T21:21:41Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2057",
-      "transfers_prior_sample_minutes": 308.0,
+      "transfers_prior_sample_minutes": 321.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2065": {
@@ -1129,7 +1148,7 @@
       "roster_source_captured_utc": "2026-11-28T19:00:07Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2065",
-      "transfers_prior_sample_minutes": 3085.0,
+      "transfers_prior_sample_minutes": 3095.0,
       "transfers_with_prior_verified_minutes": 9
     },
     "2066": {
@@ -1146,17 +1165,17 @@
       "roster_source_captured_utc": "2026-11-24T21:21:34Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2066",
-      "transfers_prior_sample_minutes": 556.0,
+      "transfers_prior_sample_minutes": 558.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2083": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 33,
-      "prior_games_verified": 21,
-      "prior_player_game_coverage": 0.63636,
-      "prior_sample_player_minutes": 4275.0,
-      "retained_minutes_share": 0.35205,
-      "retained_points_share": 0.27672,
+      "prior_games_verified": 22,
+      "prior_player_game_coverage": 0.66667,
+      "prior_sample_player_minutes": 4475.0,
+      "retained_minutes_share": 0.34279,
+      "retained_points_share": 0.27033,
       "returning_player_count": 6,
       "roster_members_without_prior_observed_games": 9,
       "roster_player_count": 17,
@@ -1169,11 +1188,11 @@
     "2084": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 30,
-      "prior_games_verified": 18,
-      "prior_player_game_coverage": 0.6,
-      "prior_sample_player_minutes": 3625.0,
-      "retained_minutes_share": 0.00745,
-      "retained_points_share": 0.0028,
+      "prior_games_verified": 19,
+      "prior_player_game_coverage": 0.63333,
+      "prior_sample_player_minutes": 3825.0,
+      "retained_minutes_share": 0.00706,
+      "retained_points_share": 0.00268,
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 15,
@@ -1197,7 +1216,7 @@
       "roster_source_captured_utc": "2026-12-01T00:09:39Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2086",
-      "transfers_prior_sample_minutes": 1675.0,
+      "transfers_prior_sample_minutes": 1694.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2097": {
@@ -1245,7 +1264,7 @@
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 8,
       "roster_player_count": 16,
-      "roster_source_captured_utc": "2026-11-17T06:46:11Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:27Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "21",
       "transfers_prior_sample_minutes": 2013.0,
@@ -1254,28 +1273,28 @@
     "2110": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 32,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.59375,
-      "prior_sample_player_minutes": 3875.0,
-      "retained_minutes_share": 0.57961,
-      "retained_points_share": 0.53228,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.625,
+      "prior_sample_player_minutes": 4075.0,
+      "retained_minutes_share": 0.57031,
+      "retained_points_share": 0.52795,
       "returning_player_count": 7,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 15,
       "roster_source_captured_utc": "2026-11-19T19:32:29Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2110",
-      "transfers_prior_sample_minutes": 346.0,
+      "transfers_prior_sample_minutes": 349.0,
       "transfers_with_prior_verified_minutes": 2
     },
     "2115": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 26,
-      "prior_games_verified": 17,
-      "prior_player_game_coverage": 0.65385,
-      "prior_sample_player_minutes": 3425.0,
-      "retained_minutes_share": 0.34102,
-      "retained_points_share": 0.20532,
+      "prior_games_verified": 18,
+      "prior_player_game_coverage": 0.69231,
+      "prior_sample_player_minutes": 3625.0,
+      "retained_minutes_share": 0.33766,
+      "retained_points_share": 0.20348,
       "returning_player_count": 6,
       "roster_members_without_prior_observed_games": 10,
       "roster_player_count": 16,
@@ -1299,7 +1318,7 @@
       "roster_source_captured_utc": "2026-11-20T19:09:04Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2116",
-      "transfers_prior_sample_minutes": 2574.0,
+      "transfers_prior_sample_minutes": 2600.0,
       "transfers_with_prior_verified_minutes": 7
     },
     "2117": {
@@ -1350,7 +1369,7 @@
       "roster_source_captured_utc": "2026-11-29T19:24:15Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "213",
-      "transfers_prior_sample_minutes": 2597.0,
+      "transfers_prior_sample_minutes": 2650.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2130": {
@@ -1367,16 +1386,16 @@
       "roster_source_captured_utc": "2026-11-20T19:09:18Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2130",
-      "transfers_prior_sample_minutes": 1612.0,
+      "transfers_prior_sample_minutes": 1628.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "2132": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 33,
-      "prior_games_verified": 20,
-      "prior_player_game_coverage": 0.60606,
-      "prior_sample_player_minutes": 4000.0,
-      "retained_minutes_share": 0.00175,
+      "prior_games_verified": 21,
+      "prior_player_game_coverage": 0.63636,
+      "prior_sample_player_minutes": 4200.0,
+      "retained_minutes_share": 0.00167,
       "retained_points_share": 0.0,
       "returning_player_count": 1,
       "roster_members_without_prior_observed_games": 2,
@@ -1384,7 +1403,7 @@
       "roster_source_captured_utc": "2026-11-24T21:21:31Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2132",
-      "transfers_prior_sample_minutes": 6646.0,
+      "transfers_prior_sample_minutes": 6696.0,
       "transfers_with_prior_verified_minutes": 13
     },
     "2142": {
@@ -1441,18 +1460,18 @@
     "2168": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 37,
-      "prior_games_verified": 20,
-      "prior_player_game_coverage": 0.54054,
-      "prior_sample_player_minutes": 4075.0,
-      "retained_minutes_share": 0.21497,
-      "retained_points_share": 0.24771,
+      "prior_games_verified": 21,
+      "prior_player_game_coverage": 0.56757,
+      "prior_sample_player_minutes": 4275.0,
+      "retained_minutes_share": 0.21614,
+      "retained_points_share": 0.24874,
       "returning_player_count": 7,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 17,
       "roster_source_captured_utc": "2026-11-26T20:14:49Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2168",
-      "transfers_prior_sample_minutes": 1408.0,
+      "transfers_prior_sample_minutes": 1445.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2169": {
@@ -1483,7 +1502,7 @@
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 14,
-      "roster_source_captured_utc": "2026-11-18T19:26:44Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:43Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2172",
       "transfers_prior_sample_minutes": 1511.0,
@@ -1560,28 +1579,28 @@
     "2184": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 31,
-      "prior_games_verified": 18,
-      "prior_player_game_coverage": 0.58065,
-      "prior_sample_player_minutes": 3675.0,
-      "retained_minutes_share": 0.26095,
-      "retained_points_share": 0.25698,
+      "prior_games_verified": 19,
+      "prior_player_game_coverage": 0.6129,
+      "prior_sample_player_minutes": 3900.0,
+      "retained_minutes_share": 0.25692,
+      "retained_points_share": 0.24885,
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 16,
       "roster_source_captured_utc": "2026-11-24T21:21:32Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2184",
-      "transfers_prior_sample_minutes": 1558.0,
+      "transfers_prior_sample_minutes": 1591.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "219": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 29,
-      "prior_games_verified": 17,
-      "prior_player_game_coverage": 0.58621,
-      "prior_sample_player_minutes": 3400.0,
-      "retained_minutes_share": 0.76,
-      "retained_points_share": 0.72706,
+      "prior_games_verified": 18,
+      "prior_player_game_coverage": 0.62069,
+      "prior_sample_player_minutes": 3600.0,
+      "retained_minutes_share": 0.75833,
+      "retained_points_share": 0.72565,
       "returning_player_count": 10,
       "roster_members_without_prior_observed_games": 8,
       "roster_player_count": 19,
@@ -1639,7 +1658,7 @@
       "roster_source_captured_utc": "2026-12-02T09:08:19Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2198",
-      "transfers_prior_sample_minutes": 660.0,
+      "transfers_prior_sample_minutes": 668.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "2199": {
@@ -1656,7 +1675,7 @@
       "roster_source_captured_utc": "2026-12-01T00:09:13Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2199",
-      "transfers_prior_sample_minutes": 1866.0,
+      "transfers_prior_sample_minutes": 1884.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "221": {
@@ -1690,7 +1709,7 @@
       "roster_source_captured_utc": "2026-12-02T09:08:01Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2210",
-      "transfers_prior_sample_minutes": 1176.0,
+      "transfers_prior_sample_minutes": 1191.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2217": {
@@ -1707,7 +1726,7 @@
       "roster_source_captured_utc": "2026-11-24T21:21:27Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2217",
-      "transfers_prior_sample_minutes": 734.0,
+      "transfers_prior_sample_minutes": 741.0,
       "transfers_with_prior_verified_minutes": 2
     },
     "222": {
@@ -1741,7 +1760,7 @@
       "roster_source_captured_utc": "2026-11-27T20:02:29Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2226",
-      "transfers_prior_sample_minutes": 2025.0,
+      "transfers_prior_sample_minutes": 2060.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2229": {
@@ -1809,7 +1828,7 @@
       "roster_source_captured_utc": "2026-11-21T18:03:28Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2241",
-      "transfers_prior_sample_minutes": 571.0,
+      "transfers_prior_sample_minutes": 589.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "2244": {
@@ -1843,7 +1862,7 @@
       "roster_source_captured_utc": "2026-11-25T20:31:33Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2247",
-      "transfers_prior_sample_minutes": 3278.0,
+      "transfers_prior_sample_minutes": 3305.0,
       "transfers_with_prior_verified_minutes": 10
     },
     "225": {
@@ -1877,7 +1896,7 @@
       "roster_source_captured_utc": "2026-11-22T18:34:55Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2250",
-      "transfers_prior_sample_minutes": 2751.0,
+      "transfers_prior_sample_minutes": 2789.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2253": {
@@ -1894,7 +1913,7 @@
       "roster_source_captured_utc": "2026-11-24T21:21:35Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2253",
-      "transfers_prior_sample_minutes": 3908.0,
+      "transfers_prior_sample_minutes": 3940.0,
       "transfers_with_prior_verified_minutes": 9
     },
     "2261": {
@@ -1911,17 +1930,17 @@
       "roster_source_captured_utc": "2026-11-23T13:57:39Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2261",
-      "transfers_prior_sample_minutes": 2476.0,
+      "transfers_prior_sample_minutes": 2501.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "227": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 32,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.59375,
-      "prior_sample_player_minutes": 3825.0,
-      "retained_minutes_share": 0.30902,
-      "retained_points_share": 0.37463,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.625,
+      "prior_sample_player_minutes": 4025.0,
+      "retained_minutes_share": 0.31453,
+      "retained_points_share": 0.37605,
       "returning_player_count": 5,
       "roster_members_without_prior_observed_games": 8,
       "roster_player_count": 16,
@@ -1945,7 +1964,7 @@
       "roster_source_captured_utc": "2026-11-28T19:00:13Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2272",
-      "transfers_prior_sample_minutes": 3778.0,
+      "transfers_prior_sample_minutes": 3805.0,
       "transfers_with_prior_verified_minutes": 8
     },
     "2275": {
@@ -1962,7 +1981,7 @@
       "roster_source_captured_utc": "2026-11-24T21:21:21Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2275",
-      "transfers_prior_sample_minutes": 1504.0,
+      "transfers_prior_sample_minutes": 1523.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2277": {
@@ -1979,7 +1998,7 @@
       "roster_source_captured_utc": "2026-11-28T19:00:16Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2277",
-      "transfers_prior_sample_minutes": 1856.0,
+      "transfers_prior_sample_minutes": 1872.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "228": {
@@ -2013,7 +2032,7 @@
       "roster_source_captured_utc": "2026-11-21T18:03:07Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2287",
-      "transfers_prior_sample_minutes": 2339.0,
+      "transfers_prior_sample_minutes": 2376.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2294": {
@@ -2098,7 +2117,7 @@
       "roster_source_captured_utc": "2026-12-02T09:08:20Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2306",
-      "transfers_prior_sample_minutes": 3330.0,
+      "transfers_prior_sample_minutes": 3340.0,
       "transfers_with_prior_verified_minutes": 9
     },
     "2309": {
@@ -2132,7 +2151,7 @@
       "roster_source_captured_utc": "2026-11-24T21:21:42Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "231",
-      "transfers_prior_sample_minutes": 1572.0,
+      "transfers_prior_sample_minutes": 1583.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "232": {
@@ -2166,7 +2185,7 @@
       "roster_source_captured_utc": "2026-12-01T00:09:12Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2320",
-      "transfers_prior_sample_minutes": 1932.0,
+      "transfers_prior_sample_minutes": 1956.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "2325": {
@@ -2197,7 +2216,7 @@
       "returning_player_count": 9,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-11-17T19:55:14Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:37Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2329",
       "transfers_prior_sample_minutes": 0,
@@ -2217,7 +2236,7 @@
       "roster_source_captured_utc": "2026-11-19T19:32:24Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "233",
-      "transfers_prior_sample_minutes": 1410.0,
+      "transfers_prior_sample_minutes": 1439.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2330": {
@@ -2268,7 +2287,7 @@
       "roster_source_captured_utc": "2026-11-23T13:57:42Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2344",
-      "transfers_prior_sample_minutes": 1079.0,
+      "transfers_prior_sample_minutes": 1083.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "2348": {
@@ -2308,11 +2327,11 @@
     "235": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 32,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.59375,
-      "prior_sample_player_minutes": 3825.0,
-      "retained_minutes_share": 0.09778,
-      "retained_points_share": 0.09659,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.625,
+      "prior_sample_player_minutes": 4025.0,
+      "retained_minutes_share": 0.09565,
+      "retained_points_share": 0.09301,
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 4,
       "roster_player_count": 15,
@@ -2336,7 +2355,7 @@
       "roster_source_captured_utc": "2026-11-21T18:03:24Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2350",
-      "transfers_prior_sample_minutes": 3111.0,
+      "transfers_prior_sample_minutes": 3144.0,
       "transfers_with_prior_verified_minutes": 8
     },
     "2351": {
@@ -2350,7 +2369,7 @@
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 17,
-      "roster_source_captured_utc": "2026-11-19T19:31:59Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:50Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2351",
       "transfers_prior_sample_minutes": 2532.0,
@@ -2370,7 +2389,7 @@
       "roster_source_captured_utc": "2026-12-02T09:08:16Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2352",
-      "transfers_prior_sample_minutes": 247.0,
+      "transfers_prior_sample_minutes": 260.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "236": {
@@ -2438,7 +2457,7 @@
       "roster_source_captured_utc": "2026-11-20T19:09:00Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2377",
-      "transfers_prior_sample_minutes": 540.0,
+      "transfers_prior_sample_minutes": 553.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2378": {
@@ -2461,11 +2480,11 @@
     "2379": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 30,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.63333,
-      "prior_sample_player_minutes": 3850.0,
-      "retained_minutes_share": 0.07688,
-      "retained_points_share": 0.02145,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.66667,
+      "prior_sample_player_minutes": 4050.0,
+      "retained_minutes_share": 0.07802,
+      "retained_points_share": 0.02615,
       "returning_player_count": 1,
       "roster_members_without_prior_observed_games": 13,
       "roster_player_count": 15,
@@ -2489,7 +2508,7 @@
       "roster_source_captured_utc": "2026-12-02T09:08:03Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "238",
-      "transfers_prior_sample_minutes": 2575.0,
+      "transfers_prior_sample_minutes": 2621.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2382": {
@@ -2520,7 +2539,7 @@
       "returning_player_count": 5,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 14,
-      "roster_source_captured_utc": "2026-11-18T19:26:28Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:38Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2385",
       "transfers_prior_sample_minutes": 1367.0,
@@ -2537,10 +2556,10 @@
       "returning_player_count": 3,
       "roster_members_without_prior_observed_games": 8,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-11-13T23:29:06Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:25Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "239",
-      "transfers_prior_sample_minutes": 2169.0,
+      "transfers_prior_sample_minutes": 2225.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2390": {
@@ -2557,7 +2576,7 @@
       "roster_source_captured_utc": "2026-12-01T00:09:31Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2390",
-      "transfers_prior_sample_minutes": 3743.0,
+      "transfers_prior_sample_minutes": 3752.0,
       "transfers_with_prior_verified_minutes": 8
     },
     "2393": {
@@ -2591,7 +2610,7 @@
       "roster_source_captured_utc": "2026-11-22T18:34:37Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "24",
-      "transfers_prior_sample_minutes": 1728.0,
+      "transfers_prior_sample_minutes": 1757.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "2400": {
@@ -2710,7 +2729,7 @@
       "roster_source_captured_utc": "2026-11-23T13:57:37Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2427",
-      "transfers_prior_sample_minutes": 912.0,
+      "transfers_prior_sample_minutes": 933.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2428": {
@@ -2727,7 +2746,7 @@
       "roster_source_captured_utc": "2026-11-25T20:31:11Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2428",
-      "transfers_prior_sample_minutes": 973.0,
+      "transfers_prior_sample_minutes": 1004.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2429": {
@@ -2744,7 +2763,7 @@
       "roster_source_captured_utc": "2026-12-02T09:08:08Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2429",
-      "transfers_prior_sample_minutes": 3210.0,
+      "transfers_prior_sample_minutes": 3261.0,
       "transfers_with_prior_verified_minutes": 9
     },
     "2430": {
@@ -2778,7 +2797,7 @@
       "roster_source_captured_utc": "2026-11-22T18:34:35Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2433",
-      "transfers_prior_sample_minutes": 614.0,
+      "transfers_prior_sample_minutes": 636.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "2437": {
@@ -2795,7 +2814,7 @@
       "roster_source_captured_utc": "2026-11-23T13:57:19Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2437",
-      "transfers_prior_sample_minutes": 576.0,
+      "transfers_prior_sample_minutes": 577.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2439": {
@@ -2812,7 +2831,7 @@
       "roster_source_captured_utc": "2026-11-21T18:03:09Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2439",
-      "transfers_prior_sample_minutes": 2817.0,
+      "transfers_prior_sample_minutes": 2837.0,
       "transfers_with_prior_verified_minutes": 8
     },
     "2440": {
@@ -2829,7 +2848,7 @@
       "roster_source_captured_utc": "2026-11-24T21:21:44Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2440",
-      "transfers_prior_sample_minutes": 2168.0,
+      "transfers_prior_sample_minutes": 2178.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2441": {
@@ -2863,7 +2882,7 @@
       "roster_source_captured_utc": "2026-11-27T20:02:33Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2443",
-      "transfers_prior_sample_minutes": 1390.0,
+      "transfers_prior_sample_minutes": 1403.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2447": {
@@ -2903,18 +2922,18 @@
     "2449": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 32,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.59375,
-      "prior_sample_player_minutes": 3900.0,
-      "retained_minutes_share": 0.2359,
-      "retained_points_share": 0.14874,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.625,
+      "prior_sample_player_minutes": 4100.0,
+      "retained_minutes_share": 0.23927,
+      "retained_points_share": 0.15414,
       "returning_player_count": 3,
       "roster_members_without_prior_observed_games": 9,
       "roster_player_count": 16,
       "roster_source_captured_utc": "2026-11-25T20:31:13Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2449",
-      "transfers_prior_sample_minutes": 1501.0,
+      "transfers_prior_sample_minutes": 1503.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "245": {
@@ -2965,7 +2984,7 @@
       "roster_source_captured_utc": "2026-11-22T18:34:20Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2453",
-      "transfers_prior_sample_minutes": 1383.0,
+      "transfers_prior_sample_minutes": 1412.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2454": {
@@ -3033,17 +3052,17 @@
       "roster_source_captured_utc": "2026-11-17T19:55:16Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2460",
-      "transfers_prior_sample_minutes": 2051.0,
+      "transfers_prior_sample_minutes": 2083.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2463": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 32,
-      "prior_games_verified": 18,
-      "prior_player_game_coverage": 0.5625,
-      "prior_sample_player_minutes": 3600.0,
-      "retained_minutes_share": 0.17278,
-      "retained_points_share": 0.1749,
+      "prior_games_verified": 19,
+      "prior_player_game_coverage": 0.59375,
+      "prior_sample_player_minutes": 3800.0,
+      "retained_minutes_share": 0.17237,
+      "retained_points_share": 0.17104,
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 7,
       "roster_player_count": 16,
@@ -3067,7 +3086,7 @@
       "roster_source_captured_utc": "2026-11-19T19:32:13Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2464",
-      "transfers_prior_sample_minutes": 241.0,
+      "transfers_prior_sample_minutes": 249.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "2466": {
@@ -3135,7 +3154,7 @@
       "roster_source_captured_utc": "2026-11-29T19:24:32Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2483",
-      "transfers_prior_sample_minutes": 3895.0,
+      "transfers_prior_sample_minutes": 3960.0,
       "transfers_with_prior_verified_minutes": 9
     },
     "249": {
@@ -3220,7 +3239,7 @@
       "roster_source_captured_utc": "2026-11-20T19:09:24Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2501",
-      "transfers_prior_sample_minutes": 1379.0,
+      "transfers_prior_sample_minutes": 1405.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2502": {
@@ -3237,7 +3256,7 @@
       "roster_source_captured_utc": "2026-11-23T22:44:11Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2502",
-      "transfers_prior_sample_minutes": 481.0,
+      "transfers_prior_sample_minutes": 482.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2504": {
@@ -3277,18 +3296,18 @@
     "2507": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 33,
-      "prior_games_verified": 20,
-      "prior_player_game_coverage": 0.60606,
-      "prior_sample_player_minutes": 4152.0,
-      "retained_minutes_share": 0.11416,
-      "retained_points_share": 0.09379,
+      "prior_games_verified": 21,
+      "prior_player_game_coverage": 0.63636,
+      "prior_sample_player_minutes": 4352.0,
+      "retained_minutes_share": 0.11535,
+      "retained_points_share": 0.09816,
       "returning_player_count": 1,
       "roster_members_without_prior_observed_games": 4,
       "roster_player_count": 14,
       "roster_source_captured_utc": "2026-11-23T22:43:47Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2507",
-      "transfers_prior_sample_minutes": 4252.0,
+      "transfers_prior_sample_minutes": 4313.0,
       "transfers_with_prior_verified_minutes": 9
     },
     "2509": {
@@ -3322,17 +3341,17 @@
       "roster_source_captured_utc": "2026-11-25T20:31:46Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "251",
-      "transfers_prior_sample_minutes": 2403.0,
+      "transfers_prior_sample_minutes": 2431.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2511": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 34,
-      "prior_games_verified": 20,
-      "prior_player_game_coverage": 0.58824,
-      "prior_sample_player_minutes": 3999.0,
-      "retained_minutes_share": 0.40735,
-      "retained_points_share": 0.46667,
+      "prior_games_verified": 21,
+      "prior_player_game_coverage": 0.61765,
+      "prior_sample_player_minutes": 4224.0,
+      "retained_minutes_share": 0.40649,
+      "retained_points_share": 0.46227,
       "returning_player_count": 6,
       "roster_members_without_prior_observed_games": 10,
       "roster_player_count": 19,
@@ -3345,11 +3364,11 @@
     "2514": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 31,
-      "prior_games_verified": 21,
-      "prior_player_game_coverage": 0.67742,
-      "prior_sample_player_minutes": 4225.0,
-      "retained_minutes_share": 0.25515,
-      "retained_points_share": 0.22311,
+      "prior_games_verified": 22,
+      "prior_player_game_coverage": 0.70968,
+      "prior_sample_player_minutes": 4425.0,
+      "retained_minutes_share": 0.25514,
+      "retained_points_share": 0.22229,
       "returning_player_count": 6,
       "roster_members_without_prior_observed_games": 7,
       "roster_player_count": 15,
@@ -3373,7 +3392,7 @@
       "roster_source_captured_utc": "2026-11-27T20:02:27Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2515",
-      "transfers_prior_sample_minutes": 1264.0,
+      "transfers_prior_sample_minutes": 1286.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "252": {
@@ -3387,10 +3406,10 @@
       "returning_player_count": 3,
       "roster_members_without_prior_observed_games": 7,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-11-17T06:38:20Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:26Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "252",
-      "transfers_prior_sample_minutes": 1890.0,
+      "transfers_prior_sample_minutes": 1915.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2520": {
@@ -3441,7 +3460,7 @@
       "roster_source_captured_utc": "2026-11-26T20:15:08Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2529",
-      "transfers_prior_sample_minutes": 767.0,
+      "transfers_prior_sample_minutes": 783.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "253": {
@@ -3475,7 +3494,7 @@
       "roster_source_captured_utc": "2026-12-02T09:08:00Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2534",
-      "transfers_prior_sample_minutes": 367.0,
+      "transfers_prior_sample_minutes": 371.0,
       "transfers_with_prior_verified_minutes": 2
     },
     "2535": {
@@ -3509,7 +3528,7 @@
       "roster_source_captured_utc": "2026-11-23T22:44:10Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2539",
-      "transfers_prior_sample_minutes": 595.0,
+      "transfers_prior_sample_minutes": 609.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "254": {
@@ -3543,7 +3562,7 @@
       "roster_source_captured_utc": "2026-12-02T09:07:54Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2540",
-      "transfers_prior_sample_minutes": 2098.0,
+      "transfers_prior_sample_minutes": 2149.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2541": {
@@ -3574,7 +3593,7 @@
       "returning_player_count": 1,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 16,
-      "roster_source_captured_utc": "2026-11-18T19:26:32Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:39Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2545",
       "transfers_prior_sample_minutes": 2891.0,
@@ -3594,7 +3613,7 @@
       "roster_source_captured_utc": "2026-11-19T19:32:20Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2546",
-      "transfers_prior_sample_minutes": 260.0,
+      "transfers_prior_sample_minutes": 285.0,
       "transfers_with_prior_verified_minutes": 1
     },
     "2547": {
@@ -3611,7 +3630,7 @@
       "roster_source_captured_utc": "2026-11-26T20:14:54Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2547",
-      "transfers_prior_sample_minutes": 962.0,
+      "transfers_prior_sample_minutes": 965.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "2550": {
@@ -3696,7 +3715,7 @@
       "roster_source_captured_utc": "2026-11-20T19:09:15Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2567",
-      "transfers_prior_sample_minutes": 2928.0,
+      "transfers_prior_sample_minutes": 2967.0,
       "transfers_with_prior_verified_minutes": 7
     },
     "2569": {
@@ -3727,10 +3746,10 @@
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 16,
-      "roster_source_captured_utc": "2026-11-18T19:26:38Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:42Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "257",
-      "transfers_prior_sample_minutes": 2814.0,
+      "transfers_prior_sample_minutes": 2849.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "2571": {
@@ -3781,7 +3800,7 @@
       "roster_source_captured_utc": "2026-11-23T13:57:25Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2579",
-      "transfers_prior_sample_minutes": 2781.0,
+      "transfers_prior_sample_minutes": 2819.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "258": {
@@ -3798,7 +3817,7 @@
       "roster_source_captured_utc": "2026-11-19T19:32:26Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "258",
-      "transfers_prior_sample_minutes": 1590.0,
+      "transfers_prior_sample_minutes": 1625.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "2582": {
@@ -3815,7 +3834,7 @@
       "roster_source_captured_utc": "2026-11-23T13:57:14Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2582",
-      "transfers_prior_sample_minutes": 1893.0,
+      "transfers_prior_sample_minutes": 1912.0,
       "transfers_with_prior_verified_minutes": 8
     },
     "259": {
@@ -3829,10 +3848,10 @@
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 3,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-11-19T19:32:07Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:55Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "259",
-      "transfers_prior_sample_minutes": 3199.0,
+      "transfers_prior_sample_minutes": 3213.0,
       "transfers_with_prior_verified_minutes": 8
     },
     "2599": {
@@ -3849,7 +3868,7 @@
       "roster_source_captured_utc": "2026-11-29T19:24:17Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2599",
-      "transfers_prior_sample_minutes": 2422.0,
+      "transfers_prior_sample_minutes": 2449.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "26": {
@@ -3866,7 +3885,7 @@
       "roster_source_captured_utc": "2026-11-29T19:24:24Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "26",
-      "transfers_prior_sample_minutes": 1622.0,
+      "transfers_prior_sample_minutes": 1664.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2603": {
@@ -3965,7 +3984,7 @@
       "returning_player_count": 6,
       "roster_members_without_prior_observed_games": 4,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-11-18T19:26:49Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:44Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2619",
       "transfers_prior_sample_minutes": 1386.0,
@@ -3974,15 +3993,15 @@
     "2623": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 31,
-      "prior_games_verified": 18,
-      "prior_player_game_coverage": 0.58065,
-      "prior_sample_player_minutes": 3650.0,
-      "retained_minutes_share": 0.20082,
-      "retained_points_share": 0.14541,
+      "prior_games_verified": 19,
+      "prior_player_game_coverage": 0.6129,
+      "prior_sample_player_minutes": 3850.0,
+      "retained_minutes_share": 0.2,
+      "retained_points_share": 0.14661,
       "returning_player_count": 3,
       "roster_members_without_prior_observed_games": 12,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-11-19T19:31:58Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:48Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2623",
       "transfers_prior_sample_minutes": 0,
@@ -4070,7 +4089,7 @@
       "roster_source_captured_utc": "2026-12-02T09:07:57Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2634",
-      "transfers_prior_sample_minutes": 1871.0,
+      "transfers_prior_sample_minutes": 1891.0,
       "transfers_with_prior_verified_minutes": 7
     },
     "2635": {
@@ -4087,7 +4106,7 @@
       "roster_source_captured_utc": "2026-11-27T20:02:20Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2635",
-      "transfers_prior_sample_minutes": 2127.0,
+      "transfers_prior_sample_minutes": 2151.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "2636": {
@@ -4121,7 +4140,7 @@
       "roster_source_captured_utc": "2026-11-29T19:24:29Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2638",
-      "transfers_prior_sample_minutes": 2569.0,
+      "transfers_prior_sample_minutes": 2578.0,
       "transfers_with_prior_verified_minutes": 7
     },
     "264": {
@@ -4138,7 +4157,7 @@
       "roster_source_captured_utc": "2026-11-27T20:02:01Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "264",
-      "transfers_prior_sample_minutes": 3092.0,
+      "transfers_prior_sample_minutes": 3122.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "2640": {
@@ -4161,18 +4180,18 @@
     "2641": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 34,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.55882,
-      "prior_sample_player_minutes": 3800.0,
-      "retained_minutes_share": 0.35,
-      "retained_points_share": 0.40426,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.58824,
+      "prior_sample_player_minutes": 4000.0,
+      "retained_minutes_share": 0.352,
+      "retained_points_share": 0.40971,
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 14,
       "roster_source_captured_utc": "2026-11-22T18:34:39Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2641",
-      "transfers_prior_sample_minutes": 3016.0,
+      "transfers_prior_sample_minutes": 3049.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2643": {
@@ -4223,7 +4242,7 @@
       "roster_source_captured_utc": "2026-11-28T19:00:11Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "265",
-      "transfers_prior_sample_minutes": 1991.0,
+      "transfers_prior_sample_minutes": 1999.0,
       "transfers_with_prior_verified_minutes": 8
     },
     "2653": {
@@ -4237,7 +4256,7 @@
       "returning_player_count": 3,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-11-17T19:55:03Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:33Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2653",
       "transfers_prior_sample_minutes": 2542.0,
@@ -4246,18 +4265,18 @@
     "2655": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 32,
-      "prior_games_verified": 18,
-      "prior_player_game_coverage": 0.5625,
-      "prior_sample_player_minutes": 3625.0,
-      "retained_minutes_share": 0.26952,
-      "retained_points_share": 0.23664,
+      "prior_games_verified": 19,
+      "prior_player_game_coverage": 0.59375,
+      "prior_sample_player_minutes": 3825.0,
+      "retained_minutes_share": 0.2719,
+      "retained_points_share": 0.24927,
       "returning_player_count": 5,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 15,
       "roster_source_captured_utc": "2026-11-21T18:03:13Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2655",
-      "transfers_prior_sample_minutes": 1940.0,
+      "transfers_prior_sample_minutes": 1957.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "2670": {
@@ -4288,7 +4307,7 @@
       "returning_player_count": 7,
       "roster_members_without_prior_observed_games": 7,
       "roster_player_count": 16,
-      "roster_source_captured_utc": "2026-11-19T19:32:00Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:51Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2674",
       "transfers_prior_sample_minutes": 501.0,
@@ -4342,7 +4361,7 @@
       "roster_source_captured_utc": "2026-11-25T20:31:44Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "269",
-      "transfers_prior_sample_minutes": 1581.0,
+      "transfers_prior_sample_minutes": 1606.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "2692": {
@@ -4391,18 +4410,18 @@
     "27": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 30,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.63333,
-      "prior_sample_player_minutes": 3800.0,
-      "retained_minutes_share": 0.13579,
-      "retained_points_share": 0.10653,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.66667,
+      "prior_sample_player_minutes": 4000.0,
+      "retained_minutes_share": 0.1365,
+      "retained_points_share": 0.10992,
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 9,
       "roster_player_count": 15,
       "roster_source_captured_utc": "2026-11-23T22:43:57Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "27",
-      "transfers_prior_sample_minutes": 809.0,
+      "transfers_prior_sample_minutes": 817.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "270": {
@@ -4453,7 +4472,7 @@
       "roster_source_captured_utc": "2026-12-02T09:08:17Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2711",
-      "transfers_prior_sample_minutes": 3947.0,
+      "transfers_prior_sample_minutes": 3967.0,
       "transfers_with_prior_verified_minutes": 9
     },
     "2717": {
@@ -4487,7 +4506,7 @@
       "roster_source_captured_utc": "2026-11-23T22:44:04Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2724",
-      "transfers_prior_sample_minutes": 1834.0,
+      "transfers_prior_sample_minutes": 1843.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "2729": {
@@ -4544,11 +4563,11 @@
     "2747": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 30,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.63333,
-      "prior_sample_player_minutes": 3800.0,
-      "retained_minutes_share": 0.35158,
-      "retained_points_share": 0.26505,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.66667,
+      "prior_sample_player_minutes": 4000.0,
+      "retained_minutes_share": 0.3515,
+      "retained_points_share": 0.26792,
       "returning_player_count": 5,
       "roster_members_without_prior_observed_games": 10,
       "roster_player_count": 16,
@@ -4561,11 +4580,11 @@
     "275": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 35,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.54286,
-      "prior_sample_player_minutes": 3825.0,
-      "retained_minutes_share": 0.46954,
-      "retained_points_share": 0.40142,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.57143,
+      "prior_sample_player_minutes": 4025.0,
+      "retained_minutes_share": 0.47379,
+      "retained_points_share": 0.40904,
       "returning_player_count": 7,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 15,
@@ -4595,11 +4614,11 @@
     "2751": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 32,
-      "prior_games_verified": 20,
-      "prior_player_game_coverage": 0.625,
-      "prior_sample_player_minutes": 4000.0,
-      "retained_minutes_share": 0.421,
-      "retained_points_share": 0.43102,
+      "prior_games_verified": 21,
+      "prior_player_game_coverage": 0.65625,
+      "prior_sample_player_minutes": 4200.0,
+      "retained_minutes_share": 0.42214,
+      "retained_points_share": 0.43915,
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 7,
       "roster_player_count": 15,
@@ -4623,7 +4642,7 @@
       "roster_source_captured_utc": "2026-11-20T19:09:13Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2752",
-      "transfers_prior_sample_minutes": 3290.0,
+      "transfers_prior_sample_minutes": 3317.0,
       "transfers_with_prior_verified_minutes": 7
     },
     "2754": {
@@ -4640,7 +4659,7 @@
       "roster_source_captured_utc": "2026-11-23T22:43:52Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2754",
-      "transfers_prior_sample_minutes": 1287.0,
+      "transfers_prior_sample_minutes": 1327.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "2755": {
@@ -4674,7 +4693,7 @@
       "roster_source_captured_utc": "2026-11-23T22:43:54Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "276",
-      "transfers_prior_sample_minutes": 812.0,
+      "transfers_prior_sample_minutes": 814.0,
       "transfers_with_prior_verified_minutes": 7
     },
     "277": {
@@ -4833,18 +4852,18 @@
     "284": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 29,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.65517,
-      "prior_sample_player_minutes": 3875.0,
-      "retained_minutes_share": 0.10039,
-      "retained_points_share": 0.08451,
-      "returning_player_count": 3,
-      "roster_members_without_prior_observed_games": 7,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.68966,
+      "prior_sample_player_minutes": 4075.0,
+      "retained_minutes_share": 0.10699,
+      "retained_points_share": 0.0894,
+      "returning_player_count": 4,
+      "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 16,
       "roster_source_captured_utc": "2026-11-21T18:03:18Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "284",
-      "transfers_prior_sample_minutes": 998.0,
+      "transfers_prior_sample_minutes": 1010.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "2856": {
@@ -4895,7 +4914,7 @@
       "roster_source_captured_utc": "2026-11-23T22:44:07Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "288",
-      "transfers_prior_sample_minutes": 907.0,
+      "transfers_prior_sample_minutes": 923.0,
       "transfers_with_prior_verified_minutes": 2
     },
     "2885": {
@@ -4946,7 +4965,7 @@
       "roster_source_captured_utc": "2026-11-21T18:03:16Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2900",
-      "transfers_prior_sample_minutes": 529.0,
+      "transfers_prior_sample_minutes": 549.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "2908": {
@@ -4980,7 +4999,7 @@
       "roster_source_captured_utc": "2026-11-28T19:00:03Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2916",
-      "transfers_prior_sample_minutes": 1592.0,
+      "transfers_prior_sample_minutes": 1620.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "292": {
@@ -5014,7 +5033,7 @@
       "roster_source_captured_utc": "2026-11-25T20:31:40Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2934",
-      "transfers_prior_sample_minutes": 830.0,
+      "transfers_prior_sample_minutes": 840.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "294": {
@@ -5031,7 +5050,7 @@
       "roster_source_captured_utc": "2026-11-29T19:24:26Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "294",
-      "transfers_prior_sample_minutes": 1622.0,
+      "transfers_prior_sample_minutes": 1634.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "295": {
@@ -5065,7 +5084,7 @@
       "roster_source_captured_utc": "2026-11-20T19:09:01Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "299",
-      "transfers_prior_sample_minutes": 1212.0,
+      "transfers_prior_sample_minutes": 1228.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "30": {
@@ -5116,7 +5135,7 @@
       "roster_source_captured_utc": "2026-11-20T19:09:17Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "301",
-      "transfers_prior_sample_minutes": 2951.0,
+      "transfers_prior_sample_minutes": 3005.0,
       "transfers_with_prior_verified_minutes": 7
     },
     "302": {
@@ -5133,7 +5152,7 @@
       "roster_source_captured_utc": "2026-11-24T21:21:37Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "302",
-      "transfers_prior_sample_minutes": 627.0,
+      "transfers_prior_sample_minutes": 650.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "304": {
@@ -5156,18 +5175,18 @@
     "305": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 32,
-      "prior_games_verified": 20,
-      "prior_player_game_coverage": 0.625,
-      "prior_sample_player_minutes": 3999.0,
-      "retained_minutes_share": 0.35434,
-      "retained_points_share": 0.33589,
+      "prior_games_verified": 21,
+      "prior_player_game_coverage": 0.65625,
+      "prior_sample_player_minutes": 4199.0,
+      "retained_minutes_share": 0.35175,
+      "retained_points_share": 0.33266,
       "returning_player_count": 5,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 16,
       "roster_source_captured_utc": "2026-11-22T18:34:32Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "305",
-      "transfers_prior_sample_minutes": 2908.0,
+      "transfers_prior_sample_minutes": 2931.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "3084": {
@@ -5190,11 +5209,11 @@
     "309": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 33,
-      "prior_games_verified": 21,
-      "prior_player_game_coverage": 0.63636,
-      "prior_sample_player_minutes": 4200.0,
-      "retained_minutes_share": 0.28714,
-      "retained_points_share": 0.24826,
+      "prior_games_verified": 22,
+      "prior_player_game_coverage": 0.66667,
+      "prior_sample_player_minutes": 4400.0,
+      "retained_minutes_share": 0.28614,
+      "retained_points_share": 0.24502,
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 9,
       "roster_player_count": 17,
@@ -5218,7 +5237,7 @@
       "roster_source_captured_utc": "2026-11-26T20:14:40Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "3101",
-      "transfers_prior_sample_minutes": 1052.0,
+      "transfers_prior_sample_minutes": 1074.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "311": {
@@ -5303,7 +5322,7 @@
       "roster_source_captured_utc": "2026-12-02T09:08:14Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "324",
-      "transfers_prior_sample_minutes": 1137.0,
+      "transfers_prior_sample_minutes": 1161.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "325": {
@@ -5337,7 +5356,7 @@
       "roster_source_captured_utc": "2026-11-20T19:09:09Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "326",
-      "transfers_prior_sample_minutes": 2234.0,
+      "transfers_prior_sample_minutes": 2238.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "328": {
@@ -5388,7 +5407,7 @@
       "roster_source_captured_utc": "2026-11-22T18:34:29Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "333",
-      "transfers_prior_sample_minutes": 1157.0,
+      "transfers_prior_sample_minutes": 1180.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "338": {
@@ -5479,18 +5498,18 @@
     "356": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 37,
-      "prior_games_verified": 21,
-      "prior_player_game_coverage": 0.56757,
-      "prior_sample_player_minutes": 4200.0,
-      "retained_minutes_share": 0.57238,
-      "retained_points_share": 0.56555,
+      "prior_games_verified": 22,
+      "prior_player_game_coverage": 0.59459,
+      "prior_sample_player_minutes": 4400.0,
+      "retained_minutes_share": 0.57,
+      "retained_points_share": 0.5651,
       "returning_player_count": 7,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 14,
       "roster_source_captured_utc": "2026-12-02T09:07:58Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "356",
-      "transfers_prior_sample_minutes": 656.0,
+      "transfers_prior_sample_minutes": 682.0,
       "transfers_with_prior_verified_minutes": 2
     },
     "357": {
@@ -5504,7 +5523,7 @@
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 8,
       "roster_player_count": 16,
-      "roster_source_captured_utc": "2026-11-17T06:52:47Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:30Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "357",
       "transfers_prior_sample_minutes": 1697.0,
@@ -5541,7 +5560,7 @@
       "roster_source_captured_utc": "2026-11-23T22:43:49Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "38",
-      "transfers_prior_sample_minutes": 1477.0,
+      "transfers_prior_sample_minutes": 1505.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "399": {
@@ -5575,21 +5594,21 @@
       "roster_source_captured_utc": "2026-11-23T13:57:16Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "41",
-      "transfers_prior_sample_minutes": 2535.0,
+      "transfers_prior_sample_minutes": 2559.0,
       "transfers_with_prior_verified_minutes": 7
     },
     "43": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 29,
-      "prior_games_verified": 17,
-      "prior_player_game_coverage": 0.58621,
-      "prior_sample_player_minutes": 3400.0,
-      "retained_minutes_share": 0.35206,
-      "retained_points_share": 0.37971,
+      "prior_games_verified": 18,
+      "prior_player_game_coverage": 0.62069,
+      "prior_sample_player_minutes": 3600.0,
+      "retained_minutes_share": 0.35639,
+      "retained_points_share": 0.38659,
       "returning_player_count": 9,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-11-17T19:55:05Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:34Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "43",
       "transfers_prior_sample_minutes": 0,
@@ -5623,10 +5642,10 @@
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 16,
-      "roster_source_captured_utc": "2026-11-17T19:54:59Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:31Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "45",
-      "transfers_prior_sample_minutes": 3344.0,
+      "transfers_prior_sample_minutes": 3380.0,
       "transfers_with_prior_verified_minutes": 9
     },
     "46": {
@@ -5643,7 +5662,7 @@
       "roster_source_captured_utc": "2026-12-01T00:09:33Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "46",
-      "transfers_prior_sample_minutes": 1761.0,
+      "transfers_prior_sample_minutes": 1791.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "47": {
@@ -5683,18 +5702,18 @@
     "5": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 31,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.6129,
-      "prior_sample_player_minutes": 3875.0,
-      "retained_minutes_share": 0.21058,
-      "retained_points_share": 0.20461,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.64516,
+      "prior_sample_player_minutes": 4075.0,
+      "retained_minutes_share": 0.20957,
+      "retained_points_share": 0.20389,
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 13,
       "roster_source_captured_utc": "2026-12-01T00:09:08Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "5",
-      "transfers_prior_sample_minutes": 2503.0,
+      "transfers_prior_sample_minutes": 2530.0,
       "transfers_with_prior_verified_minutes": 6
     },
     "50": {
@@ -5728,7 +5747,7 @@
       "roster_source_captured_utc": "2026-11-28T19:00:26Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "52",
-      "transfers_prior_sample_minutes": 2398.0,
+      "transfers_prior_sample_minutes": 2417.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "526": {
@@ -5742,7 +5761,7 @@
       "returning_player_count": 5,
       "roster_members_without_prior_observed_games": 8,
       "roster_player_count": 16,
-      "roster_source_captured_utc": "2026-11-17T19:55:10Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:35Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "526",
       "transfers_prior_sample_minutes": 316.0,
@@ -5776,7 +5795,7 @@
       "returning_player_count": 8,
       "roster_members_without_prior_observed_games": 4,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-11-17T06:46:23Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:29Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "56",
       "transfers_prior_sample_minutes": 788.0,
@@ -5796,7 +5815,7 @@
       "roster_source_captured_utc": "2026-12-01T00:09:42Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "57",
-      "transfers_prior_sample_minutes": 573.0,
+      "transfers_prior_sample_minutes": 604.0,
       "transfers_with_prior_verified_minutes": 1
     },
     "58": {
@@ -5813,7 +5832,7 @@
       "roster_source_captured_utc": "2026-11-21T18:03:30Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "58",
-      "transfers_prior_sample_minutes": 3756.0,
+      "transfers_prior_sample_minutes": 3787.0,
       "transfers_with_prior_verified_minutes": 10
     },
     "59": {
@@ -5864,7 +5883,7 @@
       "roster_source_captured_utc": "2026-11-19T19:32:06Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "61",
-      "transfers_prior_sample_minutes": 1363.0,
+      "transfers_prior_sample_minutes": 1390.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "62": {
@@ -5915,7 +5934,7 @@
       "roster_source_captured_utc": "2026-11-25T20:31:37Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "68",
-      "transfers_prior_sample_minutes": 2144.0,
+      "transfers_prior_sample_minutes": 2204.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "70": {
@@ -5949,7 +5968,7 @@
       "roster_source_captured_utc": "2026-11-21T18:03:20Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "71",
-      "transfers_prior_sample_minutes": 863.0,
+      "transfers_prior_sample_minutes": 894.0,
       "transfers_with_prior_verified_minutes": 3
     },
     "77": {
@@ -5989,11 +6008,11 @@
     "8": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 37,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.51351,
-      "prior_sample_player_minutes": 3800.0,
-      "retained_minutes_share": 0.12974,
-      "retained_points_share": 0.11758,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.54054,
+      "prior_sample_player_minutes": 4000.0,
+      "retained_minutes_share": 0.132,
+      "retained_points_share": 0.11705,
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 9,
       "roster_player_count": 15,
@@ -6034,7 +6053,7 @@
       "roster_source_captured_utc": "2026-11-27T20:02:08Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "84",
-      "transfers_prior_sample_minutes": 2901.0,
+      "transfers_prior_sample_minutes": 2912.0,
       "transfers_with_prior_verified_minutes": 8
     },
     "85": {
@@ -6068,7 +6087,7 @@
       "roster_source_captured_utc": "2026-11-26T20:15:04Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "87",
-      "transfers_prior_sample_minutes": 2151.0,
+      "transfers_prior_sample_minutes": 2184.0,
       "transfers_with_prior_verified_minutes": 5
     },
     "88": {
@@ -6085,7 +6104,7 @@
       "roster_source_captured_utc": "2026-11-20T19:08:59Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "88",
-      "transfers_prior_sample_minutes": 1524.0,
+      "transfers_prior_sample_minutes": 1532.0,
       "transfers_with_prior_verified_minutes": 7
     },
     "9": {
@@ -6136,7 +6155,7 @@
       "roster_source_captured_utc": "2026-11-28T18:59:59Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "93",
-      "transfers_prior_sample_minutes": 1504.0,
+      "transfers_prior_sample_minutes": 1518.0,
       "transfers_with_prior_verified_minutes": 4
     },
     "94": {
@@ -6159,11 +6178,11 @@
     "96": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 36,
-      "prior_games_verified": 20,
-      "prior_player_game_coverage": 0.55556,
-      "prior_sample_player_minutes": 4000.0,
-      "retained_minutes_share": 0.248,
-      "retained_points_share": 0.2196,
+      "prior_games_verified": 21,
+      "prior_player_game_coverage": 0.58333,
+      "prior_sample_player_minutes": 4200.0,
+      "retained_minutes_share": 0.2431,
+      "retained_points_share": 0.21588,
       "returning_player_count": 3,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 14,
@@ -6176,18 +6195,18 @@
     "97": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
       "prior_d1_games_known": 35,
-      "prior_games_verified": 19,
-      "prior_player_game_coverage": 0.54286,
-      "prior_sample_player_minutes": 3800.0,
-      "retained_minutes_share": 0.11895,
-      "retained_points_share": 0.10963,
+      "prior_games_verified": 20,
+      "prior_player_game_coverage": 0.57143,
+      "prior_sample_player_minutes": 4000.0,
+      "retained_minutes_share": 0.11725,
+      "retained_points_share": 0.10872,
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 3,
       "roster_player_count": 13,
       "roster_source_captured_utc": "2026-11-24T21:21:54Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "97",
-      "transfers_prior_sample_minutes": 3699.0,
+      "transfers_prior_sample_minutes": 3752.0,
       "transfers_with_prior_verified_minutes": 8
     },
     "98": {
@@ -6201,7 +6220,7 @@
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 14,
-      "roster_source_captured_utc": "2026-11-18T19:26:36Z",
+      "roster_source_captured_utc": "2026-12-03T13:34:40Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "98",
       "transfers_prior_sample_minutes": 1414.0,
@@ -6221,7 +6240,7 @@
       "roster_source_captured_utc": "2026-11-23T13:57:29Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "99",
-      "transfers_prior_sample_minutes": 2588.0,
+      "transfers_prior_sample_minutes": 2606.0,
       "transfers_with_prior_verified_minutes": 6
     }
   },
