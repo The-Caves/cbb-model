@@ -6,9 +6,9 @@
   "audit_by_season": {
     "2025": {
       "eligible_d1_final_games": 5733,
-      "verified_boxscores": 1926,
-      "missing_boxscores": 3807,
-      "coverage_fraction": 0.3359,
+      "verified_boxscores": 1948,
+      "missing_boxscores": 3785,
+      "coverage_fraction": 0.3398,
       "other_or_unverified_final_games": 559,
       "disputed_source_score_games": 0,
       "d1_teams_with_5plus_games": 363,
@@ -16,9 +16,9 @@
     },
     "2026": {
       "eligible_d1_final_games": 5723,
-      "verified_boxscores": 4342,
-      "missing_boxscores": 1381,
-      "coverage_fraction": 0.7587,
+      "verified_boxscores": 4386,
+      "missing_boxscores": 1337,
+      "coverage_fraction": 0.7664,
       "other_or_unverified_final_games": 577,
       "disputed_source_score_games": 0,
       "d1_teams_with_5plus_games": 364,
@@ -26,9 +26,9 @@
     },
     "2027": {
       "eligible_d1_final_games": 1410,
-      "verified_boxscores": 1366,
-      "missing_boxscores": 44,
-      "coverage_fraction": 0.9688,
+      "verified_boxscores": 1378,
+      "missing_boxscores": 32,
+      "coverage_fraction": 0.9773,
       "other_or_unverified_final_games": 360,
       "disputed_source_score_games": 182,
       "d1_teams_with_5plus_games": 362,
@@ -36,23 +36,23 @@
     }
   },
   "quarantined_archive_rows": 0,
-  "as_of_utc": "2026-12-06T19:24:58Z",
+  "as_of_utc": "2026-12-06T19:26:59Z",
   "attempted": 80,
-  "current_season_priority_active": true,
-  "current_season_missing_at_start": 108,
+  "current_season_priority_active": false,
+  "current_season_missing_at_start": 44,
   "requests_by_season": {
-    "2027": 64,
-    "2026": 12,
-    "2025": 4
+    "2027": 12,
+    "2026": 44,
+    "2025": 24
   },
   "accepted_by_season": {
-    "2027": 64,
-    "2026": 12,
-    "2025": 2
+    "2027": 12,
+    "2026": 44,
+    "2025": 22
   },
   "accepted_this_run": 78,
   "rejected_this_run": 2,
-  "accepted_total": 7644,
+  "accepted_total": 7722,
   "player_games_captured_this_run": 78,
   "player_rows_rejected": [],
   "profile_teams": 365,
