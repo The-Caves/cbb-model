@@ -1,10 +1,10 @@
 {
   "active_v04_unchanged": true,
-  "as_of_utc": "2026-12-06T23:24:30Z",
+  "as_of_utc": "2026-12-07T17:02:34Z",
   "experiment": "CBB_V05_OPP_ADJ_RECENCY_RESEARCH_20261113",
   "freeze": {
-    "captured": 195,
-    "games": 65,
+    "captured": 285,
+    "games": 95,
     "status": "GENUINE_PRETIP_RESEARCH_FREEZE"
   },
   "grade": {
@@ -12,56 +12,56 @@
     "graded_by_variant": {
       "recency_21": {
         "challenger": {
-          "brier": 0.1737,
-          "margin_bias": -0.359,
-          "margin_mae": 10.009,
-          "n": 919,
-          "su_accuracy": 0.7203,
-          "total_mae": 13.964
+          "brier": 0.1738,
+          "margin_bias": -0.278,
+          "margin_mae": 10.069,
+          "n": 934,
+          "su_accuracy": 0.7195,
+          "total_mae": 13.893
         },
         "v04": {
-          "brier": 0.1727,
-          "margin_bias": -0.254,
-          "margin_mae": 9.965,
-          "n": 919,
-          "su_accuracy": 0.7269,
-          "total_mae": 13.913
+          "brier": 0.1729,
+          "margin_bias": -0.174,
+          "margin_mae": 10.024,
+          "n": 934,
+          "su_accuracy": 0.7259,
+          "total_mae": 13.842
         }
       },
       "recency_45": {
         "challenger": {
-          "brier": 0.1732,
-          "margin_bias": -0.309,
-          "margin_mae": 9.987,
-          "n": 919,
-          "su_accuracy": 0.7247,
-          "total_mae": 13.938
+          "brier": 0.1733,
+          "margin_bias": -0.228,
+          "margin_mae": 10.046,
+          "n": 934,
+          "su_accuracy": 0.7238,
+          "total_mae": 13.867
         },
         "v04": {
-          "brier": 0.1727,
-          "margin_bias": -0.254,
-          "margin_mae": 9.965,
-          "n": 919,
-          "su_accuracy": 0.7269,
-          "total_mae": 13.913
+          "brier": 0.1729,
+          "margin_bias": -0.174,
+          "margin_mae": 10.024,
+          "n": 934,
+          "su_accuracy": 0.7259,
+          "total_mae": 13.842
         }
       },
       "recency_45_prior15": {
         "challenger": {
-          "brier": 0.1694,
-          "margin_bias": -0.41,
-          "margin_mae": 9.894,
-          "n": 919,
-          "su_accuracy": 0.7388,
-          "total_mae": 13.714
+          "brier": 0.1697,
+          "margin_bias": -0.33,
+          "margin_mae": 9.95,
+          "n": 934,
+          "su_accuracy": 0.7377,
+          "total_mae": 13.647
         },
         "v04": {
-          "brier": 0.1727,
-          "margin_bias": -0.254,
-          "margin_mae": 9.965,
-          "n": 919,
-          "su_accuracy": 0.7269,
-          "total_mae": 13.913
+          "brier": 0.1729,
+          "margin_bias": -0.174,
+          "margin_mae": 10.024,
+          "n": 934,
+          "su_accuracy": 0.7259,
+          "total_mae": 13.842
         }
       }
     },
