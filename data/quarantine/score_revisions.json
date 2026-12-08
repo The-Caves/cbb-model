@@ -1,4 +1,27 @@
 {
+  "401919213": {
+    "evidence": [
+      {
+        "archived_score": [
+          59.0,
+          69.0
+        ],
+        "away_id": "2754",
+        "game_id": "401919213",
+        "home_id": "2523",
+        "new_source_score": [
+          57.0,
+          69.0
+        ],
+        "resolution": "UNRESOLVED_EXCLUDED_FROM_MODEL_AND_GRADING",
+        "source_observed_utc": "2026-12-08T05:41:20Z",
+        "source_sha256": "f747148f1d5e221c2444c4030fe1df020de54ab907f9d842fa8ac04dc29e6b7f",
+        "tip_utc": "2026-12-05T18:00:00Z"
+      }
+    ],
+    "first_observed_utc": "2026-12-08T05:41:20Z",
+    "last_seen_utc": "2026-12-08T05:41:20Z"
+  },
   "401921808": {
     "evidence": [
       {
