@@ -1,10 +1,10 @@
 {
   "active_champion": "CBB_SCORE_RIDGE_V0_4_D1_PRIOR30_A1_5",
-  "as_of_utc": "2026-12-08T22:29:36Z",
+  "as_of_utc": "2026-12-09T02:39:22Z",
   "frozen": {
-    "captured": 576,
+    "captured": 402,
     "status": "PRETIP_POSSESSION_SIMULATION_RESEARCH",
-    "unique_games": 96
+    "unique_games": 67
   },
   "historical_selection": "blend20",
   "performance": {

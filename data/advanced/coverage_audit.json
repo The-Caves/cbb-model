@@ -2,7 +2,7 @@
   "accepted_rows_in_archive": 8267,
   "active_model_changed": false,
   "archived_valid_non_d1_game_boxscores": 10,
-  "as_of_utc": "2026-12-08T22:34:18Z",
+  "as_of_utc": "2026-12-09T02:38:59Z",
   "by_season": {
     "2025": {
       "coverage_fraction": 0.3666,
@@ -27,7 +27,7 @@
     "2027": {
       "coverage_fraction": 0.9993,
       "d1_teams_with_5plus_games": 363,
-      "disputed_source_score_games": 184,
+      "disputed_source_score_games": 185,
       "eligible_d1_final_games": 1457,
       "missing_boxscores": 1,
       "other_or_unverified_final_games": 373,
@@ -36,7 +36,7 @@
     }
   },
   "disputed_archived_boxscores": 0,
-  "disputed_source_score_games": 184,
+  "disputed_source_score_games": 185,
   "eligible_verified_d1_boxscores": 8257,
   "historical_available_as_of": false,
   "quarantine_sample": [],
