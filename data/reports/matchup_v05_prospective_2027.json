@@ -1,10 +1,10 @@
 {
   "active_model": "CBB_SCORE_RIDGE_V0_4_D1_PRIOR30_A1_5",
-  "as_of_utc": "2026-12-10T01:36:20Z",
+  "as_of_utc": "2026-12-10T11:19:07Z",
   "freeze": {
-    "captured": 240,
-    "feature_covered_upcoming_games": 120,
-    "games": 120,
+    "captured": 238,
+    "feature_covered_upcoming_games": 119,
+    "games": 119,
     "status": "GENUINE_PRETIP_RESEARCH_FORECAST"
   },
   "grade": {
@@ -12,64 +12,64 @@
     "models": {
       "core": {
         "challenger": {
-          "brier": 0.1655,
-          "margin_bias": 0.096,
-          "margin_mae": 9.684,
-          "n": 846,
-          "su_accuracy": 0.7423,
-          "total_mae": 14.083
+          "brier": 0.1653,
+          "margin_bias": 0.116,
+          "margin_mae": 9.7,
+          "n": 879,
+          "su_accuracy": 0.7429,
+          "total_mae": 13.993
         },
-        "frozen_pairs": 846,
+        "frozen_pairs": 879,
         "source_observed_market": {
           "ats_with_min3pt_model_edge": {
-            "losses": 143,
-            "n": 304,
+            "losses": 151,
+            "n": 320,
             "pushes": 0,
-            "win_pct_ex_push": 0.5296,
-            "wins": 161
+            "win_pct_ex_push": 0.5281,
+            "wins": 169
           },
-          "market_margin_mae": 9.321,
-          "market_total_mae": 13.016,
-          "matched_market_games": 822,
-          "model_margin_mae": 9.686,
-          "model_total_mae": 14.03,
+          "market_margin_mae": 9.313,
+          "market_total_mae": 12.984,
+          "matched_market_games": 855,
+          "model_margin_mae": 9.703,
+          "model_total_mae": 13.939,
           "ou_with_min4pt_model_edge": {
-            "losses": 201,
-            "n": 373,
+            "losses": 206,
+            "n": 387,
             "pushes": 0,
-            "win_pct_ex_push": 0.4611,
-            "wins": 172
+            "win_pct_ex_push": 0.4677,
+            "wins": 181
           },
           "quotes_are_not_verified_closing_lines": true,
           "sportsbook_roi_not_available": true
         },
         "v04": {
-          "brier": 0.1686,
-          "margin_bias": -0.419,
-          "margin_mae": 9.749,
-          "n": 846,
-          "su_accuracy": 0.7364,
-          "total_mae": 13.929
+          "brier": 0.1681,
+          "margin_bias": -0.378,
+          "margin_mae": 9.753,
+          "n": 879,
+          "su_accuracy": 0.7383,
+          "total_mae": 13.852
         },
         "v04_source_observed_market": {
           "ats_with_min3pt_model_edge": {
-            "losses": 178,
-            "n": 359,
+            "losses": 187,
+            "n": 374,
             "pushes": 0,
-            "win_pct_ex_push": 0.5042,
-            "wins": 181
+            "win_pct_ex_push": 0.5,
+            "wins": 187
           },
-          "market_margin_mae": 9.321,
-          "market_total_mae": 13.016,
-          "matched_market_games": 822,
-          "model_margin_mae": 9.767,
-          "model_total_mae": 13.879,
+          "market_margin_mae": 9.313,
+          "market_total_mae": 12.984,
+          "matched_market_games": 855,
+          "model_margin_mae": 9.771,
+          "model_total_mae": 13.802,
           "ou_with_min4pt_model_edge": {
-            "losses": 185,
-            "n": 368,
+            "losses": 192,
+            "n": 379,
             "pushes": 0,
-            "win_pct_ex_push": 0.4973,
-            "wins": 183
+            "win_pct_ex_push": 0.4934,
+            "wins": 187
           },
           "quotes_are_not_verified_closing_lines": true,
           "sportsbook_roi_not_available": true
@@ -77,64 +77,64 @@
       },
       "interaction": {
         "challenger": {
-          "brier": 0.1639,
-          "margin_bias": 0.078,
-          "margin_mae": 9.593,
-          "n": 846,
-          "su_accuracy": 0.7459,
-          "total_mae": 14.104
+          "brier": 0.1638,
+          "margin_bias": 0.103,
+          "margin_mae": 9.611,
+          "n": 879,
+          "su_accuracy": 0.7474,
+          "total_mae": 14.019
         },
-        "frozen_pairs": 846,
+        "frozen_pairs": 879,
         "source_observed_market": {
           "ats_with_min3pt_model_edge": {
-            "losses": 130,
-            "n": 285,
+            "losses": 140,
+            "n": 301,
             "pushes": 0,
-            "win_pct_ex_push": 0.5439,
-            "wins": 155
+            "win_pct_ex_push": 0.5349,
+            "wins": 161
           },
-          "market_margin_mae": 9.321,
-          "market_total_mae": 13.016,
-          "matched_market_games": 822,
-          "model_margin_mae": 9.587,
-          "model_total_mae": 14.042,
+          "market_margin_mae": 9.313,
+          "market_total_mae": 12.984,
+          "matched_market_games": 855,
+          "model_margin_mae": 9.606,
+          "model_total_mae": 13.958,
           "ou_with_min4pt_model_edge": {
-            "losses": 205,
-            "n": 368,
+            "losses": 211,
+            "n": 383,
             "pushes": 0,
-            "win_pct_ex_push": 0.4429,
-            "wins": 163
+            "win_pct_ex_push": 0.4491,
+            "wins": 172
           },
           "quotes_are_not_verified_closing_lines": true,
           "sportsbook_roi_not_available": true
         },
         "v04": {
-          "brier": 0.1686,
-          "margin_bias": -0.419,
-          "margin_mae": 9.749,
-          "n": 846,
-          "su_accuracy": 0.7364,
-          "total_mae": 13.929
+          "brier": 0.1681,
+          "margin_bias": -0.378,
+          "margin_mae": 9.753,
+          "n": 879,
+          "su_accuracy": 0.7383,
+          "total_mae": 13.852
         },
         "v04_source_observed_market": {
           "ats_with_min3pt_model_edge": {
-            "losses": 178,
-            "n": 359,
+            "losses": 187,
+            "n": 374,
             "pushes": 0,
-            "win_pct_ex_push": 0.5042,
-            "wins": 181
+            "win_pct_ex_push": 0.5,
+            "wins": 187
           },
-          "market_margin_mae": 9.321,
-          "market_total_mae": 13.016,
-          "matched_market_games": 822,
-          "model_margin_mae": 9.767,
-          "model_total_mae": 13.879,
+          "market_margin_mae": 9.313,
+          "market_total_mae": 12.984,
+          "matched_market_games": 855,
+          "model_margin_mae": 9.771,
+          "model_total_mae": 13.802,
           "ou_with_min4pt_model_edge": {
-            "losses": 185,
-            "n": 368,
+            "losses": 192,
+            "n": 379,
             "pushes": 0,
-            "win_pct_ex_push": 0.4973,
-            "wins": 183
+            "win_pct_ex_push": 0.4934,
+            "wins": 187
           },
           "quotes_are_not_verified_closing_lines": true,
           "sportsbook_roi_not_available": true

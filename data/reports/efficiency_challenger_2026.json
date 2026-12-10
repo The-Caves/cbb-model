@@ -1,26 +1,26 @@
 {
   "baseline_model": "CBB_SCORE_RIDGE_V0_4_D1_PRIOR30_A1_5",
   "candidate": {
-    "margin_bias": -0.409,
-    "margin_mae": 9.672,
-    "n": 4078,
-    "su_accuracy": 0.7111,
-    "total_mae": 14.179
+    "margin_bias": -0.343,
+    "margin_mae": 9.612,
+    "n": 4210,
+    "su_accuracy": 0.7088,
+    "total_mae": 14.153
   },
   "challenger_promoted": false,
-  "fit_days": 113,
-  "games_evaluated": 4078,
+  "fit_days": 116,
+  "games_evaluated": 4210,
   "historical_boxscores_acquired_retrospectively": true,
   "minimum_training_games": 250,
   "model": "CBB_PACE_EFF_CHALLENGER_V0_1",
   "required_games": 100,
   "status": "RETROSPECTIVE_RESEARCH_ONLY",
   "v04_same_games": {
-    "margin_bias": 0.425,
-    "margin_mae": 9.277,
-    "n": 4078,
-    "su_accuracy": 0.7153,
-    "total_mae": 13.922
+    "margin_bias": 0.459,
+    "margin_mae": 9.233,
+    "n": 4210,
+    "su_accuracy": 0.7143,
+    "total_mae": 13.89
   },
   "warning": "No inference of validated picks, profitable wagering or verified historical data availability."
 }
