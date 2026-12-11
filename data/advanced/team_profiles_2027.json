@@ -300,16 +300,16 @@
   },
   "2453": {
     "team_id": "2453",
-    "games": 6,
+    "games": 7,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 71.935,
-    "off_rtg": 100.975,
-    "efg_pct": 0.5214,
-    "tov_pct": 0.1893,
-    "orb_pct": 0.2206,
-    "ft_rate": 0.3527,
-    "three_rate": 0.4623
+    "pace_est": 72.3229,
+    "off_rtg": 99.3714,
+    "efg_pct": 0.5058,
+    "tov_pct": 0.1874,
+    "orb_pct": 0.2265,
+    "ft_rate": 0.38,
+    "three_rate": 0.479
   },
   "2440": {
     "team_id": "2440",
@@ -417,16 +417,16 @@
   },
   "239": {
     "team_id": "239",
-    "games": 6,
+    "games": 7,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 72.8467,
-    "off_rtg": 126.13,
-    "efg_pct": 0.5716,
-    "tov_pct": 0.1599,
-    "orb_pct": 0.4406,
-    "ft_rate": 0.3808,
-    "three_rate": 0.4145
+    "pace_est": 72.39,
+    "off_rtg": 125.5457,
+    "efg_pct": 0.5645,
+    "tov_pct": 0.1615,
+    "orb_pct": 0.4419,
+    "ft_rate": 0.3574,
+    "three_rate": 0.4236
   },
   "2466": {
     "team_id": "2466",
@@ -495,15 +495,15 @@
   },
   "2856": {
     "team_id": "2856",
-    "games": 7,
+    "games": 8,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 68.2343,
-    "off_rtg": 100.4257,
-    "efg_pct": 0.4615,
-    "tov_pct": 0.1713,
-    "orb_pct": 0.2596,
-    "ft_rate": 0.4258,
+    "pace_est": 67.8487,
+    "off_rtg": 103.2212,
+    "efg_pct": 0.474,
+    "tov_pct": 0.1712,
+    "orb_pct": 0.2771,
+    "ft_rate": 0.4208,
     "three_rate": 0.4558
   },
   "2454": {
@@ -560,16 +560,16 @@
   },
   "2029": {
     "team_id": "2029",
-    "games": 9,
+    "games": 10,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 74.41,
-    "off_rtg": 76.4233,
-    "efg_pct": 0.3969,
-    "tov_pct": 0.2845,
-    "orb_pct": 0.2815,
-    "ft_rate": 0.4124,
-    "three_rate": 0.3687
+    "pace_est": 74.129,
+    "off_rtg": 78.139,
+    "efg_pct": 0.4072,
+    "tov_pct": 0.2808,
+    "orb_pct": 0.2804,
+    "ft_rate": 0.3915,
+    "three_rate": 0.3691
   },
   "142": {
     "team_id": "142",
@@ -885,16 +885,16 @@
   },
   "103": {
     "team_id": "103",
-    "games": 10,
+    "games": 11,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 63.066,
-    "off_rtg": 114.382,
-    "efg_pct": 0.4882,
-    "tov_pct": 0.1722,
-    "orb_pct": 0.4064,
-    "ft_rate": 0.4053,
-    "three_rate": 0.4452
+    "pace_est": 63.55,
+    "off_rtg": 114.6182,
+    "efg_pct": 0.4984,
+    "tov_pct": 0.1712,
+    "orb_pct": 0.393,
+    "ft_rate": 0.3999,
+    "three_rate": 0.4411
   },
   "2681": {
     "team_id": "2681",
@@ -950,16 +950,16 @@
   },
   "2166": {
     "team_id": "2166",
-    "games": 10,
+    "games": 11,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 66.673,
-    "off_rtg": 112.754,
-    "efg_pct": 0.5415,
-    "tov_pct": 0.1539,
-    "orb_pct": 0.323,
-    "ft_rate": 0.2834,
-    "three_rate": 0.3838
+    "pace_est": 66.74,
+    "off_rtg": 113.2918,
+    "efg_pct": 0.5477,
+    "tov_pct": 0.1561,
+    "orb_pct": 0.3171,
+    "ft_rate": 0.2874,
+    "three_rate": 0.3902
   },
   "167": {
     "team_id": "167",
@@ -989,16 +989,16 @@
   },
   "254": {
     "team_id": "254",
-    "games": 7,
+    "games": 8,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 65.8971,
-    "off_rtg": 101.0829,
-    "efg_pct": 0.4997,
-    "tov_pct": 0.2071,
-    "orb_pct": 0.3257,
-    "ft_rate": 0.3473,
-    "three_rate": 0.4446
+    "pace_est": 65.8038,
+    "off_rtg": 103.2212,
+    "efg_pct": 0.5107,
+    "tov_pct": 0.1983,
+    "orb_pct": 0.3202,
+    "ft_rate": 0.3158,
+    "three_rate": 0.4545
   },
   "299": {
     "team_id": "299",
@@ -1028,16 +1028,16 @@
   },
   "2916": {
     "team_id": "2916",
-    "games": 7,
+    "games": 8,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 70.14,
-    "off_rtg": 93.3014,
-    "efg_pct": 0.4885,
-    "tov_pct": 0.2307,
-    "orb_pct": 0.2638,
-    "ft_rate": 0.3887,
-    "three_rate": 0.3842
+    "pace_est": 69.9525,
+    "off_rtg": 91.655,
+    "efg_pct": 0.4721,
+    "tov_pct": 0.2201,
+    "orb_pct": 0.2672,
+    "ft_rate": 0.3798,
+    "three_rate": 0.3897
   },
   "97": {
     "team_id": "97",
@@ -1418,16 +1418,16 @@
   },
   "2630": {
     "team_id": "2630",
-    "games": 6,
+    "games": 7,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 71.0033,
-    "off_rtg": 107.445,
-    "efg_pct": 0.5167,
-    "tov_pct": 0.2108,
-    "orb_pct": 0.3662,
-    "ft_rate": 0.4266,
-    "three_rate": 0.4025
+    "pace_est": 71.5243,
+    "off_rtg": 107.98,
+    "efg_pct": 0.5224,
+    "tov_pct": 0.2128,
+    "orb_pct": 0.3629,
+    "ft_rate": 0.4654,
+    "three_rate": 0.4232
   },
   "2567": {
     "team_id": "2567",
@@ -1769,16 +1769,16 @@
   },
   "2250": {
     "team_id": "2250",
-    "games": 5,
+    "games": 6,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 70.932,
-    "off_rtg": 119.392,
-    "efg_pct": 0.5356,
-    "tov_pct": 0.1405,
-    "orb_pct": 0.356,
-    "ft_rate": 0.4094,
-    "three_rate": 0.3407
+    "pace_est": 70.55,
+    "off_rtg": 120.8617,
+    "efg_pct": 0.5564,
+    "tov_pct": 0.134,
+    "orb_pct": 0.3264,
+    "ft_rate": 0.4324,
+    "three_rate": 0.3342
   },
   "2509": {
     "team_id": "2509",
@@ -1873,16 +1873,16 @@
   },
   "2546": {
     "team_id": "2546",
-    "games": 8,
+    "games": 9,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 70.1225,
-    "off_rtg": 105.2725,
-    "efg_pct": 0.497,
-    "tov_pct": 0.1544,
-    "orb_pct": 0.2916,
-    "ft_rate": 0.3211,
-    "three_rate": 0.3072
+    "pace_est": 69.8189,
+    "off_rtg": 102.6444,
+    "efg_pct": 0.487,
+    "tov_pct": 0.1557,
+    "orb_pct": 0.2797,
+    "ft_rate": 0.3204,
+    "three_rate": 0.3204
   },
   "158": {
     "team_id": "158",
@@ -1925,16 +1925,16 @@
   },
   "2097": {
     "team_id": "2097",
-    "games": 9,
+    "games": 10,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 66.3944,
-    "off_rtg": 111.9411,
-    "efg_pct": 0.5365,
-    "tov_pct": 0.1549,
-    "orb_pct": 0.2969,
-    "ft_rate": 0.2095,
-    "three_rate": 0.4488
+    "pace_est": 66.496,
+    "off_rtg": 111.131,
+    "efg_pct": 0.5344,
+    "tov_pct": 0.1543,
+    "orb_pct": 0.2962,
+    "ft_rate": 0.2026,
+    "three_rate": 0.4524
   },
   "213": {
     "team_id": "213",
@@ -2042,16 +2042,16 @@
   },
   "269": {
     "team_id": "269",
-    "games": 9,
+    "games": 10,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 65.9511,
-    "off_rtg": 121.1589,
-    "efg_pct": 0.5441,
-    "tov_pct": 0.1653,
-    "orb_pct": 0.4489,
-    "ft_rate": 0.2385,
-    "three_rate": 0.4724
+    "pace_est": 66.339,
+    "off_rtg": 122.792,
+    "efg_pct": 0.5522,
+    "tov_pct": 0.1644,
+    "orb_pct": 0.454,
+    "ft_rate": 0.2272,
+    "three_rate": 0.4613
   },
   "2385": {
     "team_id": "2385",
@@ -2367,16 +2367,16 @@
   },
   "111": {
     "team_id": "111",
-    "games": 10,
+    "games": 11,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 71.339,
-    "off_rtg": 105.929,
-    "efg_pct": 0.526,
-    "tov_pct": 0.1763,
-    "orb_pct": 0.2523,
-    "ft_rate": 0.2836,
-    "three_rate": 0.3639
+    "pace_est": 71.0709,
+    "off_rtg": 104.0091,
+    "efg_pct": 0.5202,
+    "tov_pct": 0.1815,
+    "orb_pct": 0.2441,
+    "ft_rate": 0.275,
+    "three_rate": 0.3565
   },
   "314": {
     "team_id": "314",
@@ -2666,16 +2666,16 @@
   },
   "160": {
     "team_id": "160",
-    "games": 10,
+    "games": 11,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 68.964,
-    "off_rtg": 90.074,
-    "efg_pct": 0.4618,
-    "tov_pct": 0.1972,
-    "orb_pct": 0.2125,
-    "ft_rate": 0.3472,
-    "three_rate": 0.4154
+    "pace_est": 69.0427,
+    "off_rtg": 87.7445,
+    "efg_pct": 0.4499,
+    "tov_pct": 0.195,
+    "orb_pct": 0.2073,
+    "ft_rate": 0.323,
+    "three_rate": 0.4275
   },
   "179": {
     "team_id": "179",
@@ -3225,16 +3225,16 @@
   },
   "2247": {
     "team_id": "2247",
-    "games": 9,
+    "games": 10,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 68.3056,
-    "off_rtg": 113.8078,
-    "efg_pct": 0.5466,
-    "tov_pct": 0.1409,
-    "orb_pct": 0.2912,
-    "ft_rate": 0.2709,
-    "three_rate": 0.455
+    "pace_est": 68.994,
+    "off_rtg": 112.136,
+    "efg_pct": 0.5452,
+    "tov_pct": 0.1456,
+    "orb_pct": 0.2846,
+    "ft_rate": 0.2733,
+    "three_rate": 0.4538
   },
   "189": {
     "team_id": "189",
@@ -3394,16 +3394,16 @@
   },
   "93": {
     "team_id": "93",
-    "games": 8,
+    "games": 9,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 76.6575,
-    "off_rtg": 116.73,
-    "efg_pct": 0.5236,
-    "tov_pct": 0.1856,
-    "orb_pct": 0.4074,
-    "ft_rate": 0.436,
-    "three_rate": 0.4837
+    "pace_est": 76.0956,
+    "off_rtg": 119.7433,
+    "efg_pct": 0.5403,
+    "tov_pct": 0.1855,
+    "orb_pct": 0.4246,
+    "ft_rate": 0.4212,
+    "three_rate": 0.4804
   },
   "2026": {
     "team_id": "2026",
@@ -3524,16 +3524,16 @@
   },
   "2511": {
     "team_id": "2511",
-    "games": 10,
+    "games": 11,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 74.266,
-    "off_rtg": 113.148,
-    "efg_pct": 0.5495,
-    "tov_pct": 0.1775,
-    "orb_pct": 0.3185,
-    "ft_rate": 0.3927,
-    "three_rate": 0.3843
+    "pace_est": 73.8464,
+    "off_rtg": 110.6936,
+    "efg_pct": 0.545,
+    "tov_pct": 0.1903,
+    "orb_pct": 0.3198,
+    "ft_rate": 0.3801,
+    "three_rate": 0.394
   },
   "2449": {
     "team_id": "2449",
@@ -3615,16 +3615,16 @@
   },
   "2463": {
     "team_id": "2463",
-    "games": 7,
+    "games": 8,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 79.4843,
-    "off_rtg": 105.5157,
-    "efg_pct": 0.4771,
-    "tov_pct": 0.1986,
-    "orb_pct": 0.3879,
-    "ft_rate": 0.5141,
-    "three_rate": 0.304
+    "pace_est": 78.4712,
+    "off_rtg": 105.4612,
+    "efg_pct": 0.4663,
+    "tov_pct": 0.193,
+    "orb_pct": 0.4007,
+    "ft_rate": 0.4755,
+    "three_rate": 0.3156
   },
   "2603": {
     "team_id": "2603",
@@ -4135,16 +4135,16 @@
   },
   "278": {
     "team_id": "278",
-    "games": 7,
+    "games": 8,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 72.3514,
-    "off_rtg": 113.0029,
-    "efg_pct": 0.5349,
-    "tov_pct": 0.1679,
-    "orb_pct": 0.3087,
-    "ft_rate": 0.4811,
-    "three_rate": 0.3759
+    "pace_est": 72.23,
+    "off_rtg": 114.4638,
+    "efg_pct": 0.5449,
+    "tov_pct": 0.1645,
+    "orb_pct": 0.2993,
+    "ft_rate": 0.5027,
+    "three_rate": 0.3722
   },
   "16": {
     "team_id": "16",
@@ -4538,16 +4538,16 @@
   },
   "338": {
     "team_id": "338",
-    "games": 7,
+    "games": 8,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 74.3457,
-    "off_rtg": 106.5086,
-    "efg_pct": 0.5125,
-    "tov_pct": 0.2166,
-    "orb_pct": 0.3953,
-    "ft_rate": 0.4379,
-    "three_rate": 0.4964
+    "pace_est": 74.4512,
+    "off_rtg": 105.6638,
+    "efg_pct": 0.5159,
+    "tov_pct": 0.2143,
+    "orb_pct": 0.358,
+    "ft_rate": 0.4494,
+    "three_rate": 0.4711
   },
   "2815": {
     "team_id": "2815",
@@ -4616,16 +4616,16 @@
   },
   "79": {
     "team_id": "79",
-    "games": 5,
+    "games": 6,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 69.892,
-    "off_rtg": 113.082,
+    "pace_est": 69.475,
+    "off_rtg": 113.2783,
     "efg_pct": 0.5316,
-    "tov_pct": 0.1641,
-    "orb_pct": 0.2989,
-    "ft_rate": 0.4076,
-    "three_rate": 0.4654
+    "tov_pct": 0.1683,
+    "orb_pct": 0.322,
+    "ft_rate": 0.3709,
+    "three_rate": 0.4347
   },
   "253": {
     "team_id": "253",
@@ -4681,16 +4681,16 @@
   },
   "250": {
     "team_id": "250",
-    "games": 5,
+    "games": 6,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 70.926,
-    "off_rtg": 110.116,
-    "efg_pct": 0.5293,
-    "tov_pct": 0.1981,
-    "orb_pct": 0.3759,
-    "ft_rate": 0.4363,
-    "three_rate": 0.3831
+    "pace_est": 71.54,
+    "off_rtg": 109.41,
+    "efg_pct": 0.5272,
+    "tov_pct": 0.2019,
+    "orb_pct": 0.3724,
+    "ft_rate": 0.421,
+    "three_rate": 0.393
   },
   "2046": {
     "team_id": "2046",
@@ -4707,16 +4707,16 @@
   },
   "2617": {
     "team_id": "2617",
-    "games": 4,
+    "games": 5,
     "min_games_required_for_analysis": 5,
-    "status": "INSUFFICIENT",
-    "pace_est": 73.58,
-    "off_rtg": 111.66,
-    "efg_pct": 0.5409,
-    "tov_pct": 0.1768,
-    "orb_pct": 0.3118,
-    "ft_rate": 0.4394,
-    "three_rate": 0.4003
+    "status": "RESEARCH_SAMPLE",
+    "pace_est": 73.786,
+    "off_rtg": 113.452,
+    "efg_pct": 0.5343,
+    "tov_pct": 0.1581,
+    "orb_pct": 0.3231,
+    "ft_rate": 0.4424,
+    "three_rate": 0.3748
   },
   "2229": {
     "team_id": "2229",
