@@ -2536,16 +2536,16 @@
   },
   "2083": {
     "team_id": "2083",
-    "games": 10,
+    "games": 11,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 68.772,
-    "off_rtg": 97.735,
-    "efg_pct": 0.5154,
-    "tov_pct": 0.2001,
-    "orb_pct": 0.2327,
-    "ft_rate": 0.2579,
-    "three_rate": 0.5274
+    "pace_est": 68.3491,
+    "off_rtg": 96.08,
+    "efg_pct": 0.5048,
+    "tov_pct": 0.205,
+    "orb_pct": 0.241,
+    "ft_rate": 0.2529,
+    "three_rate": 0.5317
   },
   "84": {
     "team_id": "84",
@@ -3316,16 +3316,16 @@
   },
   "2378": {
     "team_id": "2378",
-    "games": 9,
+    "games": 10,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 71.3378,
-    "off_rtg": 91.9578,
-    "efg_pct": 0.4722,
-    "tov_pct": 0.1911,
-    "orb_pct": 0.1971,
-    "ft_rate": 0.248,
-    "three_rate": 0.4945
+    "pace_est": 70.616,
+    "off_rtg": 90.403,
+    "efg_pct": 0.4611,
+    "tov_pct": 0.1981,
+    "orb_pct": 0.2149,
+    "ft_rate": 0.2584,
+    "three_rate": 0.4913
   },
   "23": {
     "team_id": "23",

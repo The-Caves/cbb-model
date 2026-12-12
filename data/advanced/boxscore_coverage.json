@@ -6,9 +6,9 @@
   "audit_by_season": {
     "2025": {
       "eligible_d1_final_games": 5733,
-      "verified_boxscores": 2269,
-      "missing_boxscores": 3464,
-      "coverage_fraction": 0.3958,
+      "verified_boxscores": 2289,
+      "missing_boxscores": 3444,
+      "coverage_fraction": 0.3993,
       "other_or_unverified_final_games": 559,
       "disputed_source_score_games": 0,
       "d1_teams_with_5plus_games": 363,
@@ -16,9 +16,9 @@
     },
     "2026": {
       "eligible_d1_final_games": 5723,
-      "verified_boxscores": 5051,
-      "missing_boxscores": 672,
-      "coverage_fraction": 0.8826,
+      "verified_boxscores": 5105,
+      "missing_boxscores": 618,
+      "coverage_fraction": 0.892,
       "other_or_unverified_final_games": 577,
       "disputed_source_score_games": 0,
       "d1_teams_with_5plus_games": 364,
@@ -26,9 +26,9 @@
     },
     "2027": {
       "eligible_d1_final_games": 1554,
-      "verified_boxscores": 1552,
-      "missing_boxscores": 2,
-      "coverage_fraction": 0.9987,
+      "verified_boxscores": 1553,
+      "missing_boxscores": 1,
+      "coverage_fraction": 0.9994,
       "other_or_unverified_final_games": 408,
       "disputed_source_score_games": 190,
       "d1_teams_with_5plus_games": 365,
@@ -36,28 +36,32 @@
     }
   },
   "quarantined_archive_rows": 0,
-  "as_of_utc": "2026-12-12T04:23:44Z",
+  "as_of_utc": "2026-12-12T04:25:46Z",
   "attempted": 80,
   "current_season_priority_active": false,
-  "current_season_missing_at_start": 14,
+  "current_season_missing_at_start": 2,
   "requests_by_season": {
-    "2027": 12,
-    "2026": 44,
+    "2027": 2,
+    "2026": 54,
     "2025": 24
   },
   "accepted_by_season": {
-    "2027": 12,
-    "2026": 44,
+    "2027": 1,
+    "2026": 54,
     "2025": 20
   },
-  "accepted_this_run": 76,
-  "rejected_this_run": 4,
-  "accepted_total": 8882,
-  "player_games_captured_this_run": 76,
+  "accepted_this_run": 75,
+  "rejected_this_run": 5,
+  "accepted_total": 8957,
+  "player_games_captured_this_run": 75,
   "player_rows_rejected": [],
   "profile_teams": 365,
   "profile_teams_5plus": 365,
   "rejections": [
+    {
+      "game_id": "401928625",
+      "error": "BoxscoreGap: missing/invalid field goals"
+    },
     {
       "game_id": "401706980",
       "error": "BoxscoreGap: missing/invalid field goals"
