@@ -831,7 +831,29 @@
       }
     ],
     "first_observed_utc": "2026-12-08T22:27:59Z",
-    "last_seen_utc": "2026-12-11T08:33:04Z"
+    "last_seen_utc": "2026-12-12T04:19:09Z"
+  },
+  "401917570": {
+    "evidence": [
+      {
+        "game_id": "401917570",
+        "new_identity": [
+          "93",
+          "2541",
+          "2026-12-13T04:59:00Z"
+        ],
+        "observed_utc": "2026-12-12T04:19:11Z",
+        "original_identity": [
+          "93",
+          "2541",
+          "2026-12-13T00:00:00Z"
+        ],
+        "resolution": "UNRESOLVED_EXCLUDED_FROM_MODEL_AND_GRADING",
+        "source_sha256": "6eb740e42d9816cc278c5f1d027234de6896c629cf7fb60bc383278824547512"
+      }
+    ],
+    "first_observed_utc": "2026-12-12T04:19:11Z",
+    "last_seen_utc": "2026-12-12T04:19:11Z"
   },
   "401917676": {
     "evidence": [
@@ -1073,7 +1095,7 @@
       }
     ],
     "first_observed_utc": "2026-12-05T23:15:57Z",
-    "last_seen_utc": "2026-12-11T08:32:58Z"
+    "last_seen_utc": "2026-12-12T04:19:03Z"
   },
   "401919029": {
     "evidence": [
@@ -3249,7 +3271,29 @@
       }
     ],
     "first_observed_utc": "2026-12-10T11:18:28Z",
-    "last_seen_utc": "2026-12-11T08:33:03Z"
+    "last_seen_utc": "2026-12-12T04:19:08Z"
+  },
+  "401921690": {
+    "evidence": [
+      {
+        "game_id": "401921690",
+        "new_identity": [
+          "158",
+          "142",
+          "2026-12-13T00:00:00Z"
+        ],
+        "observed_utc": "2026-12-12T04:19:11Z",
+        "original_identity": [
+          "142",
+          "158",
+          "2026-12-13T00:00:00Z"
+        ],
+        "resolution": "UNRESOLVED_EXCLUDED_FROM_MODEL_AND_GRADING",
+        "source_sha256": "6eb740e42d9816cc278c5f1d027234de6896c629cf7fb60bc383278824547512"
+      }
+    ],
+    "first_observed_utc": "2026-12-12T04:19:11Z",
+    "last_seen_utc": "2026-12-12T04:19:11Z"
   },
   "401921691": {
     "evidence": [
@@ -3637,7 +3681,7 @@
       }
     ],
     "first_observed_utc": "2026-12-02T09:07:45Z",
-    "last_seen_utc": "2026-12-11T08:32:58Z"
+    "last_seen_utc": "2026-12-12T04:19:03Z"
   },
   "401921811": {
     "evidence": [
@@ -3681,7 +3725,7 @@
       }
     ],
     "first_observed_utc": "2026-12-09T02:38:50Z",
-    "last_seen_utc": "2026-12-11T08:33:02Z"
+    "last_seen_utc": "2026-12-12T04:19:07Z"
   },
   "401921886": {
     "evidence": [
@@ -3703,7 +3747,7 @@
       }
     ],
     "first_observed_utc": "2026-12-10T11:18:28Z",
-    "last_seen_utc": "2026-12-11T08:33:03Z"
+    "last_seen_utc": "2026-12-12T04:19:08Z"
   },
   "401922031": {
     "evidence": [
@@ -4247,7 +4291,7 @@
       }
     ],
     "first_observed_utc": "2026-12-09T19:02:21Z",
-    "last_seen_utc": "2026-12-11T08:33:05Z"
+    "last_seen_utc": "2026-12-12T04:19:10Z"
   },
   "401927396": {
     "evidence": [
@@ -4291,7 +4335,7 @@
       }
     ],
     "first_observed_utc": "2026-12-05T23:15:57Z",
-    "last_seen_utc": "2026-12-11T08:32:58Z"
+    "last_seen_utc": "2026-12-12T04:19:03Z"
   },
   "401928388": {
     "evidence": [
@@ -4511,7 +4555,7 @@
       }
     ],
     "first_observed_utc": "2026-12-03T13:34:16Z",
-    "last_seen_utc": "2026-12-11T08:32:58Z"
+    "last_seen_utc": "2026-12-12T04:19:03Z"
   },
   "401929279": {
     "evidence": [
@@ -4549,7 +4593,7 @@
       }
     ],
     "first_observed_utc": "2026-12-03T13:34:16Z",
-    "last_seen_utc": "2026-12-11T08:32:58Z"
+    "last_seen_utc": "2026-12-12T04:19:03Z"
   },
   "401929280": {
     "evidence": [
@@ -4603,7 +4647,7 @@
       }
     ],
     "first_observed_utc": "2026-12-03T13:34:16Z",
-    "last_seen_utc": "2026-12-11T08:32:58Z"
+    "last_seen_utc": "2026-12-12T04:19:03Z"
   },
   "401929286": {
     "evidence": [
