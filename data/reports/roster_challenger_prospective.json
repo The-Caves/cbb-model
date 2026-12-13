@@ -1,11 +1,11 @@
 {
-  "as_of_utc": "2026-12-12T08:46:42Z",
-  "collector_player_game_records": 7850,
-  "collector_roster_snapshots": 960,
+  "as_of_utc": "2026-12-13T03:01:47Z",
+  "collector_player_game_records": 7867,
+  "collector_roster_snapshots": 984,
   "freeze": {
-    "captured": 127,
+    "captured": 74,
     "coverage": {
-      "candidate_games_eligible": 127,
+      "candidate_games_eligible": 74,
       "roster_snapshot_teams": 365,
       "source_backed_multiplier_teams": 364,
       "source_backed_team_multipliers": {
@@ -385,25 +385,25 @@
     "capture_alignment_max_hours": 2,
     "legacy_roster_candidate_excluded": "CBB_ROSTER_PRIOR_V0_5_RESEARCH",
     "minimum_for_review": 150,
-    "paired_games": 859,
+    "paired_games": 924,
     "promotion_gate": "READY_FOR_REVIEW_NOT_AUTOMATIC_PROMOTION",
     "roster_candidate": {
-      "brier": 0.1681,
-      "margin_bias": -0.392,
-      "margin_mae": 9.577,
-      "n": 859,
-      "su_accuracy": 0.7404,
-      "total_mae": 13.824
+      "brier": 0.1675,
+      "margin_bias": -0.608,
+      "margin_mae": 9.554,
+      "n": 924,
+      "su_accuracy": 0.7413,
+      "total_mae": 13.834
     },
     "skipped_capture_alignment": 14,
     "status": "GENUINE_PRETIP_RESEARCH_ONLY",
     "v04": {
-      "brier": 0.1692,
-      "margin_bias": -0.421,
-      "margin_mae": 9.609,
-      "n": 859,
-      "su_accuracy": 0.7357,
-      "total_mae": 13.91
+      "brier": 0.1681,
+      "margin_bias": -0.64,
+      "margin_mae": 9.571,
+      "n": 924,
+      "su_accuracy": 0.7381,
+      "total_mae": 13.902
     },
     "warning": "Source-backed partial prior player minutes, not full-season returning production. No roster forecasts or verified betting edge."
   },
