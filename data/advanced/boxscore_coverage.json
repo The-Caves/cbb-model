@@ -6,9 +6,9 @@
   "audit_by_season": {
     "2025": {
       "eligible_d1_final_games": 5733,
-      "verified_boxscores": 2349,
-      "missing_boxscores": 3384,
-      "coverage_fraction": 0.4097,
+      "verified_boxscores": 2369,
+      "missing_boxscores": 3364,
+      "coverage_fraction": 0.4132,
       "other_or_unverified_final_games": 559,
       "disputed_source_score_games": 0,
       "d1_teams_with_5plus_games": 363,
@@ -16,9 +16,9 @@
     },
     "2026": {
       "eligible_d1_final_games": 5723,
-      "verified_boxscores": 5249,
-      "missing_boxscores": 474,
-      "coverage_fraction": 0.9172,
+      "verified_boxscores": 5293,
+      "missing_boxscores": 430,
+      "coverage_fraction": 0.9249,
       "other_or_unverified_final_games": 577,
       "disputed_source_score_games": 0,
       "d1_teams_with_5plus_games": 364,
@@ -26,9 +26,9 @@
     },
     "2027": {
       "eligible_d1_final_games": 1673,
-      "verified_boxscores": 1653,
-      "missing_boxscores": 20,
-      "coverage_fraction": 0.988,
+      "verified_boxscores": 1665,
+      "missing_boxscores": 8,
+      "coverage_fraction": 0.9952,
       "other_or_unverified_final_games": 427,
       "disputed_source_score_games": 194,
       "d1_teams_with_5plus_games": 365,
@@ -36,22 +36,23 @@
     }
   },
   "quarantined_archive_rows": 0,
-  "as_of_utc": "2026-12-14T02:34:46Z",
+  "as_of_utc": "2026-12-14T02:36:47Z",
   "attempted": 80,
-  "current_season_priority_active": true,
-  "current_season_missing_at_start": 84,
+  "current_season_priority_active": false,
+  "current_season_missing_at_start": 20,
   "requests_by_season": {
-    "2027": 64,
-    "2026": 12,
-    "2025": 4
+    "2027": 12,
+    "2026": 44,
+    "2025": 24
   },
   "accepted_by_season": {
-    "2027": 64,
-    "2026": 12
+    "2027": 12,
+    "2026": 44,
+    "2025": 20
   },
   "accepted_this_run": 76,
   "rejected_this_run": 4,
-  "accepted_total": 9261,
+  "accepted_total": 9337,
   "player_games_captured_this_run": 76,
   "player_rows_rejected": [],
   "profile_teams": 365,
