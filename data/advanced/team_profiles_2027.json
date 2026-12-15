@@ -625,16 +625,16 @@
   },
   "2294": {
     "team_id": "2294",
-    "games": 10,
+    "games": 11,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 63.332,
-    "off_rtg": 123.46,
-    "efg_pct": 0.6017,
-    "tov_pct": 0.1724,
-    "orb_pct": 0.3506,
-    "ft_rate": 0.4454,
-    "three_rate": 0.4694
+    "pace_est": 62.9155,
+    "off_rtg": 123.9964,
+    "efg_pct": 0.6029,
+    "tov_pct": 0.1718,
+    "orb_pct": 0.3524,
+    "ft_rate": 0.4161,
+    "three_rate": 0.4698
   },
   "288": {
     "team_id": "288",
@@ -1288,16 +1288,16 @@
   },
   "2710": {
     "team_id": "2710",
-    "games": 9,
+    "games": 10,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 67.2322,
-    "off_rtg": 94.5589,
-    "efg_pct": 0.455,
-    "tov_pct": 0.1909,
-    "orb_pct": 0.2842,
-    "ft_rate": 0.3683,
-    "three_rate": 0.3435
+    "pace_est": 66.384,
+    "off_rtg": 93.443,
+    "efg_pct": 0.4501,
+    "tov_pct": 0.191,
+    "orb_pct": 0.28,
+    "ft_rate": 0.3585,
+    "three_rate": 0.3342
   },
   "326": {
     "team_id": "326",
@@ -2107,16 +2107,16 @@
   },
   "2428": {
     "team_id": "2428",
-    "games": 9,
+    "games": 10,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 67.9644,
-    "off_rtg": 92.8711,
-    "efg_pct": 0.4546,
-    "tov_pct": 0.2006,
-    "orb_pct": 0.3001,
-    "ft_rate": 0.3174,
-    "three_rate": 0.264
+    "pace_est": 67.918,
+    "off_rtg": 89.806,
+    "efg_pct": 0.441,
+    "tov_pct": 0.2031,
+    "orb_pct": 0.2844,
+    "ft_rate": 0.3283,
+    "three_rate": 0.2653
   },
   "282": {
     "team_id": "282",
@@ -2913,16 +2913,16 @@
   },
   "66": {
     "team_id": "66",
-    "games": 8,
+    "games": 9,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 68.71,
-    "off_rtg": 114.3525,
-    "efg_pct": 0.5202,
-    "tov_pct": 0.1666,
-    "orb_pct": 0.3907,
-    "ft_rate": 0.414,
-    "three_rate": 0.3392
+    "pace_est": 68.5756,
+    "off_rtg": 116.9556,
+    "efg_pct": 0.5291,
+    "tov_pct": 0.1692,
+    "orb_pct": 0.4094,
+    "ft_rate": 0.4022,
+    "three_rate": 0.3374
   },
   "235": {
     "team_id": "235",
