@@ -300,16 +300,16 @@
   },
   "2453": {
     "team_id": "2453",
-    "games": 7,
+    "games": 8,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 72.3229,
-    "off_rtg": 99.3714,
-    "efg_pct": 0.5058,
-    "tov_pct": 0.1874,
-    "orb_pct": 0.2265,
-    "ft_rate": 0.38,
-    "three_rate": 0.479
+    "pace_est": 71.9075,
+    "off_rtg": 99.45,
+    "efg_pct": 0.4998,
+    "tov_pct": 0.1849,
+    "orb_pct": 0.2219,
+    "ft_rate": 0.3664,
+    "three_rate": 0.4827
   },
   "2440": {
     "team_id": "2440",
@@ -1340,16 +1340,16 @@
   },
   "2561": {
     "team_id": "2561",
-    "games": 12,
+    "games": 13,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 76.8283,
-    "off_rtg": 115.2092,
-    "efg_pct": 0.5341,
-    "tov_pct": 0.1523,
-    "orb_pct": 0.3155,
-    "ft_rate": 0.4532,
-    "three_rate": 0.4081
+    "pace_est": 76.4369,
+    "off_rtg": 114.7108,
+    "efg_pct": 0.534,
+    "tov_pct": 0.1534,
+    "orb_pct": 0.3129,
+    "ft_rate": 0.4398,
+    "three_rate": 0.4044
   },
   "2065": {
     "team_id": "2065",
@@ -1808,16 +1808,16 @@
   },
   "2413": {
     "team_id": "2413",
-    "games": 9,
+    "games": 10,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 66.4467,
-    "off_rtg": 102.9689,
-    "efg_pct": 0.4771,
-    "tov_pct": 0.1468,
-    "orb_pct": 0.2698,
-    "ft_rate": 0.3186,
-    "three_rate": 0.3127
+    "pace_est": 66.702,
+    "off_rtg": 104.266,
+    "efg_pct": 0.4829,
+    "tov_pct": 0.1472,
+    "orb_pct": 0.2781,
+    "ft_rate": 0.3288,
+    "three_rate": 0.3271
   },
   "275": {
     "team_id": "275",
@@ -3134,16 +3134,16 @@
   },
   "2405": {
     "team_id": "2405",
-    "games": 11,
+    "games": 12,
     "min_games_required_for_analysis": 5,
     "status": "RESEARCH_SAMPLE",
-    "pace_est": 71.4091,
-    "off_rtg": 90.0427,
-    "efg_pct": 0.4243,
-    "tov_pct": 0.1872,
-    "orb_pct": 0.2919,
-    "ft_rate": 0.3219,
-    "three_rate": 0.3495
+    "pace_est": 71.4367,
+    "off_rtg": 91.4842,
+    "efg_pct": 0.428,
+    "tov_pct": 0.1832,
+    "orb_pct": 0.2946,
+    "ft_rate": 0.3268,
+    "three_rate": 0.3455
   },
   "150": {
     "team_id": "150",
