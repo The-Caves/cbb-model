@@ -6,9 +6,9 @@
   "audit_by_season": {
     "2025": {
       "eligible_d1_final_games": 5733,
-      "verified_boxscores": 2672,
-      "missing_boxscores": 3061,
-      "coverage_fraction": 0.4661,
+      "verified_boxscores": 2747,
+      "missing_boxscores": 2986,
+      "coverage_fraction": 0.4792,
       "other_or_unverified_final_games": 559,
       "disputed_source_score_games": 0,
       "d1_teams_with_5plus_games": 363,
@@ -36,26 +36,29 @@
     }
   },
   "quarantined_archive_rows": 0,
-  "as_of_utc": "2026-12-17T17:18:18Z",
+  "as_of_utc": "2026-12-17T17:20:11Z",
   "attempted": 80,
   "current_season_priority_active": false,
-  "current_season_missing_at_start": 42,
+  "current_season_missing_at_start": 1,
   "requests_by_season": {
-    "2027": 42,
-    "2025": 38
+    "2027": 1,
+    "2025": 79
   },
   "accepted_by_season": {
-    "2027": 41,
-    "2025": 34
+    "2025": 75
   },
   "accepted_this_run": 75,
   "rejected_this_run": 5,
-  "accepted_total": 10165,
+  "accepted_total": 10240,
   "player_games_captured_this_run": 75,
   "player_rows_rejected": [],
   "profile_teams": 365,
   "profile_teams_5plus": 365,
   "rejections": [
+    {
+      "game_id": "401928625",
+      "error": "BoxscoreGap: missing/invalid field goals"
+    },
     {
       "game_id": "401706980",
       "error": "BoxscoreGap: missing/invalid field goals"
@@ -70,10 +73,6 @@
     },
     {
       "game_id": "401714520",
-      "error": "BoxscoreGap: missing/invalid field goals"
-    },
-    {
-      "game_id": "401928625",
       "error": "BoxscoreGap: missing/invalid field goals"
     }
   ],
