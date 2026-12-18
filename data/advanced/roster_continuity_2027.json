@@ -1,15 +1,11 @@
 {
-  "as_of_utc": "2026-12-18T16:51:14Z",
+  "as_of_utc": "2026-12-18T16:59:20Z",
   "collector": {
-    "accepted": 24,
-    "attempted": 24,
-    "rejected": [],
-    "source_historical_availability_verified": false,
-    "status": "CURRENT_ROSTER_RESEARCH_ONLY"
+    "status": "NO_NETWORK_COLLECTION"
   },
   "historical_backfill": {
-    "accepted": 8,
-    "attempted": 24,
+    "accepted": 32,
+    "attempted": 48,
     "depth_target_player_game_fraction": 0.3,
     "point_in_time_historical_availability_verified": false,
     "rejections": [
@@ -86,7 +82,7 @@
   "historical_source_capture_retroactive": true,
   "live_model_unchanged": true,
   "next72h_matchup_readiness": {
-    "as_of_utc": "2026-12-18T16:51:14Z",
+    "as_of_utc": "2026-12-18T16:59:20Z",
     "blocker_counts_by_game": {
       "insufficient_prior_player_games": 1
     },
@@ -98,7 +94,7 @@
     "note": "Readiness is data coverage, not forecast quality or verified availability of a starting lineup.",
     "within_next_hours": 72
   },
-  "player_games_total": 9508,
+  "player_games_total": 9765,
   "roster_snapshots_total": 1128,
   "roster_teams_recent": 365,
   "source": "ESPN current team roster and game-summary player statistics",
