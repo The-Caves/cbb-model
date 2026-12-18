@@ -1,11 +1,11 @@
 {
-  "as_of_utc": "2026-12-17T21:15:47Z",
+  "as_of_utc": "2026-12-18T02:21:44Z",
   "collector_player_game_records": 9500,
   "collector_roster_snapshots": 1104,
   "freeze": {
-    "captured": 151,
+    "captured": 147,
     "coverage": {
-      "candidate_games_eligible": 151,
+      "candidate_games_eligible": 147,
       "roster_snapshot_teams": 365,
       "source_backed_multiplier_teams": 364,
       "source_backed_team_multipliers": {
