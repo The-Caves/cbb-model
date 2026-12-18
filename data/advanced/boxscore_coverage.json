@@ -6,9 +6,9 @@
   "audit_by_season": {
     "2025": {
       "eligible_d1_final_games": 5733,
-      "verified_boxscores": 2822,
-      "missing_boxscores": 2911,
-      "coverage_fraction": 0.4922,
+      "verified_boxscores": 2883,
+      "missing_boxscores": 2850,
+      "coverage_fraction": 0.5029,
       "other_or_unverified_final_games": 559,
       "disputed_source_score_games": 0,
       "d1_teams_with_5plus_games": 363,
@@ -25,40 +25,37 @@
       "teams_with_any_verified_games": 364
     },
     "2027": {
-      "eligible_d1_final_games": 1761,
-      "verified_boxscores": 1760,
+      "eligible_d1_final_games": 1775,
+      "verified_boxscores": 1774,
       "missing_boxscores": 1,
       "coverage_fraction": 0.9994,
-      "other_or_unverified_final_games": 451,
-      "disputed_source_score_games": 199,
+      "other_or_unverified_final_games": 455,
+      "disputed_source_score_games": 200,
       "d1_teams_with_5plus_games": 365,
       "teams_with_any_verified_games": 365
     }
   },
   "quarantined_archive_rows": 0,
-  "as_of_utc": "2026-12-17T17:22:03Z",
+  "as_of_utc": "2026-12-18T16:52:40Z",
   "attempted": 80,
   "current_season_priority_active": false,
-  "current_season_missing_at_start": 1,
+  "current_season_missing_at_start": 15,
   "requests_by_season": {
-    "2027": 1,
-    "2025": 79
+    "2027": 15,
+    "2025": 65
   },
   "accepted_by_season": {
-    "2025": 75
+    "2027": 14,
+    "2025": 61
   },
   "accepted_this_run": 75,
   "rejected_this_run": 5,
-  "accepted_total": 10315,
+  "accepted_total": 10390,
   "player_games_captured_this_run": 75,
   "player_rows_rejected": [],
   "profile_teams": 365,
   "profile_teams_5plus": 365,
   "rejections": [
-    {
-      "game_id": "401928625",
-      "error": "BoxscoreGap: missing/invalid field goals"
-    },
     {
       "game_id": "401706980",
       "error": "BoxscoreGap: missing/invalid field goals"
@@ -73,6 +70,10 @@
     },
     {
       "game_id": "401714520",
+      "error": "BoxscoreGap: missing/invalid field goals"
+    },
+    {
+      "game_id": "401928625",
       "error": "BoxscoreGap: missing/invalid field goals"
     }
   ],
