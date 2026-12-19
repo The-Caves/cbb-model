@@ -1,0 +1,7 @@
+{
+  "requested_date": "2026-12-12",
+  "observed_utc": "2026-12-19T02:12:53Z",
+  "games": 102,
+  "sha256": "d72ea5d41d5313dc6b9d087f66cea2568ed227cc3b2b529f0833150c68b63cf5",
+  "api": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard"
+}
