@@ -1,10 +1,10 @@
 {
   "active_v04_unchanged": true,
-  "as_of_utc": "2026-12-19T15:58:40Z",
+  "as_of_utc": "2026-12-19T20:17:43Z",
   "experiment": "CBB_V05_OPP_ADJ_RECENCY_RESEARCH_20261113",
   "freeze": {
-    "captured": 477,
-    "games": 159,
+    "captured": 408,
+    "games": 136,
     "status": "GENUINE_PRETIP_RESEARCH_FREEZE"
   },
   "grade": {
