@@ -1,15 +1,96 @@
 {
-  "as_of_utc": "2026-12-20T10:51:42Z",
+  "as_of_utc": "2026-12-20T16:14:21Z",
   "collector": {
-    "status": "NO_NETWORK_COLLECTION"
+    "accepted": 24,
+    "attempted": 24,
+    "rejected": [],
+    "source_historical_availability_verified": false,
+    "status": "CURRENT_ROSTER_RESEARCH_ONLY"
   },
   "historical_backfill": {
-    "status": "NO_HISTORICAL_BACKFILL"
+    "accepted": 7,
+    "attempted": 24,
+    "depth_target_player_game_fraction": 0.3,
+    "point_in_time_historical_availability_verified": false,
+    "rejections": [
+      {
+        "game_id": "401856496",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401851282",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401820790",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401828468",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401812169",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401823784",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401828154",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401828286",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401809415",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401824356",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401909730",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401920769",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401909694",
+        "reason": "BoxscoreGap: source score conflict"
+      },
+      {
+        "game_id": "401720925",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401718141",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401713720",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
+        "game_id": "401719238",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      }
+    ],
+    "status": "RETROSPECTIVE_PLAYER_RESEARCH_ONLY",
+    "upcoming_focus_teams": 290,
+    "upcoming_games_with_two_observed_rosters": 154,
+    "upcoming_teams_with_recent_rosters": 290
   },
   "historical_source_capture_retroactive": true,
   "live_model_unchanged": true,
   "next72h_matchup_readiness": {
-    "as_of_utc": "2026-12-20T10:51:42Z",
+    "as_of_utc": "2026-12-20T16:14:21Z",
     "blocker_counts_by_game": {
       "insufficient_prior_player_games": 1
     },
@@ -21,8 +102,8 @@
     "note": "Readiness is data coverage, not forecast quality or verified availability of a starting lineup.",
     "within_next_hours": 72
   },
-  "player_games_total": 10028,
-  "roster_snapshots_total": 1152,
+  "player_games_total": 10035,
+  "roster_snapshots_total": 1176,
   "roster_teams_recent": 365,
   "source": "ESPN current team roster and game-summary player statistics",
   "status": "RESEARCH_ONLY",
@@ -242,7 +323,7 @@
       "returning_player_count": 12,
       "roster_members_without_prior_observed_games": 3,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-12-03T13:34:52Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:24Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "13",
       "transfers_prior_sample_minutes": 0,
@@ -582,7 +663,7 @@
       "returning_player_count": 5,
       "roster_members_without_prior_observed_games": 8,
       "roster_player_count": 16,
-      "roster_source_captured_utc": "2026-12-05T19:22:14Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:36Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "161",
       "transfers_prior_sample_minutes": 843.0,
@@ -684,7 +765,7 @@
       "returning_player_count": 10,
       "roster_members_without_prior_observed_games": 9,
       "roster_player_count": 19,
-      "roster_source_captured_utc": "2026-12-06T19:22:37Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:47Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "172",
       "transfers_prior_sample_minutes": 0,
@@ -752,7 +833,7 @@
       "returning_player_count": 9,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 17,
-      "roster_source_captured_utc": "2026-12-05T19:22:21Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:43Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "193",
       "transfers_prior_sample_minutes": 1948.0,
@@ -939,7 +1020,7 @@
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 9,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-12-05T19:21:50Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:28Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2011",
       "transfers_prior_sample_minutes": 1873.0,
@@ -1534,7 +1615,7 @@
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 7,
       "roster_player_count": 14,
-      "roster_source_captured_utc": "2026-12-04T19:46:55Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:25Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2181",
       "transfers_prior_sample_minutes": 2092.0,
@@ -1823,7 +1904,7 @@
       "returning_player_count": 5,
       "roster_members_without_prior_observed_games": 4,
       "roster_player_count": 17,
-      "roster_source_captured_utc": "2026-12-06T19:22:39Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:48Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2244",
       "transfers_prior_sample_minutes": 5421.0,
@@ -1857,7 +1938,7 @@
       "returning_player_count": 11,
       "roster_members_without_prior_observed_games": 7,
       "roster_player_count": 18,
-      "roster_source_captured_utc": "2026-11-25T20:31:22Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:18Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "225",
       "transfers_prior_sample_minutes": 0,
@@ -1992,12 +2073,12 @@
       "retained_points_share": 0.42603,
       "returning_player_count": 7,
       "roster_members_without_prior_observed_games": 4,
-      "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-12-05T19:22:11Z",
+      "roster_player_count": 16,
+      "roster_source_captured_utc": "2026-12-20T16:13:35Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "228",
-      "transfers_prior_sample_minutes": 3050.0,
-      "transfers_with_prior_verified_minutes": 4
+      "transfers_prior_sample_minutes": 4307.0,
+      "transfers_with_prior_verified_minutes": 5
     },
     "2287": {
       "caveat": "Observed prior games are a partial historical sample; transfer usage does not imply minutes at the new school.",
@@ -2452,7 +2533,7 @@
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 11,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-11-29T19:24:25Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:19Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2378",
       "transfers_prior_sample_minutes": 1400.0,
@@ -2605,7 +2686,7 @@
       "returning_player_count": 1,
       "roster_members_without_prior_observed_games": 10,
       "roster_player_count": 13,
-      "roster_source_captured_utc": "2026-12-05T19:22:06Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:30Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2400",
       "transfers_prior_sample_minutes": 472.0,
@@ -2809,7 +2890,7 @@
       "returning_player_count": 3,
       "roster_members_without_prior_observed_games": 3,
       "roster_player_count": 14,
-      "roster_source_captured_utc": "2026-12-05T19:22:15Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:37Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2439",
       "transfers_prior_sample_minutes": 4162.0,
@@ -3047,7 +3128,7 @@
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 7,
       "roster_player_count": 16,
-      "roster_source_captured_utc": "2026-12-02T09:07:52Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:22Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2463",
       "transfers_prior_sample_minutes": 3289.0,
@@ -3795,7 +3876,7 @@
       "returning_player_count": 9,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 18,
-      "roster_source_captured_utc": "2026-12-06T19:22:36Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:45Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "258",
       "transfers_prior_sample_minutes": 2615.0,
@@ -3897,7 +3978,7 @@
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-12-05T19:22:07Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:31Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2608",
       "transfers_prior_sample_minutes": 1763.0,
@@ -4254,7 +4335,7 @@
       "returning_player_count": 5,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-12-05T19:22:17Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:39Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2655",
       "transfers_prior_sample_minutes": 3323.0,
@@ -4450,7 +4531,7 @@
       "returning_player_count": 0,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 14,
-      "roster_source_captured_utc": "2026-12-02T09:08:17Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:23Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2711",
       "transfers_prior_sample_minutes": 6332.0,
@@ -4756,7 +4837,7 @@
       "returning_player_count": 7,
       "roster_members_without_prior_observed_games": 4,
       "roster_player_count": 16,
-      "roster_source_captured_utc": "2026-12-05T19:22:08Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:32Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "28",
       "transfers_prior_sample_minutes": 4235.0,
@@ -4858,7 +4939,7 @@
       "returning_player_count": 3,
       "roster_members_without_prior_observed_games": 10,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-12-05T19:22:10Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:33Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2856",
       "transfers_prior_sample_minutes": 767.0,
@@ -4875,7 +4956,7 @@
       "returning_player_count": 4,
       "roster_members_without_prior_observed_games": 9,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-12-01T00:09:15Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:20Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "2870",
       "transfers_prior_sample_minutes": 1277.0,
@@ -5062,7 +5143,7 @@
       "returning_player_count": 2,
       "roster_members_without_prior_observed_games": 8,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-12-04T19:47:03Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:27Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "299",
       "transfers_prior_sample_minutes": 1772.0,
@@ -5453,7 +5534,7 @@
       "returning_player_count": 10,
       "roster_members_without_prior_observed_games": 6,
       "roster_player_count": 16,
-      "roster_source_captured_utc": "2026-12-05T19:22:18Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:40Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "349",
       "transfers_prior_sample_minutes": 0,
@@ -5516,12 +5597,12 @@
       "prior_games_verified": 33,
       "prior_player_game_coverage": 1.0,
       "prior_sample_player_minutes": 6600.0,
-      "retained_minutes_share": 0.58333,
-      "retained_points_share": 0.60931,
-      "returning_player_count": 7,
+      "retained_minutes_share": 0.73773,
+      "retained_points_share": 0.73725,
+      "returning_player_count": 8,
       "roster_members_without_prior_observed_games": 7,
-      "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-12-05T19:22:19Z",
+      "roster_player_count": 16,
+      "roster_source_captured_utc": "2026-12-20T16:13:41Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "36",
       "transfers_prior_sample_minutes": 883.0,
@@ -5861,7 +5942,7 @@
       "returning_player_count": 6,
       "roster_members_without_prior_observed_games": 5,
       "roster_player_count": 15,
-      "roster_source_captured_utc": "2026-12-06T19:22:35Z",
+      "roster_source_captured_utc": "2026-12-20T16:13:44Z",
       "status": "RESEARCH_SAMPLE_NOT_FULL_SEASON",
       "team_id": "61",
       "transfers_prior_sample_minutes": 2441.0,
