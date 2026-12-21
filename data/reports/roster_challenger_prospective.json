@@ -1,11 +1,11 @@
 {
-  "as_of_utc": "2026-12-21T13:00:36Z",
-  "collector_player_game_records": 10292,
-  "collector_roster_snapshots": 1176,
+  "as_of_utc": "2026-12-21T20:20:14Z",
+  "collector_player_game_records": 10299,
+  "collector_roster_snapshots": 1200,
   "freeze": {
-    "captured": 129,
+    "captured": 119,
     "coverage": {
-      "candidate_games_eligible": 129,
+      "candidate_games_eligible": 119,
       "roster_snapshot_teams": 365,
       "source_backed_multiplier_teams": 364,
       "source_backed_team_multipliers": {
@@ -310,7 +310,7 @@
         "301": 0.42391,
         "302": 0.71786,
         "304": 0.41882,
-        "305": 0.60806,
+        "305": 0.68317,
         "3084": 0.62706,
         "309": 0.57767,
         "3101": 0.52555,
