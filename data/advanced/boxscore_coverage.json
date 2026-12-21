@@ -6,9 +6,9 @@
   "audit_by_season": {
     "2025": {
       "eligible_d1_final_games": 5733,
-      "verified_boxscores": 3499,
-      "missing_boxscores": 2234,
-      "coverage_fraction": 0.6103,
+      "verified_boxscores": 3574,
+      "missing_boxscores": 2159,
+      "coverage_fraction": 0.6234,
       "other_or_unverified_final_games": 559,
       "disputed_source_score_games": 0,
       "d1_teams_with_5plus_games": 363,
@@ -36,7 +36,7 @@
     }
   },
   "quarantined_archive_rows": 0,
-  "as_of_utc": "2026-12-21T20:23:29Z",
+  "as_of_utc": "2026-12-21T20:25:19Z",
   "attempted": 80,
   "current_season_priority_active": false,
   "current_season_missing_at_start": 1,
@@ -49,11 +49,15 @@
   },
   "accepted_this_run": 75,
   "rejected_this_run": 5,
-  "accepted_total": 11141,
-  "player_games_captured_this_run": 74,
+  "accepted_total": 11216,
+  "player_games_captured_this_run": 73,
   "player_rows_rejected": [
     {
-      "game_id": "401722354",
+      "game_id": "401725561",
+      "reason": "player minutes or total points not reconciled"
+    },
+    {
+      "game_id": "401708357",
       "reason": "player minutes or total points not reconciled"
     }
   ],
