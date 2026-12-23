@@ -1,15 +1,11 @@
 {
-  "as_of_utc": "2026-12-23T17:59:09Z",
+  "as_of_utc": "2026-12-23T18:08:02Z",
   "collector": {
-    "accepted": 24,
-    "attempted": 24,
-    "rejected": [],
-    "source_historical_availability_verified": false,
-    "status": "CURRENT_ROSTER_RESEARCH_ONLY"
+    "status": "NO_NETWORK_COLLECTION"
   },
   "historical_backfill": {
-    "accepted": 3,
-    "attempted": 24,
+    "accepted": 27,
+    "attempted": 48,
     "depth_target_player_game_fraction": 0.3,
     "point_in_time_historical_availability_verified": false,
     "rejections": [
@@ -95,24 +91,24 @@
       }
     ],
     "status": "RETROSPECTIVE_PLAYER_RESEARCH_ONLY",
-    "upcoming_focus_teams": 18,
-    "upcoming_games_with_two_observed_rosters": 9,
-    "upcoming_teams_with_recent_rosters": 18
+    "upcoming_focus_teams": 16,
+    "upcoming_games_with_two_observed_rosters": 8,
+    "upcoming_teams_with_recent_rosters": 16
   },
   "historical_source_capture_retroactive": true,
   "live_model_unchanged": true,
   "next72h_matchup_readiness": {
-    "as_of_utc": "2026-12-23T17:59:09Z",
+    "as_of_utc": "2026-12-23T18:08:02Z",
     "blocker_counts_by_game": {},
-    "future_verified_d1_games": 9,
-    "games_ready_for_m41_challenger": 9,
-    "games_with_both_30pct_player_coverage": 9,
-    "games_with_both_5plus_prior_player_games": 9,
-    "games_with_both_recent_rosters": 9,
+    "future_verified_d1_games": 8,
+    "games_ready_for_m41_challenger": 8,
+    "games_with_both_30pct_player_coverage": 8,
+    "games_with_both_5plus_prior_player_games": 8,
+    "games_with_both_recent_rosters": 8,
     "note": "Readiness is data coverage, not forecast quality or verified availability of a starting lineup.",
     "within_next_hours": 72
   },
-  "player_games_total": 10808,
+  "player_games_total": 11061,
   "roster_snapshots_total": 1248,
   "roster_teams_recent": 365,
   "source": "ESPN current team roster and game-summary player statistics",
