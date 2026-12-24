@@ -1,7 +1,7 @@
 {
-  "as_of_utc": "2026-12-24T12:30:08Z",
-  "collector_player_game_records": 11061,
-  "collector_roster_snapshots": 1248,
+  "as_of_utc": "2026-12-24T17:50:42Z",
+  "collector_player_game_records": 11064,
+  "collector_roster_snapshots": 1272,
   "freeze": {
     "captured": 0,
     "coverage": {
@@ -198,7 +198,7 @@
         "250": 0.43655,
         "2501": 0.55404,
         "2502": 0.4155,
-        "2504": 0.42672,
+        "2504": 0.45135,
         "2506": 0.81985,
         "2507": 0.47579,
         "2509": 0.64713,
