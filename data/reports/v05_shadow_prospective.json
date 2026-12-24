@@ -1,65 +1,65 @@
 {
   "active_model_unchanged": true,
-  "as_of_utc": "2026-12-23T21:57:29Z",
-  "genuinely_frozen_v05_games_graded": 1532,
+  "as_of_utc": "2026-12-24T03:17:13Z",
+  "genuinely_frozen_v05_games_graded": 1538,
   "genuinely_frozen_v05_games_graded_available": true,
   "minimum_paired_games_each_variant": 150,
-  "paired_games_each_variant_min": 1532,
+  "paired_games_each_variant_min": 1538,
   "promotion_gate": "READY_FOR_INDEPENDENT_REVIEW",
   "status": "PROSPECTIVE_RESEARCH_ONLY",
   "variants": {
     "less_shrinkage": {
       "v04": {
-        "brier": 0.161,
-        "margin_bias": -0.583,
-        "margin_mae": 9.937,
-        "n": 1532,
-        "su_accuracy": 0.7474,
-        "total_mae": 13.966
+        "brier": 0.1609,
+        "margin_bias": -0.557,
+        "margin_mae": 9.931,
+        "n": 1538,
+        "su_accuracy": 0.7484,
+        "total_mae": 13.961
       },
       "v05": {
-        "brier": 0.1612,
-        "margin_bias": -0.162,
-        "margin_mae": 9.915,
-        "n": 1532,
-        "su_accuracy": 0.75,
-        "total_mae": 14.007
+        "brier": 0.161,
+        "margin_bias": -0.137,
+        "margin_mae": 9.909,
+        "n": 1538,
+        "su_accuracy": 0.751,
+        "total_mae": 14.002
       }
     },
     "lighter_carryover": {
       "v04": {
-        "brier": 0.161,
-        "margin_bias": -0.583,
-        "margin_mae": 9.937,
-        "n": 1532,
-        "su_accuracy": 0.7474,
-        "total_mae": 13.966
+        "brier": 0.1609,
+        "margin_bias": -0.557,
+        "margin_mae": 9.931,
+        "n": 1538,
+        "su_accuracy": 0.7484,
+        "total_mae": 13.961
       },
       "v05": {
-        "brier": 0.1587,
-        "margin_bias": -0.636,
-        "margin_mae": 9.841,
-        "n": 1532,
-        "su_accuracy": 0.7565,
+        "brier": 0.1585,
+        "margin_bias": -0.61,
+        "margin_mae": 9.838,
+        "n": 1538,
+        "su_accuracy": 0.7568,
         "total_mae": 13.783
       }
     },
     "roster_fade": {
       "v04": {
-        "brier": 0.161,
-        "margin_bias": -0.583,
-        "margin_mae": 9.937,
-        "n": 1532,
-        "su_accuracy": 0.7474,
-        "total_mae": 13.966
+        "brier": 0.1609,
+        "margin_bias": -0.557,
+        "margin_mae": 9.931,
+        "n": 1538,
+        "su_accuracy": 0.7484,
+        "total_mae": 13.961
       },
       "v05": {
-        "brier": 0.1594,
-        "margin_bias": -0.59,
-        "margin_mae": 9.857,
-        "n": 1532,
-        "su_accuracy": 0.7539,
-        "total_mae": 13.83
+        "brier": 0.1593,
+        "margin_bias": -0.564,
+        "margin_mae": 9.855,
+        "n": 1538,
+        "su_accuracy": 0.7542,
+        "total_mae": 13.831
       }
     }
   },
