@@ -8033,11 +8033,11 @@
   ],
   "archived_git_revisions_checked": 90,
   "caveat": "Observed profile drift does not prove improved pre-tip predictions. A profile from November 13 is forbidden when grading games from November 10.",
-  "latest_profile_as_of_utc": "2026-12-25T17:52:30Z",
+  "latest_profile_as_of_utc": "2026-12-25T21:59:13Z",
   "mean_abs_strength_change_points": 0.0,
   "min_history_hours": 18,
-  "old_profile_as_of_utc": "2026-12-24T22:01:16Z",
-  "old_profile_git_commit": "7974b143ca9ec320051f1ea5a6fad439264bf952",
+  "old_profile_as_of_utc": "2026-12-25T03:09:57Z",
+  "old_profile_git_commit": "ce3a42da991c7e160be01cb20c99428069450db8",
   "raw_saved_profile_history": {
     "all_team_changes": [
       {
