@@ -44,5 +44,28 @@
     ],
     "first_observed_utc": "2026-11-04T15:19:05Z",
     "last_seen_utc": "2026-11-10T22:23:34Z"
+  },
+  "401928401": {
+    "evidence": [
+      {
+        "archived_score": [
+          109.0,
+          56.0
+        ],
+        "away_id": "3134",
+        "game_id": "401928401",
+        "home_id": "2029",
+        "new_source_score": [
+          109.0,
+          54.0
+        ],
+        "resolution": "UNRESOLVED_EXCLUDED_FROM_MODEL_AND_GRADING",
+        "source_observed_utc": "2026-12-25T12:14:58Z",
+        "source_sha256": "61339719d7b8b8e15a63ebc6ae58b281a7d99a2424267687141bad58856f778b",
+        "tip_utc": "2026-12-18T17:00:00Z"
+      }
+    ],
+    "first_observed_utc": "2026-12-25T12:14:58Z",
+    "last_seen_utc": "2026-12-25T12:14:58Z"
   }
 }
