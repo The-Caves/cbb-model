@@ -1,11 +1,11 @@
 {
-  "as_of_utc": "2026-12-25T21:58:32Z",
+  "as_of_utc": "2026-12-26T03:02:42Z",
   "collector_player_game_records": 11570,
   "collector_roster_snapshots": 1296,
   "freeze": {
-    "captured": 0,
+    "captured": 10,
     "coverage": {
-      "candidate_games_eligible": 0,
+      "candidate_games_eligible": 10,
       "roster_snapshot_teams": 365,
       "source_backed_multiplier_teams": 364,
       "source_backed_team_multipliers": {
@@ -377,7 +377,7 @@
       "teams_with_adequate_player_coverage": 364,
       "teams_with_prior_sample": 364
     },
-    "status": "PASS_INSUFFICIENT_ROSTER_COVERAGE"
+    "status": "FROZEN_AS_OF_ROSTER_RESEARCH_ONLY"
   },
   "grade": {
     "active_model_unchanged": true,
