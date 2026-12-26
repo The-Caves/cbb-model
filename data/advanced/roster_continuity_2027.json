@@ -1,15 +1,11 @@
 {
-  "as_of_utc": "2026-12-26T16:55:31Z",
+  "as_of_utc": "2026-12-26T17:04:40Z",
   "collector": {
-    "accepted": 24,
-    "attempted": 24,
-    "rejected": [],
-    "source_historical_availability_verified": false,
-    "status": "CURRENT_ROSTER_RESEARCH_ONLY"
+    "status": "NO_NETWORK_COLLECTION"
   },
   "historical_backfill": {
-    "accepted": 2,
-    "attempted": 24,
+    "accepted": 25,
+    "attempted": 48,
     "depth_target_player_game_fraction": 0.3,
     "point_in_time_historical_availability_verified": false,
     "rejections": [
@@ -66,6 +62,10 @@
         "reason": "BoxscoreGap: source score conflict"
       },
       {
+        "game_id": "401722358",
+        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
+      },
+      {
         "game_id": "401708357",
         "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
       },
@@ -88,33 +88,29 @@
       {
         "game_id": "401713720",
         "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
-      },
-      {
-        "game_id": "401719238",
-        "reason": "PlayerEvidenceGap: player minutes or total points not reconciled"
       }
     ],
     "status": "RETROSPECTIVE_PLAYER_RESEARCH_ONLY",
-    "upcoming_focus_teams": 22,
-    "upcoming_games_with_two_observed_rosters": 11,
-    "upcoming_teams_with_recent_rosters": 22
+    "upcoming_focus_teams": 24,
+    "upcoming_games_with_two_observed_rosters": 12,
+    "upcoming_teams_with_recent_rosters": 24
   },
   "historical_source_capture_retroactive": true,
   "live_model_unchanged": true,
   "next72h_matchup_readiness": {
-    "as_of_utc": "2026-12-26T16:55:31Z",
+    "as_of_utc": "2026-12-26T17:04:40Z",
     "blocker_counts_by_game": {
       "insufficient_prior_player_games": 1
     },
-    "future_verified_d1_games": 11,
-    "games_ready_for_m41_challenger": 10,
-    "games_with_both_30pct_player_coverage": 10,
-    "games_with_both_5plus_prior_player_games": 10,
-    "games_with_both_recent_rosters": 11,
+    "future_verified_d1_games": 12,
+    "games_ready_for_m41_challenger": 11,
+    "games_with_both_30pct_player_coverage": 11,
+    "games_with_both_5plus_prior_player_games": 11,
+    "games_with_both_recent_rosters": 12,
     "note": "Readiness is data coverage, not forecast quality or verified availability of a starting lineup.",
     "within_next_hours": 72
   },
-  "player_games_total": 11572,
+  "player_games_total": 11818,
   "roster_snapshots_total": 1320,
   "roster_teams_recent": 365,
   "source": "ESPN current team roster and game-summary player statistics",
