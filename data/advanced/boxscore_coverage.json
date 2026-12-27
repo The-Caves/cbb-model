@@ -6,9 +6,9 @@
   "audit_by_season": {
     "2025": {
       "eligible_d1_final_games": 5733,
-      "verified_boxscores": 4645,
-      "missing_boxscores": 1088,
-      "coverage_fraction": 0.8102,
+      "verified_boxscores": 4719,
+      "missing_boxscores": 1014,
+      "coverage_fraction": 0.8231,
       "other_or_unverified_final_games": 559,
       "disputed_source_score_games": 0,
       "d1_teams_with_5plus_games": 363,
@@ -36,7 +36,7 @@
     }
   },
   "quarantined_archive_rows": 0,
-  "as_of_utc": "2026-12-27T17:29:18Z",
+  "as_of_utc": "2026-12-27T17:31:12Z",
   "attempted": 80,
   "current_season_priority_active": false,
   "current_season_missing_at_start": 1,
@@ -49,7 +49,7 @@
   },
   "accepted_this_run": 74,
   "rejected_this_run": 6,
-  "accepted_total": 12413,
+  "accepted_total": 12487,
   "player_games_captured_this_run": 74,
   "player_rows_rejected": [],
   "profile_teams": 365,
