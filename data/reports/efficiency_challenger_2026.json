@@ -1,11 +1,11 @@
 {
   "baseline_model": "CBB_SCORE_RIDGE_V0_4_D1_PRIOR30_A1_5",
   "candidate": {
-    "margin_bias": -0.336,
-    "margin_mae": 9.589,
+    "margin_bias": -0.335,
+    "margin_mae": 9.602,
     "n": 5102,
-    "su_accuracy": 0.6956,
-    "total_mae": 14.148
+    "su_accuracy": 0.6946,
+    "total_mae": 14.149
   },
   "challenger_promoted": false,
   "fit_days": 148,
