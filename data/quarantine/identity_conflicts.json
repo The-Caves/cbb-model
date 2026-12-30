@@ -431,7 +431,7 @@
       }
     ],
     "first_observed_utc": "2026-12-28T21:34:36Z",
-    "last_seen_utc": "2026-12-30T12:52:20Z"
+    "last_seen_utc": "2026-12-30T18:31:54Z"
   },
   "401911200": {
     "evidence": [
@@ -1266,6 +1266,28 @@
     ],
     "first_observed_utc": "2026-11-21T03:59:26Z",
     "last_seen_utc": "2026-11-27T20:01:45Z"
+  },
+  "401917961": {
+    "evidence": [
+      {
+        "game_id": "401917961",
+        "new_identity": [
+          "2697",
+          "2046",
+          "2027-01-02T19:00:00Z"
+        ],
+        "observed_utc": "2026-12-30T18:31:57Z",
+        "original_identity": [
+          "2697",
+          "2046",
+          "2027-01-02T18:00:00Z"
+        ],
+        "resolution": "UNRESOLVED_EXCLUDED_FROM_MODEL_AND_GRADING",
+        "source_sha256": "15eb89fa480ca23f27eb7a298e253659f0e867f8f5d09b43a418a8cbd3738f1f"
+      }
+    ],
+    "first_observed_utc": "2026-12-30T18:31:57Z",
+    "last_seen_utc": "2026-12-30T18:31:57Z"
   },
   "401917963": {
     "evidence": [
@@ -3263,7 +3285,7 @@
       }
     ],
     "first_observed_utc": "2026-12-30T03:33:08Z",
-    "last_seen_utc": "2026-12-30T12:52:19Z"
+    "last_seen_utc": "2026-12-30T18:31:53Z"
   },
   "401921205": {
     "evidence": [
@@ -4555,7 +4577,7 @@
       }
     ],
     "first_observed_utc": "2026-12-28T21:34:36Z",
-    "last_seen_utc": "2026-12-30T12:52:20Z"
+    "last_seen_utc": "2026-12-30T18:31:54Z"
   },
   "401925662": {
     "evidence": [
@@ -4643,7 +4665,7 @@
       }
     ],
     "first_observed_utc": "2026-12-29T13:34:01Z",
-    "last_seen_utc": "2026-12-30T12:52:20Z"
+    "last_seen_utc": "2026-12-30T18:31:54Z"
   },
   "401925711": {
     "evidence": [
@@ -4748,6 +4770,28 @@
     ],
     "first_observed_utc": "2026-11-29T03:46:14Z",
     "last_seen_utc": "2026-12-06T23:23:57Z"
+  },
+  "401925845": {
+    "evidence": [
+      {
+        "game_id": "401925845",
+        "new_identity": [
+          "2415",
+          "2379",
+          "2027-01-02T21:00:00Z"
+        ],
+        "observed_utc": "2026-12-30T18:31:57Z",
+        "original_identity": [
+          "2415",
+          "2379",
+          "2027-01-02T05:00:00Z"
+        ],
+        "resolution": "UNRESOLVED_EXCLUDED_FROM_MODEL_AND_GRADING",
+        "source_sha256": "15eb89fa480ca23f27eb7a298e253659f0e867f8f5d09b43a418a8cbd3738f1f"
+      }
+    ],
+    "first_observed_utc": "2026-12-30T18:31:57Z",
+    "last_seen_utc": "2026-12-30T18:31:57Z"
   },
   "401925870": {
     "evidence": [
@@ -4924,6 +4968,28 @@
     ],
     "first_observed_utc": "2026-11-21T03:59:26Z",
     "last_seen_utc": "2026-11-27T20:01:45Z"
+  },
+  "401927637": {
+    "evidence": [
+      {
+        "game_id": "401927637",
+        "new_identity": [
+          "5",
+          "151",
+          "2027-01-02T19:00:00Z"
+        ],
+        "observed_utc": "2026-12-30T18:31:57Z",
+        "original_identity": [
+          "5",
+          "151",
+          "2027-01-02T21:00:00Z"
+        ],
+        "resolution": "UNRESOLVED_EXCLUDED_FROM_MODEL_AND_GRADING",
+        "source_sha256": "15eb89fa480ca23f27eb7a298e253659f0e867f8f5d09b43a418a8cbd3738f1f"
+      }
+    ],
+    "first_observed_utc": "2026-12-30T18:31:57Z",
+    "last_seen_utc": "2026-12-30T18:31:57Z"
   },
   "401928362": {
     "evidence": [
@@ -5679,7 +5745,7 @@
       }
     ],
     "first_observed_utc": "2026-12-27T17:26:21Z",
-    "last_seen_utc": "2026-12-30T12:52:18Z"
+    "last_seen_utc": "2026-12-30T18:31:52Z"
   },
   "401932058": {
     "evidence": [
