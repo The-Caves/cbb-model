@@ -1,9 +1,9 @@
 {
   "all_games": {
-    "margin_bias": -1.912,
-    "margin_mae": 10.661,
-    "n": 1970,
-    "su_accuracy": 0.7629,
+    "margin_bias": -1.93,
+    "margin_mae": 10.66,
+    "n": 2010,
+    "su_accuracy": 0.7647,
     "total_mae": 13.949
   },
   "ats_graded": 0,
@@ -23,18 +23,18 @@
       "total_mae": 14.17
     },
     "CBB_SCORE_RIDGE_V0_4_D1_PRIOR30_A1_5": {
-      "margin_bias": -0.52,
-      "margin_mae": 9.938,
-      "n": 1606,
-      "su_accuracy": 0.7497,
+      "margin_bias": -0.576,
+      "margin_mae": 9.955,
+      "n": 1646,
+      "su_accuracy": 0.7521,
       "total_mae": 13.932
     }
   },
   "established_teams": {
-    "margin_bias": -0.969,
-    "margin_mae": 9.686,
-    "n": 1051,
-    "su_accuracy": 0.764,
+    "margin_bias": -1.036,
+    "margin_mae": 9.72,
+    "n": 1091,
+    "su_accuracy": 0.7672,
     "total_mae": 13.929
   },
   "over_under_graded": 0,
