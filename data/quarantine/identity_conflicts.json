@@ -431,7 +431,7 @@
       }
     ],
     "first_observed_utc": "2026-12-28T21:34:36Z",
-    "last_seen_utc": "2026-12-31T03:43:20Z"
+    "last_seen_utc": "2026-12-31T13:09:00Z"
   },
   "401911200": {
     "evidence": [
@@ -804,6 +804,28 @@
     ],
     "first_observed_utc": "2026-12-19T20:16:59Z",
     "last_seen_utc": "2026-12-26T20:55:28Z"
+  },
+  "401913427": {
+    "evidence": [
+      {
+        "game_id": "401913427",
+        "new_identity": [
+          "70",
+          "3101",
+          "2027-01-01T01:00:00Z"
+        ],
+        "observed_utc": "2026-12-31T13:09:01Z",
+        "original_identity": [
+          "70",
+          "3101",
+          "2027-01-01T02:00:00Z"
+        ],
+        "resolution": "UNRESOLVED_EXCLUDED_FROM_MODEL_AND_GRADING",
+        "source_sha256": "b320f3f7588578285d0a5e7fd93e6cef607a82123b6a0f0b1fac68572a03d9c9"
+      }
+    ],
+    "first_observed_utc": "2026-12-31T13:09:01Z",
+    "last_seen_utc": "2026-12-31T13:09:01Z"
   },
   "401915942": {
     "evidence": [
@@ -1287,7 +1309,7 @@
       }
     ],
     "first_observed_utc": "2026-12-30T18:31:57Z",
-    "last_seen_utc": "2026-12-31T03:43:24Z"
+    "last_seen_utc": "2026-12-31T13:09:04Z"
   },
   "401917963": {
     "evidence": [
@@ -3285,7 +3307,7 @@
       }
     ],
     "first_observed_utc": "2026-12-30T03:33:08Z",
-    "last_seen_utc": "2026-12-31T03:43:18Z"
+    "last_seen_utc": "2026-12-31T13:08:58Z"
   },
   "401921205": {
     "evidence": [
@@ -4577,7 +4599,7 @@
       }
     ],
     "first_observed_utc": "2026-12-28T21:34:36Z",
-    "last_seen_utc": "2026-12-31T03:43:20Z"
+    "last_seen_utc": "2026-12-31T13:09:00Z"
   },
   "401925662": {
     "evidence": [
@@ -4665,7 +4687,7 @@
       }
     ],
     "first_observed_utc": "2026-12-29T13:34:01Z",
-    "last_seen_utc": "2026-12-31T03:43:20Z"
+    "last_seen_utc": "2026-12-31T13:09:00Z"
   },
   "401925711": {
     "evidence": [
@@ -4791,7 +4813,7 @@
       }
     ],
     "first_observed_utc": "2026-12-30T18:31:57Z",
-    "last_seen_utc": "2026-12-31T03:43:24Z"
+    "last_seen_utc": "2026-12-31T13:09:04Z"
   },
   "401925870": {
     "evidence": [
@@ -4989,7 +5011,7 @@
       }
     ],
     "first_observed_utc": "2026-12-30T18:31:57Z",
-    "last_seen_utc": "2026-12-31T03:43:24Z"
+    "last_seen_utc": "2026-12-31T13:09:04Z"
   },
   "401928362": {
     "evidence": [
@@ -5745,7 +5767,7 @@
       }
     ],
     "first_observed_utc": "2026-12-27T17:26:21Z",
-    "last_seen_utc": "2026-12-31T03:43:17Z"
+    "last_seen_utc": "2026-12-31T13:08:57Z"
   },
   "401932058": {
     "evidence": [

@@ -1,6 +1,6 @@
 {
-  "observed_utc": "2026-12-31T03:43:26Z",
-  "sha256": "cfed0430425cb033aa6622f84ffb0e641702cbb0b6fa63edd2deb7b76e06c2d8",
+  "observed_utc": "2026-12-31T13:09:07Z",
+  "sha256": "9728242e775f5339cd49f3da5f6a99a6c596e77c7ea104322160161930012cbc",
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?limit=500",
   "team_count": 365,
   "teams": {

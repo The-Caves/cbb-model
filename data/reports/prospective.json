@@ -1,10 +1,10 @@
 {
   "all_games": {
-    "margin_bias": -1.924,
-    "margin_mae": 10.624,
-    "n": 2028,
-    "su_accuracy": 0.7648,
-    "total_mae": 13.93
+    "margin_bias": -1.892,
+    "margin_mae": 10.592,
+    "n": 2052,
+    "su_accuracy": 0.7636,
+    "total_mae": 13.916
   },
   "ats_graded": 0,
   "by_model": {
@@ -23,19 +23,19 @@
       "total_mae": 14.17
     },
     "CBB_SCORE_RIDGE_V0_4_D1_PRIOR30_A1_5": {
-      "margin_bias": -0.583,
-      "margin_mae": 9.918,
-      "n": 1664,
-      "su_accuracy": 0.7524,
-      "total_mae": 13.91
+      "margin_bias": -0.563,
+      "margin_mae": 9.889,
+      "n": 1688,
+      "su_accuracy": 0.7512,
+      "total_mae": 13.893
     }
   },
   "established_teams": {
-    "margin_bias": -1.039,
-    "margin_mae": 9.669,
-    "n": 1109,
-    "su_accuracy": 0.7674,
-    "total_mae": 13.896
+    "margin_bias": -1.0,
+    "margin_mae": 9.631,
+    "n": 1133,
+    "su_accuracy": 0.7652,
+    "total_mae": 13.871
   },
   "over_under_graded": 0,
   "status": "PROSPECTIVE_FROZEN_RESEARCH_ONLY"
