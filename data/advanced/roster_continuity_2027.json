@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-31T22:40:56Z",
+  "as_of_utc": "2027-01-01T03:50:25Z",
   "collector": {
     "status": "NO_NETWORK_COLLECTION"
   },
@@ -9,13 +9,13 @@
   "historical_source_capture_retroactive": true,
   "live_model_unchanged": true,
   "next72h_matchup_readiness": {
-    "as_of_utc": "2026-12-31T22:40:56Z",
+    "as_of_utc": "2027-01-01T03:50:25Z",
     "blocker_counts_by_game": {},
-    "future_verified_d1_games": 179,
-    "games_ready_for_m41_challenger": 179,
-    "games_with_both_30pct_player_coverage": 179,
-    "games_with_both_5plus_prior_player_games": 179,
-    "games_with_both_recent_rosters": 179,
+    "future_verified_d1_games": 171,
+    "games_ready_for_m41_challenger": 171,
+    "games_with_both_30pct_player_coverage": 171,
+    "games_with_both_5plus_prior_player_games": 171,
+    "games_with_both_recent_rosters": 171,
     "note": "Readiness is data coverage, not forecast quality or verified availability of a starting lineup.",
     "within_next_hours": 72
   },
