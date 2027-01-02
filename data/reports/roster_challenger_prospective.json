@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2027-01-02T03:31:55Z",
+  "as_of_utc": "2027-01-02T12:16:40Z",
   "collector_player_game_records": 13266,
   "collector_roster_snapshots": 1464,
   "freeze": {
@@ -385,24 +385,24 @@
     "capture_alignment_max_hours": 2,
     "legacy_roster_candidate_excluded": "CBB_ROSTER_PRIOR_V0_5_RESEARCH",
     "minimum_for_review": 150,
-    "paired_games": 1484,
+    "paired_games": 1485,
     "promotion_gate": "READY_FOR_REVIEW_NOT_AUTOMATIC_PROMOTION",
     "roster_candidate": {
-      "brier": 0.1575,
-      "margin_bias": -0.651,
-      "margin_mae": 9.615,
-      "n": 1484,
-      "su_accuracy": 0.7628,
+      "brier": 0.1574,
+      "margin_bias": -0.642,
+      "margin_mae": 9.618,
+      "n": 1485,
+      "su_accuracy": 0.763,
       "total_mae": 13.754
     },
     "skipped_capture_alignment": 14,
     "status": "GENUINE_PRETIP_RESEARCH_ONLY",
     "v04": {
-      "brier": 0.1584,
-      "margin_bias": -0.643,
-      "margin_mae": 9.669,
-      "n": 1484,
-      "su_accuracy": 0.7534,
+      "brier": 0.1583,
+      "margin_bias": -0.634,
+      "margin_mae": 9.671,
+      "n": 1485,
+      "su_accuracy": 0.7535,
       "total_mae": 13.851
     },
     "warning": "Source-backed partial prior player minutes, not full-season returning production. No roster forecasts or verified betting edge."
